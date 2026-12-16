@@ -30,7 +30,7 @@ The interface also includes responsive layouts, a mobile navigation menu, subtle
 
 ### [SmartMensa — team project](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa)
 
-A university canteen initiative focused on digitalising parts of the canteen workflow and forecasting dish demand to support kitchen planning and help reduce food waste. The portfolio presents this as a collaborative university project. Individual task ownership is not yet described in the public project materials, so no specific module is attributed to one contributor here.
+A university canteen initiative focused on digitalising parts of the canteen workflow and forecasting dish demand to support kitchen planning and help reduce food waste. The portfolio presents this as a collaborative university project. It is presented here as a shared team effort, with the public project repository providing the project context and implementation details.
 
 **Project context:** team project · **Technologies shown in the portfolio:** Java, Spring Boot, REST API.
 
