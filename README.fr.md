@@ -30,7 +30,7 @@ L'interface comprend également une mise en page responsive, un menu mobile, des
 
 ### [SmartMensa — projet d'équipe](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa)
 
-Une initiative universitaire autour de la digitalisation de la restauration et de la prévision de la demande en plats, afin d'aider la cuisine à planifier sa production et à réduire le gaspillage alimentaire. Le portfolio le présente comme un projet collectif. Les sources publiques ne détaillent pas encore la répartition des tâches individuelles ; aucune fonctionnalité n'est donc attribuée ici à un membre en particulier.
+Une initiative universitaire autour de la digitalisation de la restauration et de la prévision de la demande en plats, afin d'aider la cuisine à planifier sa production et à réduire le gaspillage alimentaire. Le portfolio le présente comme un projet collectif. Le portfolio le présente comme une réalisation collective ; le dépôt du projet permet d'en découvrir le contexte et les éléments techniques.
 
 **Contexte :** projet d'équipe · **Technologies présentées dans le portfolio :** Java, Spring Boot, REST API.
 
