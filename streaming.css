@@ -276,6 +276,11 @@ button { font: inherit; }
   border: 1px solid rgba(255,255,255,.105);
   background: linear-gradient(160deg, rgba(255,255,255,.045), rgba(255,255,255,.012) 52%);
   box-shadow: 0 20px 55px rgba(0,0,0,.15);
+  transition: transform .24s ease, border-color .24s ease;
+}
+.project-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(239,68,56,.45);
 }
 .project-card-featured { border-color: rgba(239,68,56,.36); }
 .project-art {
@@ -291,7 +296,7 @@ button { font: inherit; }
   text-decoration: none;
   transition: transform .25s ease, border-color .25s ease;
 }
-.project-art:hover { transform: translateY(-4px); }
+.project-art:hover { transform: none; }
 .project-art::before {
   content: "";
   position: absolute;
