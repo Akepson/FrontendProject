@@ -1,6 +1,6 @@
 # Akepson — Personal Portfolio
 
-> **This isn't Netflix. It's my portfolio.**  
+> **It's my portfolio.**  
 > A personal space to explore the work, ideas and learning journey behind the code.
 
 [English](README.md) · [Français](README.fr.md)
