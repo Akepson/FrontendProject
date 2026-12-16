@@ -13,7 +13,7 @@ J'ai créé ce portfolio pour présenter davantage qu'une simple liste de techno
 
 Mes centres d'intérêt actuels sont le **génie logiciel, l'intelligence artificielle et le machine learning**. J'apprends en construisant, en expérimentant, en posant des questions et en améliorant ce que je réalise. Ce site fait lui-même partie de cette démarche.
 
-Son univers visuel reprend certains codes des plateformes de streaming, mais son objectif est plus personnel : permettre à chaque visiteur de trouver rapidement la partie de mon travail qui l'intéresse.
+Son univers visuel reprend les codes d'un catalogue de streaming : affiches cinématographiques, typographie éditoriale, sélections de projets et appels à l'action directs. Son objectif reste personnel : permettre à chaque visiteur de trouver rapidement la partie de mon travail qui l'intéresse.
 
 ## L'expérience proposée
 
@@ -26,16 +26,37 @@ Son univers visuel reprend certains codes des plateformes de streaming, mais son
 
 L'interface comprend également une mise en page responsive, un menu mobile, des animations discrètes et la prise en compte du réglage d'accessibilité `prefers-reduced-motion`.
 
-## Quelques projets
+## Projets sélectionnés
 
-| Projet | Ce qu'il explore | Où le retrouver |
-| --- | --- | --- |
-| **SmartMensa** | Projet d'équipe autour de la digitalisation de la restauration universitaire et de la prévision de la demande afin de contribuer à réduire le gaspillage alimentaire. | [GitLab](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa) |
-| **Spring Boot Application** | Développement backend en Java, API REST et intégration de MySQL. | [GitHub](https://github.com/Akepson/JavaSprintBoot) |
-| **My Assistant Bot** | Expérimentation en Python autour d'un assistant, de l'IA conversationnelle et de l'automatisation. | [GitHub](https://github.com/Akepson/MyAssisstantBot) |
-| **Personal Portfolio** | Ce site : un portfolio responsive réalisé en HTML, CSS et JavaScript natifs. | [GitHub](https://github.com/Akepson/FrontendProject) |
+### [SmartMensa — projet d'équipe](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa)
 
-Ces descriptions restent volontairement synthétiques. Elles pourront être enrichies avec des captures d'écran, les responsabilités exercées, les décisions techniques et les enseignements tirés de chaque projet.
+Une initiative universitaire autour de la digitalisation de la restauration et de la prévision de la demande en plats, afin d'aider la cuisine à planifier sa production et à réduire le gaspillage alimentaire. Le portfolio le présente comme un projet collectif. Les sources publiques ne détaillent pas encore la répartition des tâches individuelles ; aucune fonctionnalité n'est donc attribuée ici à un membre en particulier.
+
+**Contexte :** projet d'équipe · **Technologies présentées dans le portfolio :** Java, Spring Boot, REST API.
+
+### [Employee Management API](https://github.com/Akepson/JavaSprintBoot)
+
+Un projet personnel d'apprentissage du backend Java, centré sur la gestion de fiches employés. Le dépôt contient un `EmployeeController`, un `EmployeeService` et un repository Spring Data JPA. Le contrôleur expose des routes de création, de liste, de consultation par identifiant et de mise à jour.
+
+**Configuration actuelle des données :** le fichier `application.properties` vérifié configure une base H2 en mémoire. Le connecteur MySQL est présent dans les dépendances Maven, mais MySQL n'est pas la source de données active dans cette configuration. Une méthode de suppression existe dans le service, mais le contrôleur n'expose pas encore de route DELETE.
+
+**Technologies :** Java, Spring Boot, Spring Data JPA, H2.
+
+### [Assistant personnel basé sur l'IA](https://github.com/Akepson/MyAssisstantBot)
+
+Un petit assistant Python en ligne de commande qui se connecte à Ollama, utilise le modèle `llama3` par défaut et affiche la réponse progressivement, jeton par jeton. Le contexte de conversation reste en mémoire pendant l'exécution du script ; l'implémentation actuelle n'écrit pas d'historique persistant dans un fichier local.
+
+**Technologies :** Python, Ollama, Llama 3. **Statut :** premier prototype personnel.
+
+### [ASCII Christmas Animation](https://github.com/Akepson/ascii-christmas-animation)
+
+Un projet d'ingénierie créative qui transforme une référence visuelle en animation ASCII au format portrait. La [PR de travail #11](https://github.com/Akepson/ascii-christmas-animation/pull/11) décrit une composition de 1080 × 1920, une cible de 60 FPS, une séquence d'environ 18 secondes, une révélation par particules, des éléments animés et un export H.264.
+
+La PR indique **87 tests réussis sur Python 3.10, 3.11 et 3.12**. Le rendu maître en pleine résolution doit encore être inspecté visuellement et les performances doivent être profilées ; le projet est donc présenté comme étant en cours de développement.
+
+**Technologies :** Python, Pillow, NumPy, FFmpeg. **Statut :** développement actif.
+
+Les couvertures visuelles du portfolio sont des illustrations éditoriales créées pour le site, et non des captures d'écran des applications. De vraies captures pourront être ajoutées lorsqu'elles seront disponibles et vérifiées.
 
 ## Technologies
 
@@ -94,7 +115,7 @@ L'objectif est de montrer une progression avec clarté et humilité, tout en fac
 
 ## Accessibilité et maintenance
 
-La page utilise des repères sémantiques, un lien d'accès direct au contenu, des boutons natifs pour les profils interactifs et des attributs ARIA pour le menu mobile et l'état du profil sélectionné. Les préférences de réduction des animations sont également prises en compte dans les styles et le script.
+La page utilise des repères sémantiques, un lien d'accès direct au contenu, des boutons natifs pour les profils interactifs, des panneaux de détails natifs pour les projets et des attributs ARIA pour le menu mobile et l'état du profil sélectionné. Les préférences de réduction des animations sont également prises en compte dans les styles et le script.
 
 Avant de publier une modification, vérifier le rendu sur ordinateur et mobile, naviguer au clavier, tester chaque lien de projet et de contact, puis contrôler le menu mobile et les profils.
 

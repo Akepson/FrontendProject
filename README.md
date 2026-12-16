@@ -13,7 +13,7 @@ I created this portfolio to share more than a list of technologies. It brings to
 
 My current interests are **Software Engineering, Artificial Intelligence and Machine Learning**. I learn by building, experimenting, asking questions and improving what I've made. This website is one part of that process.
 
-The visual direction is inspired by the familiar feel of a streaming catalogue, but the purpose is more personal: help each visitor find the part of my work that matters to them.
+The visual direction takes inspiration from a streaming catalogue: cinematic cover art, editorial typography, curated shelves and direct calls to action. The purpose is more personal: help each visitor find the part of my work that matters to them.
 
 ## The experience
 
@@ -28,14 +28,35 @@ The interface also includes responsive layouts, a mobile navigation menu, subtle
 
 ## Selected work
 
-| Project | What it explores | Where to find it |
-| --- | --- | --- |
-| **SmartMensa** | Team project exploring canteen digitalisation and demand forecasting to help reduce food waste. | [GitLab](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa) |
-| **Spring Boot Application** | Java backend development, REST APIs and MySQL integration. | [GitHub](https://github.com/Akepson/JavaSprintBoot) |
-| **My Assistant Bot** | A Python assistant experiment exploring conversational AI and automation. | [GitHub](https://github.com/Akepson/MyAssisstantBot) |
-| **Personal Portfolio** | This website: a responsive portfolio built with plain HTML, CSS and JavaScript. | [GitHub](https://github.com/Akepson/FrontendProject) |
+### [SmartMensa — team project](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa)
 
-Project descriptions are intentionally concise. They should be expanded with screenshots, responsibilities, technical decisions and lessons learned as each project is documented in more detail.
+A university canteen initiative focused on digitalising parts of the canteen workflow and forecasting dish demand to support kitchen planning and help reduce food waste. The portfolio presents this as a collaborative university project. Individual task ownership is not yet described in the public project materials, so no specific module is attributed to one contributor here.
+
+**Project context:** team project · **Technologies shown in the portfolio:** Java, Spring Boot, REST API.
+
+### [Employee Management API](https://github.com/Akepson/JavaSprintBoot)
+
+A personal Java backend learning project for employee records. The repository contains an `EmployeeController`, an `EmployeeService` and a Spring Data JPA repository. The controller exposes create, list, retrieve-by-ID and update routes.
+
+**Current data configuration:** the checked `application.properties` uses an in-memory H2 datasource. A MySQL connector is present in the Maven dependencies, but MySQL is not the active datasource in that configuration. A delete operation exists in the service, but the controller does not currently expose a DELETE route.
+
+**Technologies:** Java, Spring Boot, Spring Data JPA, H2.
+
+### [Personal AI Assistant](https://github.com/Akepson/MyAssisstantBot)
+
+A small Python command-line assistant that connects to Ollama, uses the `llama3` model by default and streams the generated response token by token. Conversation context is held in memory while the script runs; the current implementation does not write a persistent chat transcript to a local history file.
+
+**Technologies:** Python, Ollama, Llama 3. **Status:** early personal prototype.
+
+### [ASCII Christmas Animation](https://github.com/Akepson/ascii-christmas-animation)
+
+A creative engineering project that turns a visual reference into a portrait ASCII animation. The active [reference-animation PR #11](https://github.com/Akepson/ascii-christmas-animation/pull/11) describes a 1080 × 1920 canvas, 60 FPS target, approximately 18-second sequence, particle-led reveal, animated scene elements and H.264 export.
+
+The PR reports **87 passing tests across Python 3.10, 3.11 and 3.12**. The full-resolution master render still requires visual inspection and performance profiling, so the project is presented as work in progress.
+
+**Technologies:** Python, Pillow, NumPy, FFmpeg. **Status:** active development.
+
+The cover illustrations in the portfolio are editorial artwork built for the page, not screenshots of the applications. Real interface captures can be added when verified screenshots become available.
 
 ## Built with
 
@@ -94,7 +115,7 @@ The goal is to show progress with clarity and humility, while making it easy for
 
 ## Accessibility and maintenance
 
-The page uses semantic landmarks, a skip link, native buttons for interactive profiles, and ARIA attributes for the mobile menu and selected profile state. Reduced-motion preferences are respected in the stylesheet and interaction script.
+The page uses semantic landmarks, a skip link, native buttons for interactive profiles, disclosure widgets for project details and ARIA attributes for the mobile menu and selected profile state. Reduced-motion preferences are respected in the stylesheet and interaction script.
 
 Before publishing a change, check the page at desktop and mobile widths, navigate using a keyboard, test each project/contact link and confirm that the mobile menu and profile controls work.
 

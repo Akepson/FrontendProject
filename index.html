@@ -170,82 +170,129 @@
 
     <section class="projects section-shell" id="projects" aria-labelledby="projectsTitle">
       <div class="section-topline">
-        <span class="section-index">02 / CONTINUE WATCHING</span>
-        <span class="section-aside">A SELECTION OF THINGS I'VE BUILT</span>
+        <span class="section-index">02 / TOP MOMENTS</span>
+        <span class="section-aside">REAL WORK. HONEST STORIES. ROOM TO GROW.</span>
       </div>
       <div class="section-heading-row">
         <div>
-          <p class="eyebrow">FEATURED PROJECTS</p>
-          <h2 id="projectsTitle">Pick something<span class="accent"> to watch.</span></h2>
+          <p class="eyebrow">THE PROJECT CATALOGUE</p>
+          <h2 id="projectsTitle">A few things I've <span class="accent">built.</span></h2>
         </div>
-        <span class="catalogue-count">4 TITLES <span>·</span> AND COUNTING</span>
+        <span class="catalogue-count">04 STORIES <span>·</span> MORE IN PROGRESS</span>
       </div>
+      <p class="projects-intro">Every project starts with a question. Open a title to see the problem, the approach, the tools and what is still being improved.</p>
 
-      <div class="project-grid">
+      <div class="project-shelf" aria-label="Selected project stories">
         <article class="project-card">
           <a class="project-art art-mensa" href="https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa" target="_blank" rel="noopener noreferrer" aria-label="Open SmartMensa on GitLab">
-            <span class="art-label">TEAM PROJECT</span>
+            <span class="art-label">TEAM ORIGINAL</span>
             <span class="art-number">01</span>
             <span class="art-title">SMART<span>MENSA</span></span>
-            <span class="art-stamp">LESS WASTE.<br>MORE IMPACT.</span>
+            <span class="art-stamp">LESS WASTE.<br>BETTER PLANNING.</span>
             <span class="art-open" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
             <div class="project-title-line"><h3>SmartMensa</h3><span class="project-type type-team">TEAM</span></div>
-            <p>A university canteen platform designed to forecast dish demand, support kitchen planning and help reduce food waste.</p>
+            <p>A university canteen initiative using demand forecasting to support kitchen planning and help reduce food waste.</p>
             <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>REST API</span></div>
-            <a class="project-link" href="https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa" target="_blank" rel="noopener noreferrer">Explore on GitLab <span aria-hidden="true">↗</span></a>
+            <details class="project-details">
+              <summary>Behind the project <span aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <div><b>The challenge</b><p>Meal demand can vary. Preparing the right amount is important for planning, freshness and avoiding unnecessary waste.</p></div>
+                <div><b>The approach</b><p>A collaborative university project focused on digitalising the canteen and forecasting dish demand to help the kitchen plan production.</p></div>
+                <div><b>My part</b><p>Team project. The public project information does not yet describe my individual work package, so I am not assigning myself a specific feature here.</p></div>
+                <div><b>What to explore</b><p>Architecture, implementation details and the team's shared progress are available in the linked GitLab project.</p></div>
+              </div>
+            </details>
+            <a class="project-link" href="https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa" target="_blank" rel="noopener noreferrer">Explore the team project <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
         <article class="project-card">
-          <a class="project-art art-spring" href="https://github.com/Akepson/JavaSprintBoot" target="_blank" rel="noopener noreferrer" aria-label="Open Java Spring Boot project on GitHub">
-            <span class="art-label">BACKEND DEVELOPMENT</span>
+          <a class="project-art art-spring" href="https://github.com/Akepson/JavaSprintBoot" target="_blank" rel="noopener noreferrer" aria-label="Open Employee Management API source code on GitHub">
+            <span class="art-label">BACKEND STUDY</span>
             <span class="art-number">02</span>
-            <span class="art-code">public class<br><b>SpringBoot</b> {<br><i>build();</i><br>}</span>
+            <span class="art-code">GET /employees<br><b>POST</b> /employees/add<br><i>PUT /employees/{id}</i><br>→ 200 OK</span>
             <span class="art-open" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
-            <div class="project-title-line"><h3>Spring Boot Application</h3><span class="project-type type-solo">SOLO</span></div>
-            <p>A backend project exploring Java, REST APIs and MySQL integration — a practical step into structured application development.</p>
-            <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>MySQL</span></div>
-            <a class="project-link" href="https://github.com/Akepson/JavaSprintBoot" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a>
+            <div class="project-title-line"><h3>Employee Management API</h3><span class="project-type type-solo">PERSONAL</span></div>
+            <p>A Java backend project for creating, listing, retrieving and updating employee records through REST endpoints.</p>
+            <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>Spring Data JPA</span><span>H2</span></div>
+            <details class="project-details">
+              <summary>Behind the project <span aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <div><b>The challenge</b><p>Represent employee information and expose a clear API for the main record-management operations.</p></div>
+                <div><b>The approach</b><p>The code separates HTTP routes in an EmployeeController, business operations in EmployeeService and persistence through a Spring Data JPA repository.</p></div>
+                <div><b>What is implemented</b><p>The controller exposes create, list, retrieve-by-ID and update routes. A delete method exists in the service, but a DELETE route is not currently exposed by the controller.</p></div>
+                <div><b>Data configuration</b><p>The checked application.properties file configures an in-memory H2 database. The MySQL driver is present in the Maven dependencies, but MySQL is not the active datasource in this configuration.</p></div>
+              </div>
+            </details>
+            <a class="project-link" href="https://github.com/Akepson/JavaSprintBoot" target="_blank" rel="noopener noreferrer">Explore the source code <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
         <article class="project-card">
-          <a class="project-art art-assistant" href="https://github.com/Akepson/MyAssisstantBot" target="_blank" rel="noopener noreferrer" aria-label="Open AI assistant bot project on GitHub">
-            <span class="art-label">AI EXPERIMENT</span>
+          <a class="project-art art-assistant" href="https://github.com/Akepson/MyAssisstantBot" target="_blank" rel="noopener noreferrer" aria-label="Open personal assistant bot source code on GitHub">
+            <span class="art-label">AI SIDE PROJECT</span>
             <span class="art-number">03</span>
             <span class="art-orb" aria-hidden="true"><i></i><b></b><em></em></span>
-            <span class="art-title art-title-light">MY<br>ASSISTANT<span>.</span></span>
+            <span class="art-title art-title-light">LOCAL<br>ASSISTANT<span>.</span></span>
             <span class="art-open" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
-            <div class="project-title-line"><h3>My Assistant Bot</h3><span class="project-type type-lab">EXPERIMENT</span></div>
-            <p>A Python-based assistant project exploring conversational AI, automation and the foundations of intelligent agents.</p>
-            <div class="tag-list"><span>Python</span><span>AI</span><span>Automation</span></div>
-            <a class="project-link" href="https://github.com/Akepson/MyAssisstantBot" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a>
+            <div class="project-title-line"><h3>Personal AI Assistant</h3><span class="project-type type-lab">PROTOTYPE</span></div>
+            <p>A terminal-based Python assistant that connects to Ollama and streams a Llama 3 conversation as it is generated.</p>
+            <div class="tag-list"><span>Python</span><span>Ollama</span><span>Llama 3</span></div>
+            <details class="project-details">
+              <summary>Behind the project <span aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <div><b>The idea</b><p>Explore how a personal conversational assistant can work, while keeping the interaction lightweight and under the user's control.</p></div>
+                <div><b>The approach</b><p>A small Python command-line loop sends the conversation to Ollama and prints the response token by token. The active conversation context is held in an in-memory message list.</p></div>
+                <div><b>Privacy note</b><p>The current script does not write a persistent chat transcript to a local history file. The model runs through the Ollama setup configured on the user's machine.</p></div>
+                <div><b>Current scope</b><p>This is an early terminal prototype, not a full desktop or web assistant. Its next steps include clearer setup instructions, configuration and error handling.</p></div>
+              </div>
+            </details>
+            <a class="project-link" href="https://github.com/Akepson/MyAssisstantBot" target="_blank" rel="noopener noreferrer">Explore the source code <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 
-        <article class="project-card">
-          <a class="project-art art-portfolio" href="https://github.com/Akepson/FrontendProject" target="_blank" rel="noopener noreferrer" aria-label="Open portfolio source code on GitHub">
-            <span class="art-label">PERSONAL PROJECT</span>
+        <article class="project-card project-card-featured">
+          <a class="project-art art-ascii" href="https://github.com/Akepson/ascii-christmas-animation" target="_blank" rel="noopener noreferrer" aria-label="Open ASCII Christmas Animation repository on GitHub">
+            <span class="art-label">CREATIVE ENGINEERING</span>
             <span class="art-number">04</span>
-            <span class="art-browser"><i></i><i></i><i></i><b>akepson.dev</b></span>
-            <span class="art-big-type">DIGITAL<br><span>IDENTITY</span></span>
+            <span class="ascii-spark" aria-hidden="true">✦</span>
+            <span class="ascii-tree" aria-hidden="true">       ✦<br>      /▓\<br>     /▒░▓\<br>    /░▓▒░\<br>       ║</span>
+            <span class="ascii-title">ASCII<br><b>CHRISTMAS</b></span>
+            <span class="ascii-spec">1080 × 1920&nbsp; / &nbsp;60 FPS</span>
             <span class="art-open" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
-            <div class="project-title-line"><h3>Personal Portfolio</h3><span class="project-type type-solo">SOLO</span></div>
-            <p>This portfolio: a streaming-inspired digital space bringing together my story, projects, skills and ongoing learning.</p>
-            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <a class="project-link" href="https://github.com/Akepson/FrontendProject" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a>
+            <div class="project-title-line"><h3>ASCII Christmas Animation</h3><span class="project-type type-lab">IN PROGRESS</span></div>
+            <p>A generative visual project combining ASCII rendering, particles and a cinematic vertical animation pipeline.</p>
+            <div class="tag-list"><span>Python</span><span>Pillow</span><span>NumPy</span><span>FFmpeg</span></div>
+            <details class="project-details">
+              <summary>Behind the project <span aria-hidden="true">＋</span></summary>
+              <div class="project-detail-body">
+                <div><b>The creative challenge</b><p>Turn a visual reference into a vertical ASCII animation while keeping the scene readable, expressive and reproducible.</p></div>
+                <div><b>The approach</b><p>The current feature branch builds a particle-led reveal, a detailed winter interior, animated character elements, a progressive greeting and H.264 video export.</p></div>
+                <div><b>Technical targets</b><p>The active implementation targets a 1080 × 1920 portrait canvas, 60 FPS and approximately 18 seconds. The renderer streams frames to video output rather than buffering the full sequence.</p></div>
+                <div><b>Validation</b><p>The active pull request reports 87 passing tests on Python 3.10, 3.11 and 3.12. Full-resolution master-render inspection and performance profiling are still outstanding.</p></div>
+              </div>
+            </details>
+            <div class="project-link-row">
+              <a class="project-link" href="https://github.com/Akepson/ascii-christmas-animation" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/Akepson/ascii-christmas-animation/pull/11" target="_blank" rel="noopener noreferrer">Current build PR #11 <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
       </div>
-      <p class="catalogue-note"><span>✳</span> This catalogue is a work in progress. More stories are being built.</p>
+
+      <div class="originals-strip">
+        <span class="originals-kicker">ORIGINALS / THE WORK IN PROGRESS</span>
+        <p>Not every project is finished. I believe the learning, experiments and improvements are part of the story too.</p>
+      </div>
+      <p class="catalogue-note"><span>✳</span> The cover artwork is an editorial visual, not a screenshot of the applications. Real project captures will be added when they are available.</p>
     </section>
 
     <section class="skills section-shell" id="skills" aria-labelledby="skillsTitle">
