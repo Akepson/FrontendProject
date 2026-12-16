@@ -20,19 +20,19 @@ if (menuToggle && mainNav) {
 
 const profileSettings = {
   recruiter: {
-    message: "See the projects, skills and experiences that show how I approach problems and work with others.",
+    message: "Start with a few projects and the skills I’m building along the way.",
     link: "#projects",
-    label: "Explore selected work"
+    label: "See the projects"
   },
   developer: {
-    message: "Go straight to the stack: code, backend projects, web development and the tools I use to build.",
+    message: "Have a look at the code, the tools behind it and a few implementation details.",
     link: "#skills",
-    label: "Explore my toolkit"
+    label: "See what I use"
   },
   explorer: {
-    message: "Take the longer route through my story, motivations and the chapters that are shaping my next steps.",
+    message: "A little context on what I’m studying, what I’ve tried and what I’d like to explore next.",
     link: "#journey",
-    label: "Follow my journey"
+    label: "Read my journey"
   }
 };
 
