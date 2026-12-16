@@ -1,0 +1,122 @@
+# Akepson — Personal Portfolio
+
+> **This isn't Netflix. It's my portfolio.**  
+> A personal space to explore the work, ideas and learning journey behind the code.
+
+[English](README.md) · [Français](README.fr.md)
+
+## A little about this project
+
+Hi, I'm **Akepson**, a Computer Science student at **RPTU Kaiserslautern, Germany**.
+
+I created this portfolio to share more than a list of technologies. It brings together the projects I work on, the skills I'm developing, the people I collaborate with and the questions that keep me curious.
+
+My current interests are **Software Engineering, Artificial Intelligence and Machine Learning**. I learn by building, experimenting, asking questions and improving what I've made. This website is one part of that process.
+
+The visual direction is inspired by the familiar feel of a streaming catalogue, but the purpose is more personal: help each visitor find the part of my work that matters to them.
+
+## The experience
+
+- **A clear introduction** — who I am, what I study and what I'm working towards.
+- **Visitor profiles** — quick paths for recruiters, developers and curious visitors. These profiles change the suggested section; they are not user accounts or authentication.
+- **Project catalogue** — a visual overview of selected individual and team projects, with links to their source repositories.
+- **Skills and learning** — a snapshot of the tools I use and the areas I'm developing.
+- **My journey** — context around my progression, rather than a list of unsupported claims.
+- **Contact links** — a direct way to continue the conversation.
+
+The interface also includes responsive layouts, a mobile navigation menu, subtle reveal transitions and support for the `prefers-reduced-motion` accessibility setting.
+
+## Selected work
+
+| Project | What it explores | Where to find it |
+| --- | --- | --- |
+| **SmartMensa** | Team project exploring canteen digitalisation and demand forecasting to help reduce food waste. | [GitLab](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa) |
+| **Spring Boot Application** | Java backend development, REST APIs and MySQL integration. | [GitHub](https://github.com/Akepson/JavaSprintBoot) |
+| **My Assistant Bot** | A Python assistant experiment exploring conversational AI and automation. | [GitHub](https://github.com/Akepson/MyAssisstantBot) |
+| **Personal Portfolio** | This website: a responsive portfolio built with plain HTML, CSS and JavaScript. | [GitHub](https://github.com/Akepson/FrontendProject) |
+
+Project descriptions are intentionally concise. They should be expanded with screenshots, responsibilities, technical decisions and lessons learned as each project is documented in more detail.
+
+## Built with
+
+- **HTML5** for semantic page structure.
+- **CSS3** for layout, responsive styling, visual effects and animation.
+- **Vanilla JavaScript** for visitor-profile interactions, navigation and progressive enhancement.
+- **Google Fonts** for the Space Grotesk and DM Sans typefaces.
+
+There is currently no framework, package manager or build step. The site is designed to run as a lightweight static website.
+
+## Run locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Akepson/FrontendProject.git
+cd FrontendProject
+```
+
+Start a local web server:
+
+```bash
+python -m http.server 8000
+```
+
+Open [http://localhost:8000](http://localhost:8000) in your browser.
+
+You can also use an editor extension such as Live Server. An internet connection is needed to load the hosted Google Fonts; the page structure and local stylesheets remain in the repository.
+
+## Project structure
+
+```text
+FrontendProject/
+├── index.html          # Main portfolio page and content
+├── streaming.css       # Visual system and responsive layouts
+├── streaming.js        # Small interactive behaviours
+├── images/             # Existing image assets (not all are used by the page)
+├── Documents/          # Retained reference material
+├── README.md           # Project documentation (English)
+├── README.fr.md        # Documentation en français
+└── .gitignore          # Local/editor files to keep out of Git
+```
+
+## Keeping the portfolio honest and useful
+
+A portfolio should make it easy to understand both the work and the person behind it. When updating this project:
+
+1. Describe the problem or motivation before listing the technologies.
+2. Be clear about whether work was done individually or with a team.
+3. Distinguish finished work from experiments and ongoing learning.
+4. Add measurable results only when they can be supported.
+5. Keep links current and make sure each project card points to the right repository.
+6. Prefer real screenshots and explanations over decorative claims.
+
+The goal is to show progress with clarity and humility, while making it easy for visitors to start a conversation.
+
+## Accessibility and maintenance
+
+The page uses semantic landmarks, a skip link, native buttons for interactive profiles, and ARIA attributes for the mobile menu and selected profile state. Reduced-motion preferences are respected in the stylesheet and interaction script.
+
+Before publishing a change, check the page at desktop and mobile widths, navigate using a keyboard, test each project/contact link and confirm that the mobile menu and profile controls work.
+
+## Deployment
+
+This repository is a static website and can be hosted with GitHub Pages:
+
+1. Open the repository's **Settings**.
+2. Select **Pages**.
+3. Choose **Deploy from a branch**.
+4. Select `main` and the `/(root)` folder, then save.
+
+The live address depends on the repository's GitHub Pages configuration. No live URL is listed here until that deployment has been configured and verified.
+
+## Contact
+
+- **GitHub:** [github.com/Akepson](https://github.com/Akepson)
+- **LinkedIn:** [linkedin.com/in/akepson](https://www.linkedin.com/in/akepson/)
+- **Email:** [blondelkepguie@yahoo.com](mailto:blondelkepguie@yahoo.com)
+
+Thoughtful feedback, collaboration ideas and conversations about software, AI or learning are welcome.
+
+## License
+
+No license has been specified for this repository yet. Please contact the owner before reusing or redistributing its contents.

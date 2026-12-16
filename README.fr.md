@@ -1,0 +1,122 @@
+# Akepson — Portfolio personnel
+
+> **Ce n'est pas Netflix. C'est mon portfolio.**  
+> Un espace personnel pour découvrir les projets, les idées et le parcours d'apprentissage derrière le code.
+
+[English](README.md) · [Français](README.fr.md)
+
+## À propos du projet
+
+Bonjour, je suis **Akepson**, étudiant en informatique à la **RPTU de Kaiserslautern, en Allemagne**.
+
+J'ai créé ce portfolio pour présenter davantage qu'une simple liste de technologies. Il rassemble les projets auxquels je contribue, les compétences que je développe, les collaborations auxquelles je prends part et les sujets qui nourrissent ma curiosité.
+
+Mes centres d'intérêt actuels sont le **génie logiciel, l'intelligence artificielle et le machine learning**. J'apprends en construisant, en expérimentant, en posant des questions et en améliorant ce que je réalise. Ce site fait lui-même partie de cette démarche.
+
+Son univers visuel reprend certains codes des plateformes de streaming, mais son objectif est plus personnel : permettre à chaque visiteur de trouver rapidement la partie de mon travail qui l'intéresse.
+
+## L'expérience proposée
+
+- **Une introduction claire** — qui je suis, ce que j'étudie et vers quoi je souhaite évoluer.
+- **Des profils de visite** — des raccourcis pour les recruteurs, les développeurs et les visiteurs curieux. Ils orientent vers différentes rubriques ; ce ne sont ni des comptes utilisateurs ni un système d'authentification.
+- **Un catalogue de projets** — une présentation visuelle de projets individuels et collectifs, avec des liens vers leurs dépôts.
+- **Les compétences et l'apprentissage** — un aperçu des outils que j'utilise et des domaines que je développe.
+- **Mon parcours** — du contexte sur ma progression, plutôt qu'une accumulation de déclarations invérifiables.
+- **Des liens de contact** — pour poursuivre simplement la conversation.
+
+L'interface comprend également une mise en page responsive, un menu mobile, des animations discrètes et la prise en compte du réglage d'accessibilité `prefers-reduced-motion`.
+
+## Quelques projets
+
+| Projet | Ce qu'il explore | Où le retrouver |
+| --- | --- | --- |
+| **SmartMensa** | Projet d'équipe autour de la digitalisation de la restauration universitaire et de la prévision de la demande afin de contribuer à réduire le gaspillage alimentaire. | [GitLab](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa) |
+| **Spring Boot Application** | Développement backend en Java, API REST et intégration de MySQL. | [GitHub](https://github.com/Akepson/JavaSprintBoot) |
+| **My Assistant Bot** | Expérimentation en Python autour d'un assistant, de l'IA conversationnelle et de l'automatisation. | [GitHub](https://github.com/Akepson/MyAssisstantBot) |
+| **Personal Portfolio** | Ce site : un portfolio responsive réalisé en HTML, CSS et JavaScript natifs. | [GitHub](https://github.com/Akepson/FrontendProject) |
+
+Ces descriptions restent volontairement synthétiques. Elles pourront être enrichies avec des captures d'écran, les responsabilités exercées, les décisions techniques et les enseignements tirés de chaque projet.
+
+## Technologies
+
+- **HTML5** pour une structure de page sémantique.
+- **CSS3** pour la mise en page, le responsive, les effets visuels et les animations.
+- **JavaScript natif** pour les interactions des profils, la navigation et les comportements progressifs.
+- **Google Fonts** pour les polices Space Grotesk et DM Sans.
+
+Le projet ne dépend actuellement d'aucun framework, gestionnaire de paquets ou étape de compilation. Il s'agit d'un site statique léger.
+
+## Lancer le site en local
+
+Cloner le dépôt :
+
+```bash
+git clone https://github.com/Akepson/FrontendProject.git
+cd FrontendProject
+```
+
+Démarrer un serveur local :
+
+```bash
+python -m http.server 8000
+```
+
+Ouvrir ensuite [http://localhost:8000](http://localhost:8000) dans un navigateur.
+
+Une extension d'éditeur telle que Live Server convient également. Une connexion Internet est nécessaire pour charger les polices hébergées par Google Fonts ; la structure et les feuilles de style locales restent dans le dépôt.
+
+## Structure du projet
+
+```text
+FrontendProject/
+├── index.html          # Page principale et contenu du portfolio
+├── streaming.css       # Identité visuelle et mise en page responsive
+├── streaming.js        # Interactions légères
+├── images/             # Images déjà présentes (certaines ne sont pas utilisées)
+├── Documents/          # Documents de référence conservés
+├── README.md           # Documentation du projet (anglais)
+├── README.fr.md        # Documentation en français
+└── .gitignore          # Fichiers locaux et éditeurs à ignorer
+```
+
+## Garder un portfolio sincère et utile
+
+Un portfolio doit permettre de comprendre le travail présenté et la personne qui le réalise. Pour faire évoluer ce projet :
+
+1. Présenter le problème ou la motivation avant d'énumérer les technologies.
+2. Préciser ce qui a été réalisé individuellement et ce qui relève d'un travail d'équipe.
+3. Distinguer les projets terminés des expérimentations et des apprentissages en cours.
+4. Ajouter des résultats mesurables uniquement lorsqu'ils sont vérifiables.
+5. Garder les liens à jour et vérifier que chaque carte mène au bon dépôt.
+6. Privilégier les vraies captures d'écran et les explications aux affirmations décoratives.
+
+L'objectif est de montrer une progression avec clarté et humilité, tout en facilitant la prise de contact.
+
+## Accessibilité et maintenance
+
+La page utilise des repères sémantiques, un lien d'accès direct au contenu, des boutons natifs pour les profils interactifs et des attributs ARIA pour le menu mobile et l'état du profil sélectionné. Les préférences de réduction des animations sont également prises en compte dans les styles et le script.
+
+Avant de publier une modification, vérifier le rendu sur ordinateur et mobile, naviguer au clavier, tester chaque lien de projet et de contact, puis contrôler le menu mobile et les profils.
+
+## Déploiement
+
+Ce dépôt contient un site statique qui peut être hébergé avec GitHub Pages :
+
+1. Ouvrir les **Settings** du dépôt.
+2. Sélectionner **Pages**.
+3. Choisir **Deploy from a branch**.
+4. Sélectionner la branche `main` et le dossier `/(root)`, puis enregistrer.
+
+L'adresse publique dépend de la configuration GitHub Pages du dépôt. Aucune URL de démonstration n'est indiquée tant que le déploiement n'a pas été configuré et vérifié.
+
+## Contact
+
+- **GitHub :** [github.com/Akepson](https://github.com/Akepson)
+- **LinkedIn :** [linkedin.com/in/akepson](https://www.linkedin.com/in/akepson/)
+- **E-mail :** [blondelkepguie@yahoo.com](mailto:blondelkepguie@yahoo.com)
+
+Les retours constructifs, les idées de collaboration et les échanges autour du logiciel, de l'IA et de l'apprentissage sont les bienvenus.
+
+## Licence
+
+Aucune licence n'a encore été définie pour ce dépôt. Merci de contacter son propriétaire avant toute réutilisation ou redistribution de son contenu.

@@ -1,0 +1,23 @@
+# Editor and IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Dependencies and generated output (if introduced later)
+node_modules/
+dist/
+build/
+
+# Logs
+*.log
+
+# Local environment variables and secrets
+.env
+.env.*
+!.env.example
