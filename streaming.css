@@ -253,10 +253,6 @@ button { font: inherit; }
 .section-heading-row { margin-top: 42px; }
 .catalogue-count { color: var(--muted); white-space: nowrap; padding-bottom: 7px; }
 .catalogue-count span { color: var(--red); }
-.projects { border-top: 1px solid var(--line); }
-.section-heading-row { margin-top: 42px; }
-.catalogue-count { color: var(--muted); white-space: nowrap; padding-bottom: 7px; }
-.catalogue-count span { color: var(--red); }
 .projects-intro {
   max-width: 650px;
   margin: -4px 0 28px;
