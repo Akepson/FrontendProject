@@ -13,13 +13,13 @@ I created this portfolio to share more than a list of technologies. It brings to
 
 My current interests are **Software Engineering, Artificial Intelligence and Machine Learning**. I learn by building, experimenting, asking questions and improving what I've made. This website is one part of that process.
 
-The visual direction takes inspiration from a streaming catalogue: cinematic cover art, editorial typography, curated shelves and direct calls to action. The purpose is more personal: help each visitor find the part of my work that matters to them.
+The visual direction is built around a dark background, bold typography, red accents and illustrated project covers. The page is designed to feel personal and easy to explore, while keeping the focus on the work itself.
 
 ## The experience
 
 - **A clear introduction** — who I am, what I study and what I'm working towards.
 - **Visitor profiles** — quick paths for recruiters, developers and curious visitors. These profiles change the suggested section; they are not user accounts or authentication.
-- **Project catalogue** — a visual overview of selected individual and team projects, with links to their source repositories.
+- **Selected projects** — a visual overview of individual and team work, with links to the source repositories.
 - **Skills and learning** — a snapshot of the tools I use and the areas I'm developing.
 - **My journey** — context around my progression, rather than a list of unsupported claims.
 - **Contact links** — a direct way to continue the conversation.
@@ -44,7 +44,7 @@ A personal Java backend learning project for employee records. The repository co
 
 ### [Personal AI Assistant](https://github.com/Akepson/MyAssisstantBot)
 
-A small Python command-line assistant that connects to Ollama, uses the `llama3` model by default and streams the generated response token by token. Conversation context is held in memory while the script runs; the current implementation does not write a persistent chat transcript to a local history file.
+A small Python command-line assistant that connects to Ollama, uses the `llama3` model by default and prints the reply as it is generated, token by token. Conversation context is held in memory while the script runs; the current implementation does not write a persistent chat transcript to a local history file.
 
 **Technologies:** Python, Ollama, Llama 3. **Status:** early personal prototype.
 
@@ -91,8 +91,8 @@ You can also use an editor extension such as Live Server. An internet connection
 ```text
 FrontendProject/
 ├── index.html          # Main portfolio page and content
-├── streaming.css       # Visual system and responsive layouts
-├── streaming.js        # Small interactive behaviours
+├── portfolio.css       # Visual system and responsive layouts
+├── portfolio.js        # Small interactive behaviours
 ├── images/             # Existing image assets (not all are used by the page)
 ├── Documents/          # Retained reference material
 ├── README.md           # Project documentation (English)
