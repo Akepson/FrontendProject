@@ -1,6 +1,6 @@
 # Akepson — Portfolio personnel
 
-> **Ce n'est pas Netflix. C'est mon portfolio.**  
+> **Des projets, des idées et un parcours en construction.**  
 > Un espace personnel pour découvrir les projets, les idées et le parcours d'apprentissage derrière le code.
 
 [English](README.md) · [Français](README.fr.md)
@@ -13,13 +13,13 @@ J'ai créé ce portfolio pour présenter davantage qu'une simple liste de techno
 
 Mes centres d'intérêt actuels sont le **génie logiciel, l'intelligence artificielle et le machine learning**. J'apprends en construisant, en expérimentant, en posant des questions et en améliorant ce que je réalise. Ce site fait lui-même partie de cette démarche.
 
-Son univers visuel reprend les codes d'un catalogue de streaming : affiches cinématographiques, typographie éditoriale, sélections de projets et appels à l'action directs. Son objectif reste personnel : permettre à chaque visiteur de trouver rapidement la partie de mon travail qui l'intéresse.
+L’identité visuelle repose sur un fond sombre, une typographie affirmée, des accents rouges et des illustrations créées pour les projets. L’idée est de proposer une page personnelle, facile à parcourir, qui laisse le travail au premier plan.
 
 ## L'expérience proposée
 
 - **Une introduction claire** — qui je suis, ce que j'étudie et vers quoi je souhaite évoluer.
 - **Des profils de visite** — des raccourcis pour les recruteurs, les développeurs et les visiteurs curieux. Ils orientent vers différentes rubriques ; ce ne sont ni des comptes utilisateurs ni un système d'authentification.
-- **Un catalogue de projets** — une présentation visuelle de projets individuels et collectifs, avec des liens vers leurs dépôts.
+- **Les projets sélectionnés** — une présentation visuelle de projets individuels et collectifs, avec des liens vers leurs dépôts.
 - **Les compétences et l'apprentissage** — un aperçu des outils que j'utilise et des domaines que je développe.
 - **Mon parcours** — du contexte sur ma progression, plutôt qu'une accumulation de déclarations invérifiables.
 - **Des liens de contact** — pour poursuivre simplement la conversation.
@@ -44,7 +44,7 @@ Un projet personnel d'apprentissage du backend Java, centré sur la gestion de f
 
 ### [Assistant personnel basé sur l'IA](https://github.com/Akepson/MyAssisstantBot)
 
-Un petit assistant Python en ligne de commande qui se connecte à Ollama, utilise le modèle `llama3` par défaut et affiche la réponse progressivement, jeton par jeton. Le contexte de conversation reste en mémoire pendant l'exécution du script ; l'implémentation actuelle n'écrit pas d'historique persistant dans un fichier local.
+Un petit assistant Python en ligne de commande qui se connecte à Ollama, utilise le modèle `llama3` par défaut et affiche la réponse au fur et à mesure, jeton par jeton. Le contexte de conversation reste en mémoire pendant l'exécution du script ; l'implémentation actuelle n'écrit pas d'historique persistant dans un fichier local.
 
 **Technologies :** Python, Ollama, Llama 3. **Statut :** premier prototype personnel.
 
@@ -91,8 +91,8 @@ Une extension d'éditeur telle que Live Server convient également. Une connexio
 ```text
 FrontendProject/
 ├── index.html          # Page principale et contenu du portfolio
-├── streaming.css       # Identité visuelle et mise en page responsive
-├── streaming.js        # Interactions légères
+├── portfolio.css       # Identité visuelle et mise en page responsive
+├── portfolio.js        # Interactions légères
 ├── images/             # Images déjà présentes (certaines ne sont pas utilisées)
 ├── Documents/          # Documents de référence conservés
 ├── README.md           # Documentation du projet (anglais)
