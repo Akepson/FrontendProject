@@ -193,6 +193,14 @@ button { font: inherit; }
 .section-index { color: var(--red); }
 .section-aside { color: var(--subtle); text-align: right; font-size: .59rem; }
 .profiles { padding-top: 44px; }
+.profiles.entry-screen {
+  min-height: calc(100svh - 78px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 105px;
+  padding-bottom: 44px;
+}
 .profiles-heading, .section-heading-row {
   display: flex; align-items: end; justify-content: space-between; gap: 35px; margin: 48px 0 28px;
 }
@@ -678,6 +686,11 @@ button { font: inherit; }
   .note-bottom { left: -8%; }
   .section-shell { padding: 70px 24px; }
   .profiles { padding-top: 36px; }
+  .profiles.entry-screen {
+    min-height: calc(100svh - 70px);
+    padding-top: 92px;
+    padding-bottom: 44px;
+  }
   .profiles-heading, .section-heading-row { align-items: flex-start; flex-direction: column; gap: 13px; margin-top: 35px; }
   .profiles-heading h2, .section-heading-row h2, .story-heading h2, .journey-heading h2 { font-size: clamp(2.5rem, 10vw, 3.8rem); }
   .profiles-intro, .skills-intro { max-width: 470px; }
