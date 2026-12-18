@@ -18,7 +18,7 @@ The visual direction is built around a dark background, bold typography, red acc
 ## The experience
 
 - **A clear introduction** — who I am, what I study and what I'm working towards.
-- **Visitor profiles** — quick paths for recruiters, developers and curious visitors. These profiles change the suggested section; they are not user accounts or authentication.
+- **Profile-first landing page** — visitors choose Recruiter, Developer or Curious mind and get a direct starting point for the parts of the portfolio most relevant to them. This is navigation, not user accounts or authentication.
 - **Selected projects** — a visual overview of individual and team work, with links to the source repositories.
 - **Skills and learning** — a snapshot of the tools I use and the areas I'm developing.
 - **My journey** — context around my progression, rather than a list of unsupported claims.
