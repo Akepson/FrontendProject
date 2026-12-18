@@ -18,7 +18,7 @@ L’identité visuelle repose sur un fond sombre, une typographie affirmée, des
 ## L'expérience proposée
 
 - **Une introduction claire** — qui je suis, ce que j'étudie et vers quoi je souhaite évoluer.
-- **Des profils de visite** — des raccourcis pour les recruteurs, les développeurs et les visiteurs curieux. Ils orientent vers différentes rubriques ; ce ne sont ni des comptes utilisateurs ni un système d'authentification.
+- **Une page d'accueil par profils** — les visiteurs choisissent Recruiter, Developer ou Curious mind et sont dirigés vers les rubriques du portfolio qui correspondent le mieux à leur intérêt. Il s'agit d'une navigation, pas de comptes utilisateurs ni d'un système d'authentification.
 - **Les projets sélectionnés** — une présentation visuelle de projets individuels et collectifs, avec des liens vers leurs dépôts.
 - **Les compétences et l'apprentissage** — un aperçu des outils que j'utilise et des domaines que je développe.
 - **Mon parcours** — du contexte sur ma progression, plutôt qu'une accumulation de déclarations invérifiables.
