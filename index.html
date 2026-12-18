@@ -15,16 +15,16 @@
   <script src="portfolio.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#profiles">Skip to content</a>
 
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Akepson home">
+    <a class="brand" href="#profiles" aria-label="Akepson — back to start">
       <span class="brand-mark">AK</span>
       <span class="brand-name">AKEPSON<span class="brand-dot">.</span></span>
     </a>
 
     <nav class="main-nav" id="mainNav" aria-label="Main navigation">
-      <a href="#profiles">Profiles</a>
+      <a href="#profiles">Start</a>
       <a href="#story">The story</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
@@ -40,7 +40,45 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top" aria-labelledby="heroTitle">
+    <section class="profiles section-shell entry-screen" id="profiles" aria-labelledby="profilesTitle">
+      <div class="section-topline">
+        <span class="section-index">00 / CHOOSE YOUR VIEW</span>
+        <span class="section-aside">START WHERE YOU LIKE.</span>
+      </div>
+      <div class="profiles-heading">
+        <div>
+          <p class="eyebrow">WELCOME TO MY WORLD</p>
+          <h2 id="profilesTitle">What brings you <span class="accent">here?</span></h2>
+        </div>
+        <p class="profiles-intro">Choose a profile below and I’ll take you to the part of my portfolio that makes the most sense for you.</p>
+      </div>
+
+      <div class="profile-grid" role="group" aria-label="Choose a visitor profile">
+        <button class="profile-card is-selected" type="button" data-profile="recruiter" aria-pressed="true">
+          <span class="profile-avatar avatar-recruiter" aria-hidden="true"><span>R</span><i></i></span>
+          <span class="profile-label">Recruiter</span>
+          <span class="profile-hint">The bigger picture</span>
+        </button>
+        <button class="profile-card" type="button" data-profile="developer" aria-pressed="false">
+          <span class="profile-avatar avatar-developer" aria-hidden="true"><span>{ }</span><i></i></span>
+          <span class="profile-label">Developer</span>
+          <span class="profile-hint">Under the hood</span>
+        </button>
+        <button class="profile-card" type="button" data-profile="explorer" aria-pressed="false">
+          <span class="profile-avatar avatar-explorer" aria-hidden="true"><span>✳</span><i></i></span>
+          <span class="profile-label">Curious mind</span>
+          <span class="profile-hint">The journey so far</span>
+        </button>
+      </div>
+
+      <div class="profile-insight" aria-live="polite">
+        <div class="insight-marker"><span></span> YOUR STARTING POINT</div>
+        <p id="profileMessage">Get a quick introduction, then explore my projects, skills and contact details.</p>
+        <a id="profileLink" href="#intro">Continue as a recruiter <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="hero" id="intro" aria-labelledby="heroTitle">
       <div class="hero-copy">
         <p class="eyebrow"><span class="live-dot"></span> COMPUTER SCIENCE STUDENT <span class="eyebrow-year">— KAISERSLAUTERN, DE</span></p>
 
@@ -97,44 +135,6 @@
         <div class="floating-note note-top"><span class="note-symbol">✳</span><span>LEARNING<br>BY DOING</span></div>
         <div class="floating-note note-bottom"><span class="note-code">&lt;/&gt;</span><span>CODE. LEARN.<br>REPEAT.</span></div>
         <p class="art-caption"><span class="caption-dot"></span> A LITTLE ABOUT ME <span>— AND WHAT I’M BUILDING</span></p>
-      </div>
-    </section>
-
-    <section class="profiles section-shell" id="profiles" aria-labelledby="profilesTitle">
-      <div class="section-topline">
-        <span class="section-index">00 / CHOOSE YOUR VIEW</span>
-        <span class="section-aside">START WHERE YOU LIKE.</span>
-      </div>
-      <div class="profiles-heading">
-        <div>
-          <p class="eyebrow">WELCOME TO MY WORLD</p>
-          <h2 id="profilesTitle">What brings you <span class="accent">here?</span></h2>
-        </div>
-        <p class="profiles-intro">Choose what you’d like to see first. I’ve made a few starting points depending on what interests you.</p>
-      </div>
-
-      <div class="profile-grid" role="group" aria-label="Choose a visitor profile">
-        <button class="profile-card is-selected" type="button" data-profile="recruiter" aria-pressed="true">
-          <span class="profile-avatar avatar-recruiter" aria-hidden="true"><span>R</span><i></i></span>
-          <span class="profile-label">Recruiter</span>
-          <span class="profile-hint">The bigger picture</span>
-        </button>
-        <button class="profile-card" type="button" data-profile="developer" aria-pressed="false">
-          <span class="profile-avatar avatar-developer" aria-hidden="true"><span>{ }</span><i></i></span>
-          <span class="profile-label">Developer</span>
-          <span class="profile-hint">Under the hood</span>
-        </button>
-        <button class="profile-card" type="button" data-profile="explorer" aria-pressed="false">
-          <span class="profile-avatar avatar-explorer" aria-hidden="true"><span>✳</span><i></i></span>
-          <span class="profile-label">Curious mind</span>
-          <span class="profile-hint">The journey so far</span>
-        </button>
-      </div>
-
-      <div class="profile-insight" aria-live="polite">
-        <div class="insight-marker"><span></span> YOUR VIEW</div>
-        <p id="profileMessage">Start with a few projects and the skills I’m building along the way.</p>
-        <a id="profileLink" href="#projects">See the projects <span aria-hidden="true">↗</span></a>
       </div>
     </section>
 
@@ -401,7 +401,7 @@
   </main>
 
   <footer class="site-footer">
-    <a class="footer-brand" href="#top">AKEPSON<span>.</span></a>
+    <a class="footer-brand" href="#profiles">AKEPSON<span>.</span></a>
     <p>Made while learning. Improved one commit at a time.</p>
     <span>© <span id="currentYear">2026</span> Akepson</span>
   </footer>
