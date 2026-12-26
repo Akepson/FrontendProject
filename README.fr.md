@@ -50,13 +50,13 @@ Un petit assistant Python en ligne de commande qui se connecte à Ollama, utilis
 
 **Technologies :** Python, Ollama, Llama 3. **Statut :** premier prototype personnel.
 
-### [ASCII Christmas Animation](https://github.com/Akepson/ascii-christmas-animation)
+### [Speech & LLM Quality Lab](https://github.com/MrNague/speech-llm-quality-lab)
 
-Un projet d'ingénierie créative qui transforme une référence visuelle en animation ASCII au format portrait. La [PR de travail #11](https://github.com/Akepson/ascii-christmas-animation/pull/11) décrit une composition de 1080 × 1920, une cible de 60 FPS, une séquence d'environ 18 secondes, une révélation par particules, des éléments animés et un export H.264.
+Un projet de recherche en équipe qui étudie l'effet des erreurs de reconnaissance vocale sur les réponses produites par une IA. Une même question en français est testée à l'écrit et à l'oral ; la version parlée passe par Whisper, puis l'évaluation prévue compare les méthodes de recherche BM25, dense et hybride sur des guides publics en français.
 
-La PR indique **87 tests réussis sur Python 3.10, 3.11 et 3.12**. Le rendu maître en pleine résolution doit encore être inspecté visuellement et les performances doivent être profilées ; le projet est donc présenté comme étant en cours de développement.
+**État actuel :** la validation audio, un pilote de transcription avec Whisper et l'évaluation WER/CER sont indiqués comme fonctionnels. Le design de l'interface est prêt, mais il utilise des données fictives. La recherche documentaire, les réponses de l'IA et l'interface connectée restent planifiées ; aucun résultat RAG n'est encore disponible.
 
-**Technologies :** Python, Pillow, NumPy, FFmpeg. **Statut :** développement actif.
+**Technologies et méthodes :** Python 3.11, Whisper, WER/CER ; comparaison BM25, recherche dense et hybride prévue. **Statut :** prototype de recherche.
 
 Les couvertures visuelles du portfolio sont des illustrations éditoriales créées pour le site, et non des captures d'écran des applications. De vraies captures pourront être ajoutées lorsqu'elles seront disponibles et vérifiées.
 
