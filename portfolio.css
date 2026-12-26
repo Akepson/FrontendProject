@@ -1020,3 +1020,19 @@ button { font: inherit; }
   .overview-card, .curiosity-card { padding: 21px; }
   .curiosity-card p { min-height: 0; }
 }
+
+
+/* Keep the cover focused on the question and the three choices. */
+.cover-screen { justify-content: flex-start; }
+.cover-header { min-height: 36px; justify-content: flex-start; }
+.cover-main { flex: 1; align-items: center; }
+.cover-main .profiles.entry-screen { padding: 28px 0; }
+.cover-main .section-topline,
+.cover-main .profiles-heading .eyebrow,
+.cover-main .profiles-intro,
+.cover-footer { display: none; }
+.cover-main .profiles-heading { margin: 0 0 42px; }
+@media (max-width: 760px) {
+  .cover-main .profiles-heading { margin-bottom: 27px; }
+  .cover-main .profiles.entry-screen { padding: 20px 0; }
+}
