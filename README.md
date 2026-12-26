@@ -18,7 +18,7 @@ The visual direction is built around a dark background, bold typography, red acc
 ## The experience
 
 - **A clear introduction** — who I am, what I study and what I'm working towards.
-- **Profile-first landing page** — visitors choose Recruiter, Developer or Curious mind and get a direct starting point for the parts of the portfolio most relevant to them. This is navigation, not user accounts or authentication.
+- **A cover page with three separate experiences** — the root page shows only the “What brings you here?” question and the Recruiter, Developer and Curious mind choices. Each choice opens its own page, with content tailored to that visitor. A link on every experience returns to the cover page.
 - **Selected projects** — a visual overview of individual and team work, with links to the source repositories.
 - **Skills and learning** — a snapshot of the tools I use and the areas I'm developing.
 - **My journey** — context around my progression, rather than a list of unsupported claims.
@@ -64,7 +64,7 @@ The cover illustrations in the portfolio are editorial artwork built for the pag
 
 - **HTML5** for semantic page structure.
 - **CSS3** for layout, responsive styling, visual effects and animation.
-- **Vanilla JavaScript** for visitor-profile interactions, navigation and progressive enhancement.
+- **Vanilla JavaScript** for the responsive navigation, reveal transitions and small shared interactions.
 - **Google Fonts** for the Space Grotesk and DM Sans typefaces.
 
 There is currently no framework, package manager or build step. The site is designed to run as a lightweight static website.
