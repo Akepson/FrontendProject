@@ -852,3 +852,171 @@ button { font: inherit; }
 }
 
 
+
+
+/* Profile-selection cover */
+.cover-screen {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: min(100%, 1280px);
+  min-height: 100svh;
+  margin: 0 auto;
+  padding: clamp(24px, 5vw, 62px) clamp(24px, 6vw, 76px) 25px;
+}
+.cover-header, .cover-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.cover-meta, .cover-footer {
+  color: var(--subtle);
+  font-size: .59rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+.cover-meta span { color: var(--red); padding: 0 5px; }
+.cover-main {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  width: 100%;
+}
+.cover-main .profiles {
+  width: 100%;
+  padding: 0;
+}
+.cover-main .profiles.entry-screen {
+  min-height: 0;
+  padding: 48px 0;
+}
+.cover-main .section-topline {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.cover-main .profiles-heading {
+  align-items: center;
+  flex-direction: column;
+  gap: 0;
+  margin: 42px 0 38px;
+  text-align: center;
+}
+.cover-main .profiles-heading h1 {
+  margin: 0;
+  font: 700 clamp(3rem, 7vw, 5.7rem)/1.02 var(--font-display);
+  letter-spacing: -.075em;
+}
+.cover-main .profiles-heading .eyebrow { justify-content: center; }
+.cover-main .profiles-intro {
+  max-width: 520px;
+  margin: 18px auto 0;
+  font-size: .92rem;
+}
+.cover-main .profile-grid {
+  max-width: 1040px;
+  margin: 0 auto;
+  gap: 18px;
+}
+.cover-main .profile-card {
+  min-height: 230px;
+  padding: 27px 20px;
+  text-decoration: none;
+  text-align: center;
+}
+.cover-main .profile-avatar { width: 86px; height: 86px; }
+.cover-main .profile-label { font-size: 1rem; }
+.cover-main .profile-hint { max-width: 230px; font-size: .72rem; }
+.cover-footer { padding-top: 20px; border-top: 1px solid var(--line); }
+
+/* Distinct visitor experiences */
+.footer-view-link {
+  color: var(--muted);
+  font-size: .64rem;
+  text-decoration: none;
+}
+.footer-view-link:hover { color: var(--red); }
+.overview-grid, .curiosity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  margin-top: 32px;
+}
+.overview-card, .curiosity-card {
+  min-width: 0;
+  padding: 25px;
+  border: 1px solid var(--line);
+  background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+  transition: transform .24s ease, border-color .24s ease;
+}
+.overview-card:hover, .curiosity-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(239,68,56,.45);
+}
+.overview-card-featured { border-color: rgba(239,68,56,.36); }
+.overview-kicker {
+  display: block;
+  color: var(--red);
+  font-size: .57rem;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+.overview-card h3, .curiosity-card h3 {
+  margin: 11px 0 9px;
+  font: 700 1.28rem/1.2 var(--font-display);
+  letter-spacing: -.035em;
+}
+.overview-card p, .curiosity-card p {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: .8rem;
+  line-height: 1.8;
+}
+.overview-card .tag-list, .curiosity-card .tag-list { margin: 15px 0 5px; }
+.overview-card .project-link, .curiosity-card .project-link { margin-top: 15px; }
+.curiosities { border-top: 1px solid var(--line); }
+.curiosity-card { padding: 28px; }
+.curiosity-card h3 { max-width: 440px; font-size: 1.42rem; }
+.curiosity-card p { min-height: 125px; }
+.experience-page .hero { scroll-margin-top: 78px; }
+.experience-page .section-shell { scroll-margin-top: 70px; }
+
+@media (max-width: 760px) {
+  .cover-screen { min-height: 100svh; padding: 22px 22px 18px; }
+  .cover-meta { font-size: .48rem; }
+  .cover-main .profiles.entry-screen { padding: 34px 0; }
+  .cover-main .section-topline { gap: 12px; }
+  .cover-main .section-aside { font-size: .48rem; }
+  .cover-main .profiles-heading { margin: 30px 0 25px; }
+  .cover-main .profiles-heading h1 { font-size: clamp(2.8rem, 11vw, 4.2rem); }
+  .cover-main .profiles-intro { font-size: .8rem; }
+  .cover-main .profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 460px;
+    gap: 10px;
+  }
+  .cover-main .profile-card {
+    min-height: 0;
+    grid-template-columns: 61px 1fr;
+    grid-template-areas: "avatar label" "avatar hint";
+    justify-items: start;
+    align-items: center;
+    gap: 2px 14px;
+    padding: 13px 15px;
+    text-align: left;
+  }
+  .cover-main .profile-avatar {
+    grid-area: avatar;
+    width: 57px;
+    height: 57px;
+    margin: 0;
+    font-size: 1.35rem;
+  }
+  .cover-main .profile-label { grid-area: label; font-size: .88rem; }
+  .cover-main .profile-hint { grid-area: hint; max-width: none; font-size: .66rem; }
+  .cover-footer { align-items: flex-start; font-size: .45rem; line-height: 1.6; }
+  .cover-footer span:last-child { text-align: right; }
+  .overview-grid, .curiosity-grid { grid-template-columns: 1fr; gap: 12px; }
+  .overview-card, .curiosity-card { padding: 21px; }
+  .curiosity-card p { min-height: 0; }
+}

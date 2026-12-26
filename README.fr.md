@@ -18,7 +18,7 @@ L’identité visuelle repose sur un fond sombre, une typographie affirmée, des
 ## L'expérience proposée
 
 - **Une introduction claire** — qui je suis, ce que j'étudie et vers quoi je souhaite évoluer.
-- **Une page d'accueil par profils** — les visiteurs choisissent Recruiter, Developer ou Curious mind et sont dirigés vers les rubriques du portfolio qui correspondent le mieux à leur intérêt. Il s'agit d'une navigation, pas de comptes utilisateurs ni d'un système d'authentification.
+- **Une page de couverture avec trois expériences distinctes** — la page d'accueil affiche uniquement la question « What brings you here? » et les choix Recruiter, Developer et Curious mind. Chaque choix ouvre sa propre page, avec un contenu adapté à ce visiteur. Un lien permet de revenir à la page de couverture depuis chaque expérience.
 - **Les projets sélectionnés** — une présentation visuelle de projets individuels et collectifs, avec des liens vers leurs dépôts.
 - **Les compétences et l'apprentissage** — un aperçu des outils que j'utilise et des domaines que je développe.
 - **Mon parcours** — du contexte sur ma progression, plutôt qu'une accumulation de déclarations invérifiables.
@@ -64,7 +64,7 @@ Les couvertures visuelles du portfolio sont des illustrations éditoriales cré�
 
 - **HTML5** pour une structure de page sémantique.
 - **CSS3** pour la mise en page, le responsive, les effets visuels et les animations.
-- **JavaScript natif** pour les interactions des profils, la navigation et les comportements progressifs.
+- **JavaScript natif** pour la navigation responsive, les animations d'apparition et les interactions communes.
 - **Google Fonts** pour les polices Space Grotesk et DM Sans.
 
 Le projet ne dépend actuellement d'aucun framework, gestionnaire de paquets ou étape de compilation. Il s'agit d'un site statique léger.
@@ -92,9 +92,12 @@ Une extension d'éditeur telle que Live Server convient également. Une connexio
 
 ```text
 FrontendProject/
-├── index.html          # Page principale et contenu du portfolio
-├── portfolio.css       # Identité visuelle et mise en page responsive
-├── portfolio.js        # Interactions légères
+├── index.html          # Page de couverture et choix du profil
+├── recruiter.html      # Vue d'ensemble, projets et compétences pour les recruteurs
+├── developer.html      # Détails techniques des projets et technologies
+├── curious.html        # Présentation personnelle, intérêts et parcours d'apprentissage
+├── portfolio.css       # Identité visuelle partagée et mise en page responsive
+├── portfolio.js        # Navigation et interactions communes
 ├── images/             # Images déjà présentes (certaines ne sont pas utilisées)
 ├── Documents/          # Documents de référence conservés
 ├── README.md           # Documentation du projet (anglais)
@@ -117,9 +120,9 @@ L'objectif est de montrer une progression avec clarté et humilité, tout en fac
 
 ## Accessibilité et maintenance
 
-La page utilise des repères sémantiques, un lien d'accès direct au contenu, des boutons natifs pour les profils interactifs, des panneaux de détails natifs pour les projets et des attributs ARIA pour le menu mobile et l'état du profil sélectionné. Les préférences de réduction des animations sont également prises en compte dans les styles et le script.
+Les pages utilisent des repères sémantiques, des liens d'accès direct au contenu, des liens natifs pour la navigation, des panneaux de détails natifs pour les projets et des attributs ARIA pour le menu mobile. Les préférences de réduction des animations sont également prises en compte dans les styles et le script.
 
-Avant de publier une modification, vérifier le rendu sur ordinateur et mobile, naviguer au clavier, tester chaque lien de projet et de contact, puis contrôler le menu mobile et les profils.
+Avant de publier une modification, vérifier les quatre pages sur ordinateur et mobile, naviguer au clavier, tester chaque lien de projet et de contact, puis contrôler les menus mobiles et les liens de retour vers la page de couverture.
 
 ## Déploiement
 
