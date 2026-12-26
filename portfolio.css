@@ -492,57 +492,78 @@ button { font: inherit; }
   font-size: 2.25rem;
 }
 .art-title-light span { display: inline; color: var(--red); }
-.art-ascii {
+.art-speech {
   background:
-    radial-gradient(ellipse at 50% 40%, rgba(239,68,56,.32), transparent 37%),
-    radial-gradient(ellipse at 75% 78%, rgba(230,194,111,.16), transparent 34%),
-    linear-gradient(145deg, #26303a, #141720 58%, #0c0d12);
+    radial-gradient(ellipse at 50% 29%, rgba(88,174,166,.33), transparent 37%),
+    radial-gradient(ellipse at 82% 76%, rgba(239,68,56,.17), transparent 34%),
+    linear-gradient(145deg, #263b40, #172329 58%, #0c0d12);
 }
-.art-ascii::after {
+.art-speech::after {
   background:
-    linear-gradient(180deg, rgba(5,6,9,.03) 20%, rgba(5,6,9,.78) 100%),
-    repeating-linear-gradient(0deg, transparent 0 3px, rgba(255,255,255,.045) 4px);
+    linear-gradient(180deg, rgba(5,6,9,.02) 10%, rgba(5,6,9,.82) 100%),
+    repeating-linear-gradient(0deg, transparent 0 3px, rgba(255,255,255,.035) 4px);
 }
-.ascii-spark {
+.speech-wave {
   position: absolute;
-  top: 19%;
+  top: 18%;
   left: 50%;
   z-index: 1;
-  color: #f8d990;
-  font-size: 3.2rem;
-  text-shadow: 0 0 12px rgba(255,216,139,.8), 0 0 35px rgba(255,160,79,.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 66px;
   transform: translateX(-50%);
 }
-.ascii-tree {
+.speech-wave i {
+  display: block;
+  width: 4px;
+  height: 20px;
+  border-radius: 4px;
+  background: #9bd9cf;
+  box-shadow: 0 0 12px rgba(123,216,200,.5);
+}
+.speech-wave i:nth-child(3n) { height: 43px; }
+.speech-wave i:nth-child(4n) { height: 58px; }
+.speech-wave i:nth-child(5n) { height: 31px; }
+.speech-wave i:nth-child(7n) { height: 50px; }
+.speech-comparison {
   position: absolute;
-  top: 20%;
-  left: 50%;
-  z-index: 1;
-  color: #a7d7bd;
-  font: 700 clamp(.76rem, 1.5vw, 1rem)/1.12 "Courier New", monospace;
-  text-align: center;
-  white-space: pre;
-  text-shadow: 0 0 12px rgba(121,205,158,.45);
-  transform: translateX(-50%);
+  z-index: 2;
+  top: 43%;
+  left: 9%;
+  right: 9%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 7px;
+  border: 1px solid rgba(255,255,255,.13);
+  background: rgba(7,12,16,.5);
+  color: rgba(255,255,255,.8);
+  font: 600 .66rem var(--font-display);
+  letter-spacing: .01em;
 }
-.ascii-title {
+.speech-comparison b { color: var(--yellow); }
+.speech-comparison strong { color: #ff9988; }
+.speech-title {
   position: absolute;
   left: 9%;
-  bottom: 17%;
+  bottom: 14%;
   z-index: 2;
   color: #fff;
-  font: 700 clamp(1.7rem, 2.5vw, 2.55rem)/.87 var(--font-display);
+  font: 700 clamp(1.5rem, 2.35vw, 2.4rem)/.91 var(--font-display);
   letter-spacing: -.075em;
 }
-.ascii-title b { color: #ef7664; }
-.ascii-spec {
+.speech-title b { color: #91d6cc; }
+.speech-meta {
   position: absolute;
   z-index: 2;
   left: 10%;
-  bottom: 8%;
-  color: rgba(255,255,255,.72);
-  font: 700 .53rem var(--font-display);
-  letter-spacing: .1em;
+  bottom: 7%;
+  color: rgba(255,255,255,.7);
+  font: 700 .48rem var(--font-display);
+  letter-spacing: .09em;
 }
 .project-info { padding: 17px 16px 18px; }
 .project-title-line {
@@ -799,8 +820,8 @@ button { font: inherit; }
   .project-card .project-link { font-size: .63rem; }
   .project-details summary { font-size: .65rem; }
   .project-detail-body p { font-size: .65rem; }
-  .ascii-title { font-size: clamp(1.45rem, 6vw, 2.1rem); }
-  .ascii-tree { font-size: .75rem; }
+  .speech-title { font-size: clamp(1.35rem, 5.7vw, 2rem); }
+  .speech-comparison { gap: 5px; font-size: .6rem; }
   .project-count { display: none; }
   .skill-grid { grid-template-columns: repeat(2, 1fr); }
   .skill-card, .skill-card:nth-child(4), .skill-card:nth-child(5) { grid-column: span 1; min-height: 215px; padding: 15px; }
