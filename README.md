@@ -34,13 +34,15 @@ A university canteen initiative focused on digitalising parts of the canteen wor
 
 **Project context:** team project · **Technologies shown in the portfolio:** Java, Spring Boot, REST API.
 
-### [Employee Management API](https://github.com/Akepson/JavaSprintBoot)
+### [YAMOO DRIVE — vehicle-rental platform](https://github.com/aroldtsatio/Yamo_Drive)
 
-A personal Java backend learning project for employee records. The repository contains an `EmployeeController`, an `EmployeeService` and a Spring Data JPA repository. The controller exposes create, list, retrieve-by-ID and update routes.
+YAMOO DRIVE is a vehicle-rental platform designed for an agency in Cameroon. It brings fleet management, customer bookings, payments and rental operations together, with a responsive customer website, mobile apps and an administration dashboard.
 
-**Current data configuration:** the checked `application.properties` uses an in-memory H2 datasource. A MySQL connector is present in the Maven dependencies, but MySQL is not the active datasource in that configuration. A delete operation exists in the service, but the controller does not currently expose a DELETE route.
+The README describes a Java 21 and Spring Boot backend with PostgreSQL and Flyway. Vehicle management, availability, booking workflows, authentication, and rental handover/return processes are implemented and verified locally. The administration dashboard uses React and TypeScript; the customer website uses Next.js and supports French and English.
 
-**Technologies:** Java, Spring Boot, Spring Data JPA, H2.
+**Still pending:** mobile device and release validation, real payment-provider activation (MTN, Orange and Visa/Mastercard are currently represented by an API/ledger contract and test simulation), external notification delivery, and verification of hosted CI.
+
+**Technologies:** Java 21, Spring Boot, PostgreSQL, Flyway, Spring Security/JWT, React, TypeScript, Next.js, React Native, Expo.
 
 ### [Personal AI Assistant](https://github.com/Akepson/MyAssisstantBot)
 

@@ -376,6 +376,90 @@ button { font: inherit; }
 }
 .art-code b { color: #fff; font-weight: 700; }
 .art-code i { color: #e6cd79; font-style: normal; }
+
+.art-yamoo {
+  background:
+    radial-gradient(ellipse at 70% 27%, rgba(226,177,103,.34), transparent 34%),
+    radial-gradient(ellipse at 23% 78%, rgba(86,154,151,.23), transparent 36%),
+    linear-gradient(145deg, #30363a, #1d272c 58%, #101117);
+}
+.yamoo-route {
+  position: absolute;
+  top: 20%;
+  left: 18%;
+  width: 64%;
+  height: 39%;
+  border: 1px solid rgba(242,211,155,.58);
+  border-radius: 50%;
+  transform: rotate(-24deg);
+  box-shadow: 0 0 30px rgba(220,172,105,.12);
+}
+.yamoo-route i, .yamoo-route b, .yamoo-route em {
+  position: absolute;
+  display: block;
+  border: 1px solid rgba(242,211,155,.32);
+  border-radius: 50%;
+}
+.yamoo-route i { inset: 12px -18px; transform: rotate(43deg); }
+.yamoo-route b { inset: -14px 28px; transform: rotate(-35deg); }
+.yamoo-route em {
+  width: 9px;
+  height: 9px;
+  top: 14%;
+  right: 12%;
+  background: #e8c85b;
+  box-shadow: 0 0 14px rgba(232,200,91,.8);
+}
+.yamoo-car {
+  position: absolute;
+  z-index: 1;
+  top: 28%;
+  left: 50%;
+  width: 116px;
+  height: 43px;
+  border: 1px solid rgba(255,255,255,.82);
+  border-radius: 15px 19px 9px 9px;
+  background: linear-gradient(145deg, rgba(233,239,231,.92), rgba(112,146,144,.68));
+  box-shadow: 0 12px 35px rgba(0,0,0,.26), 0 0 25px rgba(232,200,91,.15);
+  transform: translateX(-50%);
+}
+.yamoo-car::before {
+  content: "";
+  position: absolute;
+  left: 25%;
+  top: -17px;
+  width: 50%;
+  height: 20px;
+  border: 1px solid rgba(255,255,255,.62);
+  border-bottom: 0;
+  border-radius: 22px 22px 0 0;
+  background: linear-gradient(145deg, rgba(201,221,214,.9), rgba(71,104,111,.8));
+}
+.yamoo-car i, .yamoo-car b {
+  position: absolute;
+  bottom: -6px;
+  width: 17px;
+  height: 12px;
+  border-radius: 5px;
+  background: #12151a;
+  border: 2px solid #718487;
+}
+.yamoo-car i { left: 17px; }
+.yamoo-car b { right: 17px; }
+.yamoo-title {
+  position: absolute;
+  z-index: 2;
+  left: 9%;
+  bottom: 13%;
+  color: #fff;
+  font: 700 clamp(2rem, 3vw, 3rem)/.87 var(--font-display);
+  letter-spacing: -.075em;
+}
+.yamoo-title strong {
+  color: #e8c85b;
+  font-weight: 700;
+}
+
 .art-assistant {
   background: radial-gradient(circle at center, rgba(178,53,52,.65), transparent 35%),
     linear-gradient(145deg, #4a242c, #211c27 65%, #111116);

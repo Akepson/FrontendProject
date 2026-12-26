@@ -207,26 +207,28 @@
         </article>
 
         <article class="project-card">
-          <a class="project-art art-spring" href="https://github.com/Akepson/JavaSprintBoot" target="_blank" rel="noopener noreferrer" aria-label="Open Employee Management API source code on GitHub">
-            <span class="art-label">BACKEND PRACTICE</span>
+          <a class="project-art art-yamoo" href="https://github.com/aroldtsatio/Yamo_Drive" target="_blank" rel="noopener noreferrer" aria-label="Open YAMOO DRIVE repository on GitHub">
+            <span class="art-label">VEHICLE RENTAL PLATFORM</span>
             <span class="art-number">02</span>
-            <span class="art-code">GET /employees<br><b>POST</b> /employees/add<br><i>PUT /employees/{id}</i><br>→ 200 OK</span>
+            <span class="yamoo-route" aria-hidden="true"><i></i><b></b><em></em></span>
+            <span class="yamoo-car" aria-hidden="true"><i></i><b></b></span>
+            <span class="yamoo-title">YAMOO<br><strong>DRIVE</strong></span>
             <span class="art-open" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
-            <div class="project-title-line"><h3>Employee Management API</h3><span class="project-type type-solo">PERSONAL</span></div>
-            <p>I built this Spring Boot API to practise everyday backend tasks: adding employee records, listing them, finding one by ID and updating it.</p>
-            <div class="tag-list"><span>Java</span><span>Spring Boot</span><span>Spring Data JPA</span><span>H2</span></div>
+            <div class="project-title-line"><h3>YAMOO DRIVE</h3><span class="project-type type-lab">IN DEVELOPMENT</span></div>
+            <p>A vehicle-rental platform for Cameroon, bringing vehicle listings, bookings and rental operations together for customers and agency staff.</p>
+            <div class="tag-list"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Next.js</span><span>React Native</span></div>
             <details class="project-details">
               <summary>Behind the project <span aria-hidden="true">＋</span></summary>
               <div class="project-detail-body">
-                <div><b>Why I built it</b><p>I wanted hands-on practice with the structure of a Java backend and the way an API connects to its data layer.</p></div>
-                <div><b>How it works</b><p>The controller receives the HTTP requests, the service handles the operations, and Spring Data JPA takes care of working with the database.</p></div>
-                <div><b>What works so far</b><p>You can create an employee, list all employees, look one up by ID and update a record. There is a delete method in the service, but I have not exposed a DELETE endpoint in the controller.</p></div>
-                <div><b>Database</b><p>The current configuration uses an in-memory H2 database. The MySQL driver is included in Maven, but MySQL is not the active database setup.</p></div>
+                <div><b>The idea</b><p>YAMOO DRIVE is designed for a rental agency managing its own fleet. The goal is to bring vehicle management, customer bookings, payments and day-to-day rental operations into one service.</p></div>
+                <div><b>The backend</b><p>The documented backend uses Java 21, Spring Boot and PostgreSQL. Vehicle management, availability checks, booking workflows, authentication and rental handover/return processes are implemented and verified locally.</p></div>
+                <div><b>Customer and staff apps</b><p>The project includes a bilingual Next.js customer website, a React and TypeScript administration dashboard, and an Expo mobile application. The website and dashboard are implemented; mobile device and release validation is still pending.</p></div>
+                <div><b>What is still pending</b><p>MTN, Orange and card payments have an API/ledger contract and test simulation, but real payment providers are disabled. External notification delivery is also disabled, and the hosted CI result remains unverified.</p></div>
               </div>
             </details>
-            <a class="project-link" href="https://github.com/Akepson/JavaSprintBoot" target="_blank" rel="noopener noreferrer">Explore the source code <span aria-hidden="true">↗</span></a>
+            <a class="project-link" href="https://github.com/aroldtsatio/Yamo_Drive" target="_blank" rel="noopener noreferrer">Explore the project <span aria-hidden="true">↗</span></a>
           </div>
         </article>
 

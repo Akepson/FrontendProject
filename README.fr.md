@@ -34,13 +34,15 @@ Une initiative universitaire autour de la digitalisation de la restauration et d
 
 **Contexte :** projet d'équipe · **Technologies présentées dans le portfolio :** Java, Spring Boot, REST API.
 
-### [Employee Management API](https://github.com/Akepson/JavaSprintBoot)
+### [YAMOO DRIVE — plateforme de location de véhicules](https://github.com/aroldtsatio/Yamo_Drive)
 
-Un projet personnel d'apprentissage du backend Java, centré sur la gestion de fiches employés. Le dépôt contient un `EmployeeController`, un `EmployeeService` et un repository Spring Data JPA. Le contrôleur expose des routes de création, de liste, de consultation par identifiant et de mise à jour.
+YAMOO DRIVE est une plateforme de location de véhicules pensée pour une agence au Cameroun. Elle rassemble la gestion du parc automobile, les réservations, les paiements et les opérations de location, avec un site client responsive, des applications mobiles et un tableau de bord d'administration.
 
-**Configuration actuelle des données :** le fichier `application.properties` vérifié configure une base H2 en mémoire. Le connecteur MySQL est présent dans les dépendances Maven, mais MySQL n'est pas la source de données active dans cette configuration. Une méthode de suppression existe dans le service, mais le contrôleur n'expose pas encore de route DELETE.
+Le README décrit un backend Java 21 et Spring Boot reposant sur PostgreSQL et Flyway. La gestion des véhicules, leur disponibilité, les réservations, l'authentification ainsi que les processus de remise et de retour sont indiqués comme implémentés et vérifiés localement. Le tableau de bord d'administration utilise React et TypeScript ; le site client repose sur Next.js et est bilingue français/anglais.
 
-**Technologies :** Java, Spring Boot, Spring Data JPA, H2.
+**Points encore en attente :** validation sur appareils et préparation des versions mobiles, activation des vrais prestataires de paiement (MTN, Orange et Visa/Mastercard disposent pour l'instant d'un contrat API/ledger et d'une simulation de test), livraison externe des notifications et vérification de la CI hébergée.
+
+**Technologies :** Java 21, Spring Boot, PostgreSQL, Flyway, Spring Security/JWT, React, TypeScript, Next.js, React Native, Expo.
 
 ### [Assistant personnel basé sur l'IA](https://github.com/Akepson/MyAssisstantBot)
 
