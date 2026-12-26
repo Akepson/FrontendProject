@@ -92,9 +92,12 @@ You can also use an editor extension such as Live Server. An internet connection
 
 ```text
 FrontendProject/
-├── index.html          # Main portfolio page and content
-├── portfolio.css       # Visual system and responsive layouts
-├── portfolio.js        # Small interactive behaviours
+├── index.html          # Profile-selection cover page
+├── recruiter.html      # Overview, selected work and skills for recruiters
+├── developer.html      # Technical project details and technologies
+├── curious.html        # Personal story, interests and learning journey
+├── portfolio.css       # Shared visual system and responsive layouts
+├── portfolio.js        # Shared navigation and small interactions
 ├── images/             # Existing image assets (not all are used by the page)
 ├── Documents/          # Retained reference material
 ├── README.md           # Project documentation (English)
@@ -117,9 +120,9 @@ The goal is to show progress with clarity and humility, while making it easy for
 
 ## Accessibility and maintenance
 
-The page uses semantic landmarks, a skip link, native buttons for interactive profiles, disclosure widgets for project details and ARIA attributes for the mobile menu and selected profile state. Reduced-motion preferences are respected in the stylesheet and interaction script.
+The pages use semantic landmarks, skip links, native links for navigation, disclosure widgets for project details and ARIA attributes for the mobile navigation. Reduced-motion preferences are respected in the stylesheet and interaction script.
 
-Before publishing a change, check the page at desktop and mobile widths, navigate using a keyboard, test each project/contact link and confirm that the mobile menu and profile controls work.
+Before publishing a change, check all four pages at desktop and mobile widths, navigate using a keyboard, test each project/contact link and confirm that the mobile menus and links back to the cover page work.
 
 ## Deployment
 
