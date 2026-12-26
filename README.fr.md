@@ -92,9 +92,12 @@ Une extension d'éditeur telle que Live Server convient également. Une connexio
 
 ```text
 FrontendProject/
-├── index.html          # Page principale et contenu du portfolio
-├── portfolio.css       # Identité visuelle et mise en page responsive
-├── portfolio.js        # Interactions légères
+├── index.html          # Page de couverture et choix du profil
+├── recruiter.html      # Vue d'ensemble, projets et compétences pour les recruteurs
+├── developer.html      # Détails techniques des projets et technologies
+├── curious.html        # Présentation personnelle, intérêts et parcours d'apprentissage
+├── portfolio.css       # Identité visuelle partagée et mise en page responsive
+├── portfolio.js        # Navigation et interactions communes
 ├── images/             # Images déjà présentes (certaines ne sont pas utilisées)
 ├── Documents/          # Documents de référence conservés
 ├── README.md           # Documentation du projet (anglais)
@@ -117,9 +120,9 @@ L'objectif est de montrer une progression avec clarté et humilité, tout en fac
 
 ## Accessibilité et maintenance
 
-La page utilise des repères sémantiques, un lien d'accès direct au contenu, des boutons natifs pour les profils interactifs, des panneaux de détails natifs pour les projets et des attributs ARIA pour le menu mobile et l'état du profil sélectionné. Les préférences de réduction des animations sont également prises en compte dans les styles et le script.
+Les pages utilisent des repères sémantiques, des liens d'accès direct au contenu, des liens natifs pour la navigation, des panneaux de détails natifs pour les projets et des attributs ARIA pour le menu mobile. Les préférences de réduction des animations sont également prises en compte dans les styles et le script.
 
-Avant de publier une modification, vérifier le rendu sur ordinateur et mobile, naviguer au clavier, tester chaque lien de projet et de contact, puis contrôler le menu mobile et les profils.
+Avant de publier une modification, vérifier les quatre pages sur ordinateur et mobile, naviguer au clavier, tester chaque lien de projet et de contact, puis contrôler les menus mobiles et les liens de retour vers la page de couverture.
 
 ## Déploiement
 
