@@ -258,31 +258,31 @@
         </article>
 
         <article class="project-card project-card-featured">
-          <a class="project-art art-ascii" href="https://github.com/Akepson/ascii-christmas-animation" target="_blank" rel="noopener noreferrer" aria-label="Open ASCII Christmas Animation repository on GitHub">
-            <span class="art-label">ANIMATION EXPERIMENT</span>
+          <a class="project-art art-speech" href="https://github.com/MrNague/speech-llm-quality-lab" target="_blank" rel="noopener noreferrer" aria-label="Open Speech and LLM Quality Lab repository on GitHub">
+            <span class="art-label">TEAM RESEARCH PROJECT</span>
             <span class="art-number">04</span>
-            <span class="ascii-spark" aria-hidden="true">✦</span>
-            <span class="ascii-tree" aria-hidden="true">       ✦<br>      /▓\<br>     /▒░▓\<br>    /░▓▒░\<br>       ║</span>
-            <span class="ascii-title">ASCII<br><b>CHRISTMAS</b></span>
-            <span class="ascii-spec">1080 × 1920&nbsp; / &nbsp;60 FPS</span>
+            <span class="speech-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="speech-comparison" aria-hidden="true"><span>“six mois”</span><b>→</b><strong>“dix mois”</strong></span>
+            <span class="speech-title">SPEECH &amp; LLM<br><b>QUALITY LAB</b></span>
+            <span class="speech-meta">WHISPER · WER / CER · RETRIEVAL RESEARCH</span>
             <span class="art-open" aria-hidden="true">↗</span>
           </a>
           <div class="project-info">
-            <div class="project-title-line"><h3>ASCII Christmas Animation</h3><span class="project-type type-lab">IN PROGRESS</span></div>
-            <p>A Christmas scene made from text, with moving particles and a vertical video output. It’s a way for me to explore animation beyond the usual pixels and shapes.</p>
-            <div class="tag-list"><span>Python</span><span>Pillow</span><span>NumPy</span><span>FFmpeg</span></div>
+            <div class="project-title-line"><h3>Speech &amp; LLM Quality Lab</h3><span class="project-type type-lab">IN PROGRESS</span></div>
+            <p>A team research project exploring how speech-recognition mistakes can affect AI answers — and which search method can best resist those errors.</p>
+            <div class="tag-list"><span>Python 3.11</span><span>Whisper</span><span>WER / CER</span></div>
             <details class="project-details">
               <summary>Behind the project <span aria-hidden="true">＋</span></summary>
               <div class="project-detail-body">
-                <div><b>Why I made it</b><p>I wanted to see how expressive an animation could be when the scene is built from characters rather than regular graphics.</p></div>
-                <div><b>How it works</b><p>The current version combines an ASCII-style winter scene, animated details and particle effects, then exports the frames as an H.264 video.</p></div>
-                <div><b>Output</b><p>The target is a portrait video at 1080 × 1920, 60 FPS and around 18 seconds long.</p></div>
-                <div><b>Where it stands</b><p>The open build PR reports 87 passing tests across Python 3.10, 3.11 and 3.12. I still need to review the full-resolution render and profile its performance.</p></div>
+                <div><b>The question</b><p>What happens when a spoken French question is transcribed incorrectly? For example, “six mois” can become “dix mois”. Even one changed word can lead a search system — and then an AI assistant — towards a different answer.</p></div>
+                <div><b>What works now</b><p>The README reports audio validation, a Whisper transcription pilot and WER/CER evaluation as working. The interface design is ready, but its overview uses fictional sample data.</p></div>
+                <div><b>What the team plans to compare</b><p>The same question will be tested as typed and spoken input. The planned document-retrieval comparison uses BM25, dense and hybrid search over public French guides, followed by a comparison of retrieved passages and AI answers.</p></div>
+                <div><b>Current limits</b><p>Document search, AI answers and the connected interface are still planned. There are no RAG evaluation results yet. The project also treats recordings, transcripts, model weights and API keys as data that must not be committed.</p></div>
               </div>
             </details>
             <div class="project-link-row">
-              <a class="project-link" href="https://github.com/Akepson/ascii-christmas-animation" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
-              <a class="project-link" href="https://github.com/Akepson/ascii-christmas-animation/pull/11" target="_blank" rel="noopener noreferrer">Current build PR #11 <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/MrNague/speech-llm-quality-lab" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/MrNague/speech-llm-quality-lab/issues" target="_blank" rel="noopener noreferrer">Open tasks <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </article>
