@@ -50,13 +50,13 @@ A small Python command-line assistant that connects to Ollama, uses the `llama3`
 
 **Technologies:** Python, Ollama, Llama 3. **Status:** early personal prototype.
 
-### [ASCII Christmas Animation](https://github.com/Akepson/ascii-christmas-animation)
+### [Speech & LLM Quality Lab](https://github.com/MrNague/speech-llm-quality-lab)
 
-A creative engineering project that turns a visual reference into a portrait ASCII animation. The active [reference-animation PR #11](https://github.com/Akepson/ascii-christmas-animation/pull/11) describes a 1080 × 1920 canvas, 60 FPS target, approximately 18-second sequence, particle-led reveal, animated scene elements and H.264 export.
+A team research project exploring how speech-recognition mistakes can affect answers produced by an AI system. The same French question is tested as typed and spoken input; the spoken version passes through Whisper, and the intended evaluation compares BM25, dense and hybrid search over public French guides.
 
-The PR reports **87 passing tests across Python 3.10, 3.11 and 3.12**. The full-resolution master render still requires visual inspection and performance profiling, so the project is presented as work in progress.
+**Current status:** audio validation, a Whisper pilot and WER/CER evaluation are working. The interface design is ready but uses fictional sample data. Document search, AI answers and the connected interface are planned; there are no RAG evaluation results yet.
 
-**Technologies:** Python, Pillow, NumPy, FFmpeg. **Status:** active development.
+**Technologies and methods:** Python 3.11, Whisper, WER/CER; BM25, dense and hybrid retrieval are planned for comparison. **Status:** research prototype.
 
 The cover illustrations in the portfolio are editorial artwork built for the page, not screenshots of the applications. Real interface captures can be added when verified screenshots become available.
 
