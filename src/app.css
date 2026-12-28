@@ -1,0 +1,12 @@
+@import "../portfolio.css";
+
+/* Small React-specific layout refinements */
+.profile-card:focus-visible,
+.main-nav a:focus-visible,
+.header-contact:focus-visible,
+.project-link:focus-visible,
+.social-link:focus-visible,
+.footer-view-link:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 4px;
+}
