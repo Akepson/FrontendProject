@@ -256,7 +256,7 @@ function CoverPage() {
           </div>
           <div className="profile-grid" aria-label="Choose a portfolio experience">
             {PROFILE_CHOICES.map((profile) => (
-              <a className="profile-card" href={profile.href} key={profile.key}>
+              <a className="profile-card" href={profile.href} key={profile.key} data-tilt>
                 <span
                   className={`profile-avatar ${profile.className}`}
                   aria-hidden="true"
@@ -297,6 +297,11 @@ const NAVIGATION = {
 function SiteHeader({ page }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const items = NAVIGATION[page] ?? [];
+  const views = [
+    { label: "Recruiter", href: "recruiter.html", key: "recruiter" },
+    { label: "Developer", href: "developer.html", key: "developer" },
+    { label: "Curious mind", href: "curious.html", key: "curious" },
+  ];
 
   return (
     <header className="site-header">
@@ -313,9 +318,24 @@ function SiteHeader({ page }) {
         ))}
       </nav>
       <div className="header-actions">
-        <a className="header-contact" href="index.html">
-          Choose another view <span aria-hidden="true">↗</span>
-        </a>
+        <details className="view-switcher">
+          <summary className="view-switcher__trigger">
+            Change view <span aria-hidden="true">⌄</span>
+          </summary>
+          <div className="view-switcher__panel">
+            <a href="index.html">Profile selection</a>
+            {views.map((view) => (
+              <a
+                href={view.href}
+                key={view.key}
+                aria-current={page === view.key ? "page" : undefined}
+              >
+                {view.label}
+                {page === view.key ? <span>Current</span> : null}
+              </a>
+            ))}
+          </div>
+        </details>
         <button
           className="menu-toggle"
           id="menuToggle"
@@ -381,10 +401,10 @@ function Hero({ page, config }) {
         </div>
         <p className="hero-description">{config.description}</p>
         <div className="hero-actions">
-          <a className="button button-primary" href={config.primary.href}>
+          <a className="button button-primary magnetic-button" data-magnetic href={config.primary.href}>
             {config.primary.label} <span aria-hidden="true">↘</span>
           </a>
-          <a className="button button-quiet" href={config.secondary.href}>
+          <a className="button button-quiet magnetic-button" data-magnetic href={config.secondary.href}>
             {config.secondary.label} <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -561,7 +581,7 @@ function ProjectDetails({ details, title = "Behind the project" }) {
 
 function ProjectCard({ project, index }) {
   return (
-    <article className={`project-card${index === 3 ? " project-card-featured" : ""}`}>
+    <article className={`project-card${index === 3 ? " project-card-featured" : ""}`} data-tilt>
       <ProjectArtwork project={project} index={index} />
       <div className="project-info">
         <div className="project-title-line">
@@ -598,7 +618,7 @@ function ProjectShelf() {
 
 function OverviewCard({ kicker, title, description, tags, href, linkLabel, featured }) {
   return (
-    <article className={`overview-card${featured ? " overview-card-featured" : ""}`}>
+    <article className={`overview-card${featured ? " overview-card-featured" : ""}`} data-tilt>
       <span className="overview-kicker">{kicker}</span>
       <h3>{title}</h3>
       <p>{description}</p>
@@ -686,7 +706,7 @@ function SkillsSection({ developer = false }) {
       </div>
       <div className="skill-grid">
         {skills.map((skill) => (
-          <article className={`skill-card${skill.featured ? " skill-feature" : ""}`} key={skill.title}>
+          <article className={`skill-card${skill.featured ? " skill-feature" : ""}`} key={skill.title} data-tilt>
             <span className="skill-card-index">{skill.index}</span>
             <span className="skill-icon" aria-hidden="true">{skill.icon}</span>
             <h3>{skill.title}</h3>
@@ -748,7 +768,7 @@ function CuriositySection() {
         </div>
       </div>
       <div className="curiosity-grid">
-        <article className="curiosity-card">
+        <article className="curiosity-card" data-tilt>
           <span className="overview-kicker">TEAM RESEARCH · IN PROGRESS</span>
           <h3>Can a small speech-recognition error change an AI answer?</h3>
           <p>
@@ -1007,14 +1027,20 @@ function CuriousPage() {
 function useScrollReveals(page) {
   useEffect(() => {
     const selectors = [
+      ".hero-copy",
+      ".personal-note",
+      ".section-topline",
       ".story-heading",
       ".story-content",
+      ".section-heading-row",
+      ".projects-intro",
       ".project-card",
       ".overview-card",
       ".curiosity-card",
       ".skill-card",
       ".timeline-item",
       ".contact-panel",
+      ".site-footer",
     ];
     const elements = document.querySelectorAll(selectors.join(", "));
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1033,11 +1059,12 @@ function useScrollReveals(page) {
           }
         });
       },
-      { threshold: 0.12 },
+      { threshold: 0.1, rootMargin: "0px 0px -35px 0px" },
     );
 
-    elements.forEach((element) => {
+    elements.forEach((element, index) => {
       element.classList.add("reveal");
+      element.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 70}ms`);
       observer.observe(element);
     });
 
@@ -1045,9 +1072,90 @@ function useScrollReveals(page) {
   }, [page]);
 }
 
+function useInteractionEffects(page) {
+  useEffect(() => {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const finePointer = window.matchMedia("(pointer: fine)").matches;
+    if (reduceMotion || !finePointer) return undefined;
+
+    const root = document.documentElement;
+    const magneticElements = Array.from(document.querySelectorAll("[data-magnetic]"));
+    const tiltElements = Array.from(document.querySelectorAll("[data-tilt]"));
+    const cleanups = [];
+
+    const handleSpotlight = (event) => {
+      root.style.setProperty("--pointer-x", `${event.clientX}px`);
+      root.style.setProperty("--pointer-y", `${event.clientY}px`);
+      root.classList.add("has-cursor-spotlight");
+    };
+    window.addEventListener("pointermove", handleSpotlight, { passive: true });
+    cleanups.push(() => {
+      window.removeEventListener("pointermove", handleSpotlight);
+      root.classList.remove("has-cursor-spotlight");
+      root.style.removeProperty("--pointer-x");
+      root.style.removeProperty("--pointer-y");
+    });
+
+    magneticElements.forEach((element) => {
+      const handleMove = (event) => {
+        if (event.pointerType !== "mouse") return;
+        const rect = element.getBoundingClientRect();
+        const offsetX = (event.clientX - rect.left - rect.width / 2) / rect.width;
+        const offsetY = (event.clientY - rect.top - rect.height / 2) / rect.height;
+        element.style.setProperty("--mag-x", `${offsetX * 7}px`);
+        element.style.setProperty("--mag-y", `${offsetY * 5}px`);
+      };
+      const reset = () => {
+        element.style.setProperty("--mag-x", "0px");
+        element.style.setProperty("--mag-y", "0px");
+      };
+      element.addEventListener("pointermove", handleMove);
+      element.addEventListener("pointerleave", reset);
+      element.addEventListener("pointerdown", reset);
+      cleanups.push(() => {
+        element.removeEventListener("pointermove", handleMove);
+        element.removeEventListener("pointerleave", reset);
+        element.removeEventListener("pointerdown", reset);
+        element.style.removeProperty("--mag-x");
+        element.style.removeProperty("--mag-y");
+      });
+    });
+
+    tiltElements.forEach((element) => {
+      const handleMove = (event) => {
+        if (event.pointerType !== "mouse") return;
+        const rect = element.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height - 0.5;
+        const rotateY = Math.max(-4, Math.min(4, x * 8));
+        const rotateX = Math.max(-4, Math.min(4, y * -8));
+        element.style.setProperty("--tilt-x", `${rotateX.toFixed(2)}deg`);
+        element.style.setProperty("--tilt-y", `${rotateY.toFixed(2)}deg`);
+      };
+      const reset = () => {
+        element.style.setProperty("--tilt-x", "0deg");
+        element.style.setProperty("--tilt-y", "0deg");
+      };
+      element.addEventListener("pointermove", handleMove);
+      element.addEventListener("pointerleave", reset);
+      element.addEventListener("pointerdown", reset);
+      cleanups.push(() => {
+        element.removeEventListener("pointermove", handleMove);
+        element.removeEventListener("pointerleave", reset);
+        element.removeEventListener("pointerdown", reset);
+        element.style.removeProperty("--tilt-x");
+        element.style.removeProperty("--tilt-y");
+      });
+    });
+
+    return () => cleanups.forEach((cleanup) => cleanup());
+  }, [page]);
+}
+
 function App() {
   const page = document.body.dataset.page || "cover";
   useScrollReveals(page);
+  useInteractionEffects(page);
 
   if (page === "recruiter") return <RecruiterPage />;
   if (page === "developer") return <DeveloperPage />;

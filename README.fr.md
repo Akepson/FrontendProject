@@ -22,7 +22,7 @@ L'identité visuelle conserve un fond sombre et des accents rouges plus doux. Le
 - **Developer** — les détails techniques, les choix d'implémentation, les technologies et l'état d'avancement des projets.
 - **Curious mind** — l'histoire personnelle, les centres d'intérêt, les expérimentations et le parcours d'apprentissage.
 
-Chaque expérience est une page distincte. Les composants React partagés permettent de garder une navigation et des éléments d'interface cohérents.
+Chaque expérience est une page distincte. Les composants React partagés permettent de garder une navigation et des éléments d'interface cohérents. L'interface ajoute aussi de légers effets magnétiques sur les boutons, une inclinaison des cartes, un halo sous le curseur sur ordinateur, une navigation sticky, un menu déroulant pour changer de vue, le défilement fluide et l'apparition progressive des sections. Les effets liés au pointeur sont désactivés sur les écrans tactiles et lorsque la réduction des animations est activée.
 
 ## Projets sélectionnés
 
