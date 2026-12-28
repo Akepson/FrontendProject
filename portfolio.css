@@ -1219,3 +1219,85 @@ body::before {
     gap: 10px;
   }
 }
+
+
+/* Simpler project covers: let the project names do the talking. */
+.eyebrow,
+.section-index,
+.section-aside,
+.project-count,
+.skill-card-index,
+.timeline-label,
+.fact-label {
+  letter-spacing: .1em;
+}
+.project-art-simple {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: space-between;
+  aspect-ratio: 1.12;
+  padding: 20px 21px;
+  text-align: left;
+}
+.project-art-simple::before,
+.project-art-simple::after {
+  display: none;
+  content: none;
+}
+.project-art-simple .project-art-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.project-art-simple .art-label,
+.project-art-simple .art-number {
+  position: static;
+  color: rgba(255,255,255,.72);
+  font-size: .56rem;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+.project-art-simple .art-number { color: rgba(255,255,255,.5); }
+.project-art-title {
+  display: block;
+  max-width: 90%;
+  margin: auto 0 0;
+  padding: 28px 0 5px;
+  color: #f4efe6;
+  font: 600 clamp(1.8rem, 2.8vw, 2.7rem)/1.02 var(--font-display);
+  letter-spacing: -.035em;
+  overflow-wrap: anywhere;
+}
+.project-art-simple .art-open {
+  right: 17px;
+  bottom: 17px;
+  width: 29px;
+  height: 29px;
+  border-color: rgba(255,255,255,.38);
+  font-size: .8rem;
+}
+.project-art-simple.art-mensa {
+  background: linear-gradient(140deg, #564139, #302a27);
+}
+.project-art-simple.art-yamoo {
+  background: linear-gradient(140deg, #3c494b, #242e30);
+}
+.project-art-simple.art-assistant {
+  background: linear-gradient(140deg, #51383a, #2d2528);
+}
+.project-art-simple.art-speech {
+  background: linear-gradient(140deg, #354b4a, #202c2e);
+}
+.skill-card,
+.overview-card,
+.curiosity-card,
+.project-card {
+  border-radius: 3px;
+}
+@media (max-width: 760px) {
+  .project-card .project-art-simple {
+    aspect-ratio: 1.15;
+  }
+}
