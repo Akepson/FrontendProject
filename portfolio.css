@@ -1548,3 +1548,17 @@ summary:focus-visible {
     transition: none;
   }
 }
+
+
+/* Sticky header participates in document flow (no hidden content underneath). */
+.experience-page .site-header {
+  position: sticky;
+  inset: auto;
+  top: 0;
+}
+.experience-page .hero {
+  padding-top: 88px;
+}
+@media (max-width: 760px) {
+  .experience-page .hero { padding-top: 88px; }
+}
