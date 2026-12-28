@@ -13,7 +13,7 @@ I created this portfolio to share more than a list of technologies. It brings to
 
 My current interests are **Software Engineering, Artificial Intelligence and Machine Learning**. I learn by building, experimenting, asking questions and improving what I've made. This website is one part of that process.
 
-The visual direction is built around a dark background, bold typography, red accents and illustrated project covers. The page is designed to feel personal and easy to explore, while keeping the focus on the work itself.
+The visual direction keeps the dark background and warm red accents, but the writing stays deliberately straightforward: what I study, what I've tried, what worked and what still needs work. The small note panels on the experience pages give a little context without trying to turn every project into a sales pitch.
 
 ## The experience
 

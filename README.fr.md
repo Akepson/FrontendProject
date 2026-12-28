@@ -13,6 +13,8 @@ J'ai créé ce portfolio pour présenter davantage qu'une simple liste de techno
 
 Mes centres d'intérêt actuels sont le **génie logiciel, l'intelligence artificielle et le machine learning**. J'apprends en construisant, en expérimentant, en posant des questions et en améliorant ce que je réalise. Ce site fait lui-même partie de cette démarche.
 
+L'identité visuelle conserve un fond sombre et des accents rouges plus doux. Le ton reste simple et personnel : ce que j'étudie, ce que j'ai essayé, ce qui fonctionne et ce qui reste à améliorer.
+
 ## Les expériences proposées
 
 - **Une page de couverture** — elle affiche uniquement la question « What brings you here? » et les trois choix Recruiter, Developer et Curious mind.
