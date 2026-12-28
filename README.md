@@ -17,14 +17,11 @@ The visual direction is built around a dark background, bold typography, red acc
 
 ## The experience
 
-- **A clear introduction** — who I am, what I study and what I'm working towards.
-- **A cover page with three separate experiences** — the root page shows only the “What brings you here?” question and the Recruiter, Developer and Curious mind choices. Each choice opens its own page, with content tailored to that visitor. A link on every experience returns to the cover page.
-- **Selected projects** — a visual overview of individual and team work, with links to the source repositories.
-- **Skills and learning** — a snapshot of the tools I use and the areas I'm developing.
-- **My journey** — context around my progression, rather than a list of unsupported claims.
-- **Contact links** — a direct way to continue the conversation.
-
-The interface also includes responsive layouts, a mobile navigation menu, subtle reveal transitions and support for the `prefers-reduced-motion` accessibility setting.
+- **A cover page with three separate experiences** — the root page shows only the “What brings you here?” question and the Recruiter, Developer and Curious mind choices. Each choice opens its own page, with content tailored to that visitor.
+- **Recruiter** — background, selected projects, skills and contact information.
+- **Developer** — implementation notes, technical context, technologies and project status.
+- **Curious mind** — personal story, interests, experiments and the learning journey.
+- **Selected work** — individual and team projects with links to their source repositories.
 
 ## Selected work
 
@@ -62,47 +59,56 @@ The cover illustrations in the portfolio are editorial artwork built for the pag
 
 ## Built with
 
-- **HTML5** for semantic page structure.
+- **React 19** for reusable, component-based pages and interface elements.
+- **Vite 8** for the development server and optimized multi-page production build.
+- **HTML5** for semantic entry pages.
 - **CSS3** for layout, responsive styling, visual effects and animation.
-- **Vanilla JavaScript** for the responsive navigation, reveal transitions and small shared interactions.
+- **JavaScript and JSX** for component logic and interactions.
 - **Google Fonts** for the Space Grotesk and DM Sans typefaces.
 
-There is currently no framework, package manager or build step. The site is designed to run as a lightweight static website.
+The project is a static multi-page React site. Each visitor experience has its own HTML entry point, while shared components keep the navigation, project cards, skill cards and footer consistent.
 
 ## Run locally
 
-Clone the repository:
+Install [Node.js 22.12 or newer](https://nodejs.org/) and clone the repository:
 
 ```bash
 git clone https://github.com/Akepson/FrontendProject.git
 cd FrontendProject
+npm install
+npm run dev
 ```
 
-Start a local web server:
+Open the local address printed by Vite (normally [http://localhost:5173](http://localhost:5173)).
+
+Create and preview a production build:
 
 ```bash
-python -m http.server 8000
+npm run build
+npm run preview
 ```
-
-Open [http://localhost:8000](http://localhost:8000) in your browser.
-
-You can also use an editor extension such as Live Server. An internet connection is needed to load the hosted Google Fonts; the page structure and local stylesheets remain in the repository.
 
 ## Project structure
 
 ```text
 FrontendProject/
-├── index.html          # Profile-selection cover page
-├── recruiter.html      # Overview, selected work and skills for recruiters
-├── developer.html      # Technical project details and technologies
-├── curious.html        # Personal story, interests and learning journey
-├── portfolio.css       # Shared visual system and responsive layouts
-├── portfolio.js        # Shared navigation and small interactions
-├── images/             # Existing image assets (not all are used by the page)
-├── Documents/          # Retained reference material
-├── README.md           # Project documentation (English)
-├── README.fr.md        # Documentation en français
-└── .gitignore          # Local/editor files to keep out of Git
+├── index.html
+├── recruiter.html
+├── developer.html
+├── curious.html
+├── src/
+│   ├── main.jsx
+│   └── app.css
+├── portfolio.css
+├── vite.config.js
+├── package.json
+├── .github/workflows/
+│   ├── validate.yml
+│   └── deploy.yml
+├── images/
+├── Documents/
+├── README.md
+└── README.fr.md
 ```
 
 ## Keeping the portfolio honest and useful
@@ -120,20 +126,13 @@ The goal is to show progress with clarity and humility, while making it easy for
 
 ## Accessibility and maintenance
 
-The pages use semantic landmarks, skip links, native links for navigation, disclosure widgets for project details and ARIA attributes for the mobile navigation. Reduced-motion preferences are respected in the stylesheet and interaction script.
+The pages use semantic landmarks, skip links, native links for navigation, disclosure widgets for project details and ARIA attributes for the mobile menu. Reduced-motion preferences are respected in the stylesheet and reveal logic.
 
 Before publishing a change, check all four pages at desktop and mobile widths, navigate using a keyboard, test each project/contact link and confirm that the mobile menus and links back to the cover page work.
 
 ## Deployment
 
-This repository is a static website and can be hosted with GitHub Pages:
-
-1. Open the repository's **Settings**.
-2. Select **Pages**.
-3. Choose **Deploy from a branch**.
-4. Select `main` and the `/(root)` folder, then save.
-
-The live address depends on the repository's GitHub Pages configuration. No live URL is listed here until that deployment has been configured and verified.
+The site is built with Vite and deployed to GitHub Pages using GitHub Actions. In the repository settings, choose **Settings → Pages → Build and deployment → Source → GitHub Actions**. The workflow builds the four HTML entry points and deploys the generated `dist` directory.
 
 ## Contact
 
