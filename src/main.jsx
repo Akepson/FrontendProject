@@ -53,7 +53,7 @@ const PROJECTS = [
       },
       {
         title: "Team project",
-        text: "This was developed collaboratively as a university project. The linked GitLab repository contains the team’s project materials and implementation; this portfolio does not claim individual ownership of the team’s work.",
+        text: "This is a shared university project. The linked GitLab repository gives the fuller picture of the team's work.",
       },
     ],
   },
@@ -99,7 +99,7 @@ const PROJECTS = [
     details: [
       {
         title: "Why I started it",
-        text: "I wanted to understand the pieces behind a simple chat assistant instead of hiding everything behind a finished interface.",
+        text: "I wanted to see what a basic local chat assistant actually needs. A short Python script seemed like a good place to start.",
       },
       {
         title: "How it works",
@@ -140,11 +140,11 @@ const PROJECTS = [
       },
       {
         title: "What works now",
-        text: "The README reports audio validation, a Whisper transcription pilot and WER/CER evaluation as working. The interface design is ready, but its overview uses fictional sample data.",
+        text: "So far, the team has validated audio input, tried a Whisper transcription pilot and calculated WER/CER. The current interface overview still uses sample data.",
       },
       {
         title: "Planned comparison",
-        text: "The same question will be tested as typed and spoken input. The planned document-retrieval comparison uses BM25, dense and hybrid search over public French guides, followed by a comparison of retrieved passages and AI answers.",
+        text: "Next, the team plans to compare BM25, dense and hybrid search over public French guides, then check whether the retrieved passages affect the answer.",
       },
       {
         title: "Current limits",
@@ -456,11 +456,11 @@ function StorySection({ variant = "recruiter" }) {
     <section className="story section-shell" id={isCurious ? "story" : "background"} aria-labelledby="storyTitle">
       <SectionTopline
         index={isCurious ? "01 / THE STORY SO FAR" : "01 / BACKGROUND"}
-        aside={isCurious ? "A LITTLE CONTEXT" : "THE PERSON BEHIND THE PROJECTS"}
+        aside={isCurious ? "A LITTLE CONTEXT" : "A LITTLE ABOUT ME"}
       />
       <div className="story-layout">
         <div className="story-heading">
-          <p className="eyebrow">{isCurious ? "BEHIND THE SCREEN" : "A QUICK INTRODUCTION"}</p>
+          <p className="eyebrow">{isCurious ? "OUTSIDE THE CODE" : "A QUICK INTRODUCTION"}</p>
           <h2 id="storyTitle">
             {isCurious ? (
               <>
@@ -470,9 +470,9 @@ function StorySection({ variant = "recruiter" }) {
               </>
             ) : (
               <>
-                Learning by
+                Most of my learning
                 <br />
-                <span className="muted-title">doing the work.</span>
+                <span className="muted-title">happens by doing.</span>
               </>
             )}
           </h2>
@@ -500,10 +500,10 @@ function StorySection({ variant = "recruiter" }) {
           ) : (
             <>
               <p>
-                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I’m interested in software engineering and curious about how AI and machine learning can be used in practical ways.
+                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I like seeing an idea move from a rough sketch to a working prototype. My projects have given me a chance to work with Java and Spring Boot, web technologies, Python and a few AI tools.
               </p>
               <p>
-                I've had the chance to work on Java and Spring Boot backends, web applications and small Python experiments. I enjoy seeing how the different parts fit together, and I try to be honest about what is finished and what still needs work.
+                Some of the projects here are individual experiments; others are team efforts. I try to make that clear, and to say when something is still a work in progress.
               </p>
             </>
           )}
@@ -515,79 +515,19 @@ function StorySection({ variant = "recruiter" }) {
 }
 
 function ProjectArtwork({ project, index }) {
-  const artClass = `project-art art-${project.art}`;
   return (
     <a
-      className={artClass}
+      className={`project-art project-art-simple art-${project.art}`}
       href={project.href}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={`Open ${project.title} project repository`}
     >
-      <span className="art-label">{project.label}</span>
-      <span className="art-number">{String(index + 1).padStart(2, "0")}</span>
-      {project.art === "mensa" ? (
-        <>
-          <span className="art-title">
-            SMART<span>MENSA</span>
-          </span>
-          <span className="art-stamp">
-            LESS WASTE.
-            <br />
-            BETTER PLANNING.
-          </span>
-        </>
-      ) : null}
-      {project.art === "yamoo" ? (
-        <>
-          <span className="yamoo-route" aria-hidden="true">
-            <i />
-            <b />
-            <em />
-          </span>
-          <span className="yamoo-car" aria-hidden="true">
-            <i />
-            <b />
-          </span>
-          <span className="yamoo-title">
-            YAMOO
-            <br />
-            <strong>DRIVE</strong>
-          </span>
-        </>
-      ) : null}
-      {project.art === "assistant" ? (
-        <>
-          <span className="art-orb" aria-hidden="true">
-            <i />
-            <b />
-            <em />
-          </span>
-          <span className="art-title art-title-light">
-            LOCAL
-            <br />
-            ASSISTANT<span>.</span>
-          </span>
-        </>
-      ) : null}
-      {project.art === "speech" ? (
-        <>
-          <span className="speech-wave" aria-hidden="true">
-            {Array.from({ length: 15 }, (_, n) => <i key={n} />)}
-          </span>
-          <span className="speech-comparison" aria-hidden="true">
-            <span>“six mois”</span>
-            <b>→</b>
-            <strong>“dix mois”</strong>
-          </span>
-          <span className="speech-title">
-            SPEECH &amp; LLM
-            <br />
-            <b>QUALITY LAB</b>
-          </span>
-          <span className="speech-meta">WHISPER · WER / CER · RETRIEVAL RESEARCH</span>
-        </>
-      ) : null}
+      <div className="project-art-top">
+        <span className="art-label">{project.label}</span>
+        <span className="art-number">{String(index + 1).padStart(2, "0")}</span>
+      </div>
+      <span className="project-art-title">{project.title}</span>
       <span className="art-open" aria-hidden="true">↗</span>
     </a>
   );
@@ -726,8 +666,8 @@ function SkillsSection({ developer = false }) {
   return (
     <section className="skills section-shell" id={developer ? "stack" : "skills"} aria-labelledby="skillsTitle">
       <SectionTopline
-        index={developer ? "02 / TECHNOLOGIES" : "03 / SKILLS IN DEVELOPMENT"}
-        aside="TOOLS USED IN COURSEWORK AND PROJECTS"
+        index={developer ? "02 / TOOLS" : "03 / THINGS I'VE USED"}
+        aside="COURSEWORK, TEAM WORK AND PERSONAL EXPERIMENTS"
       />
       <div className="section-heading-row">
         <div>
@@ -770,9 +710,9 @@ function JourneySection() {
         <div className="journey-heading">
           <p className="eyebrow">HOW IT'S GOING</p>
           <h2 id="journeyTitle">
-            Some steps
+            A few things
             <br />
-            along the <span className="accent">way.</span>
+            I've learned <span className="accent">so far.</span>
           </h2>
           <p>This isn't a career plan. It's just a few things I've studied, tried and would like to understand better.</p>
         </div>
@@ -801,9 +741,9 @@ function CuriositySection() {
         <div>
           <p className="eyebrow">QUESTIONS I'VE BEEN EXPLORING</p>
           <h2 id="curiositiesTitle">
-            A couple of questions
+            A couple of things
             <br />
-            <span className="accent">I've been exploring.</span>
+            I've wanted to <span className="accent">test.</span>
           </h2>
         </div>
       </div>
@@ -989,17 +929,17 @@ function RecruiterPage() {
         <section className="projects section-shell" id="work" aria-labelledby="workTitle">
           <SectionTopline index="02 / SELECTED WORK" aside="INDIVIDUAL AND TEAM PROJECTS" />
           <SectionHeading
-            eyebrow="A FEW EXAMPLES"
+            eyebrow="A FEW PROJECTS"
             title="Work that keeps me"
             accent="learning."
             count={<>04 PROJECTS <span>·</span> IN DIFFERENT STAGES</>}
           />
           <p className="projects-intro">
-            A selection of university, collaborative and personal work. The descriptions distinguish team projects, prototypes and work that is still in progress.
+            A mix of university work, team projects and personal experiments. Each one is at a different stage, and I've marked that where it matters.
           </p>
           <OverviewProjects />
           <p className="project-note">
-            <span>✳</span> Project covers and visual elements are illustrations, not screenshots of the applications.
+            <span>✳</span> The covers are simple illustrations made for this page; they aren't screenshots of the applications.
           </p>
         </section>
         <SkillsSection />
@@ -1017,26 +957,26 @@ function DeveloperPage() {
       <main id="main">
         <Hero page="developer" config={HERO_CONFIG.developer} />
         <section className="projects section-shell" id="projects" aria-labelledby="projectsTitle">
-          <SectionTopline index="01 / PROJECT BREAKDOWN" aside="OPEN EACH PROJECT FOR MORE CONTEXT" />
+          <SectionTopline index="01 / PROJECT BREAKDOWN" aside="WHAT IT DOES, WHAT I USED, WHAT IS LEFT" />
           <div className="section-heading-row">
             <div>
-              <p className="eyebrow">SELECTED PROJECTS</p>
+              <p className="eyebrow">PROJECT DETAILS</p>
               <h2 id="projectsTitle">
-                What’s happening
+                A closer look
                 <br />
-                <span className="accent">under the hood.</span>
+                <span className="accent">at each project.</span>
               </h2>
             </div>
             <span className="project-count">04 PROJECTS <span>·</span> DIFFERENT STAGES</span>
           </div>
           <p className="projects-intro">
-            The notes below are based on the project descriptions and READMEs. They separate implemented work from plans, experiments and team contributions.
+            Open a project to see what it is for, which technologies it uses and what is already working versus still planned.
           </p>
           <ProjectShelf />
           <div className="progress-strip">
-            <span className="progress-kicker">A NOTE ON STATUS</span>
+            <span className="progress-kicker">WHERE THINGS STAND</span>
             <p>
-              Not every project is finished. The cards describe the current stage as accurately as possible, including work that remains planned or unverified.
+              Some of these are still in progress. I've tried to be clear about what is finished and what isn't.
             </p>
           </div>
         </section>
