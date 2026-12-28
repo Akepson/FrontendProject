@@ -9,13 +9,14 @@
 Thumbs.db
 Desktop.ini
 
-# Dependencies and generated output (if introduced later)
+# Dependencies and generated output
 node_modules/
 dist/
 build/
 
 # Logs
 *.log
+npm-debug.log*
 
 # Local environment variables and secrets
 .env
