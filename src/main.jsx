@@ -492,7 +492,7 @@ function StorySection({ variant = "recruiter" }) {
   ];
 
   return (
-    <section className="story section-shell" id="background" aria-labelledby="storyTitle">
+    <section className="story section-shell" id={isCurious ? "story" : "background"} aria-labelledby="storyTitle">
       <SectionTopline
         index={isCurious ? "01 / THE STORY SO FAR" : "01 / BACKGROUND"}
         aside={isCurious ? "A LITTLE CONTEXT" : "THE PERSON BEHIND THE PROJECTS"}
