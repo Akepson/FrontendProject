@@ -5,93 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#09090d">
   <meta name="description" content="Akepson's developer portfolio: project details, technologies and implementation notes.">
+  <meta property="og:title" content="Developer view — Akepson">
+  <meta property="og:description" content="Akepson's developer portfolio: project details, technologies and implementation notes.">
   <title>Developer view — Akepson</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css">
-  <script src="portfolio.js" defer></script>
 </head>
-<body class="experience-page developer-view">
+<body class="experience-page developer-view" data-page="developer">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="Akepson — back to profile selection"><span class="brand-mark">AK</span><span class="brand-name">AKEPSON<span class="brand-dot">.</span></span></a>
-    <nav class="main-nav" id="mainNav" aria-label="Developer navigation"><a href="#approach">Approach</a><a href="#projects">Projects</a><a href="#stack">Technologies</a></nav>
-    <div class="header-actions"><a class="header-contact" href="index.html">Change view <span aria-hidden="true">↗</span></a><button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mainNav"><span></span><span></span></button></div>
-  </header>
-
-  <main id="main">
-    <section class="hero" id="approach" aria-labelledby="heroTitle">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="live-dot"></span> DEVELOPER VIEW <span class="eyebrow-year">— PROJECTS &amp; IMPLEMENTATION</span></p>
-        <h1 id="heroTitle">Under the<br><span class="hero-main-title">surface.</span><span class="hero-portfolio">Ideas, code and trade-offs.</span></h1>
-        <div class="hero-identity"><span class="identity-rule"></span><div><p class="identity-name">AKEPSON</p><p class="identity-role">Computer Science Student <span>·</span> Exploring software and AI</p></div></div>
-        <p class="hero-description">This view goes deeper into the projects: what each one is trying to do, the technologies documented and what is implemented versus still planned. I’m interested in how the interface, backend, data and models fit together.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#projects">Go to the projects <span aria-hidden="true">↘</span></a><a class="button button-quiet" href="#stack">Browse technologies <span aria-hidden="true">↘</span></a></div>
-        <div class="hero-footnote"><span>HTML · CSS · JAVASCRIPT</span><span class="footnote-line"></span><span>JAVA · PYTHON · AI</span></div>
-      </div>
-      <div class="hero-art" aria-label="Abstract artwork about software development">
-        <div class="art-glow"></div><div class="feature-poster">
-          <div class="poster-topline"><span class="poster-kicker">THE BUILDING BLOCKS</span><span class="poster-index">02 / 03</span></div><div class="poster-grid" aria-hidden="true"></div><div class="poster-monogram" aria-hidden="true">{ }</div><div class="poster-orbit orbit-one" aria-hidden="true"></div><div class="poster-orbit orbit-two" aria-hidden="true"></div>
-          <div class="poster-bottom"><p class="poster-subtitle">FROM QUESTION TO IMPLEMENTATION</p><h2>Build.<br><span>Understand.</span></h2><div class="poster-meta"><span>BACKEND</span><i></i><span>WEB</span><i></i><span>AI</span></div></div><span class="poster-side-label">AKEPSON — DEVELOPER VIEW</span>
-        </div><div class="floating-note note-top"><span class="note-symbol">⌘</span><span>BREAK IT<br>INTO PARTS</span></div><div class="floating-note note-bottom"><span class="note-code">&lt;/&gt;</span><span>TEST. LEARN.<br>IMPROVE.</span></div><p class="art-caption"><span class="caption-dot"></span> PROJECT NOTES <span>— NOT JUST A TECH LIST</span></p>
-      </div>
-    </section>
-
-    <section class="projects section-shell" id="projects" aria-labelledby="projectsTitle">
-      <div class="section-topline"><span class="section-index">01 / PROJECT BREAKDOWN</span><span class="section-aside">OPEN EACH PROJECT FOR MORE CONTEXT</span></div>
-      <div class="section-heading-row"><div><p class="eyebrow">SELECTED PROJECTS</p><h2 id="projectsTitle">What’s happening<br><span class="accent">under the hood.</span></h2></div><span class="project-count">04 PROJECTS <span>·</span> DIFFERENT STAGES</span></div>
-      <p class="projects-intro">The notes below are based on the project descriptions and READMEs. They separate implemented work from plans, experiments and team contributions.</p>
-
-      <div class="project-shelf">
-        <article class="project-card">
-          <a class="project-art art-mensa" href="https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa" target="_blank" rel="noopener noreferrer" aria-label="Open SmartMensa on GitLab"><span class="art-label">TEAM PROJECT</span><span class="art-number">01</span><span class="art-title">SMART<span>MENSA</span></span><span class="art-stamp">LESS WASTE.<br>BETTER PLANNING.</span><span class="art-open" aria-hidden="true">↗</span></a>
-          <div class="project-info"><div class="project-title-line"><h3>SmartMensa</h3><span class="project-type type-team">TEAM</span></div><p>A university team project exploring how demand forecasts could help the canteen plan meals and avoid preparing more food than needed.</p><div class="tag-list"><span>Java</span><span>Spring Boot</span><span>REST API</span></div>
-            <details class="project-details"><summary>Technical context <span aria-hidden="true">＋</span></summary><div class="project-detail-body"><div><b>The idea</b><p>Meal demand changes, and planning how much to prepare is not always straightforward. The project looks at whether forecasting can give the canteen a better basis for those decisions.</p></div><div><b>The approach</b><p>The team is working on canteen digitalisation and demand forecasting, with the aim of making meal planning easier and helping reduce food waste.</p></div><div><b>Team project</b><p>This was developed collaboratively as a university project. The linked GitLab repository contains the team’s project materials and implementation; this portfolio does not claim individual ownership of the team’s work.</p></div></div></details>
-            <a class="project-link" href="https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa" target="_blank" rel="noopener noreferrer">Explore the team repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <a class="project-art art-yamoo" href="https://github.com/aroldtsatio/Yamo_Drive" target="_blank" rel="noopener noreferrer" aria-label="Open YAMOO DRIVE repository on GitHub"><span class="art-label">VEHICLE RENTAL PLATFORM</span><span class="art-number">02</span><span class="yamoo-route" aria-hidden="true"><i></i><b></b><em></em></span><span class="yamoo-car" aria-hidden="true"><i></i><b></b></span><span class="yamoo-title">YAMOO<br><strong>DRIVE</strong></span><span class="art-open" aria-hidden="true">↗</span></a>
-          <div class="project-info"><div class="project-title-line"><h3>YAMOO DRIVE</h3><span class="project-type type-lab">IN DEVELOPMENT</span></div><p>A vehicle-rental platform for Cameroon, bringing vehicle listings, bookings and rental operations together for customers and agency staff.</p><div class="tag-list"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>Next.js</span><span>React Native</span></div>
-            <details class="project-details"><summary>Technical context <span aria-hidden="true">＋</span></summary><div class="project-detail-body"><div><b>Backend</b><p>The documented backend uses Java 21, Spring Boot and PostgreSQL. Vehicle management, availability checks, booking workflows, authentication and rental handover/return processes are implemented and verified locally.</p></div><div><b>Customer and staff apps</b><p>The project includes a bilingual Next.js customer website, a React and TypeScript administration dashboard, and an Expo mobile application. The website and dashboard are implemented; mobile device and release validation is still pending.</p></div><div><b>Integration status</b><p>MTN, Orange and card payments have an API/ledger contract and test simulation, but real payment providers are disabled. External notification delivery is also disabled, and the hosted CI result remains unverified.</p></div></div></details>
-            <a class="project-link" href="https://github.com/aroldtsatio/Yamo_Drive" target="_blank" rel="noopener noreferrer">Explore the repository <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <a class="project-art art-assistant" href="https://github.com/Akepson/MyAssisstantBot" target="_blank" rel="noopener noreferrer" aria-label="Open personal assistant bot source code on GitHub"><span class="art-label">PERSONAL EXPERIMENT</span><span class="art-number">03</span><span class="art-orb" aria-hidden="true"><i></i><b></b><em></em></span><span class="art-title art-title-light">LOCAL<br>ASSISTANT<span>.</span></span><span class="art-open" aria-hidden="true">↗</span></a>
-          <div class="project-info"><div class="project-title-line"><h3>Personal AI Assistant</h3><span class="project-type type-lab">PROTOTYPE</span></div><p>A small Python assistant I made to try out local language models. It talks to Ollama and prints the reply as it arrives.</p><div class="tag-list"><span>Python</span><span>Ollama</span><span>Llama 3</span></div>
-            <details class="project-details"><summary>Technical context <span aria-hidden="true">＋</span></summary><div class="project-detail-body"><div><b>Why I started it</b><p>I wanted to understand the pieces behind a simple chat assistant instead of hiding everything behind a finished interface.</p></div><div><b>How it works</b><p>The Python script sends the conversation to Ollama and prints the answer as the model generates it. Messages are kept in memory while the program is running.</p></div><div><b>Current limitation</b><p>The current version does not write conversations to a history file. When the program closes, that in-memory chat history is gone.</p></div><div><b>Possible next steps</b><p>I’d like to make setup easier, add clearer configuration and handle situations such as Ollama not being available.</p></div></div></details>
-            <a class="project-link" href="https://github.com/Akepson/MyAssisstantBot" target="_blank" rel="noopener noreferrer">Explore the source code <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-
-        <article class="project-card project-card-featured">
-          <a class="project-art art-speech" href="https://github.com/MrNague/speech-llm-quality-lab" target="_blank" rel="noopener noreferrer" aria-label="Open Speech and LLM Quality Lab repository on GitHub"><span class="art-label">TEAM RESEARCH PROJECT</span><span class="art-number">04</span><span class="speech-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="speech-comparison" aria-hidden="true"><span>“six mois”</span><b>→</b><strong>“dix mois”</strong></span><span class="speech-title">SPEECH &amp; LLM<br><b>QUALITY LAB</b></span><span class="speech-meta">WHISPER · WER / CER · RETRIEVAL RESEARCH</span><span class="art-open" aria-hidden="true">↗</span></a>
-          <div class="project-info"><div class="project-title-line"><h3>Speech &amp; LLM Quality Lab</h3><span class="project-type type-lab">IN PROGRESS</span></div><p>A team research project exploring how speech-recognition mistakes can affect AI answers — and which search method can best resist those errors.</p><div class="tag-list"><span>Python 3.11</span><span>Whisper</span><span>WER / CER</span></div>
-            <details class="project-details"><summary>Technical context <span aria-hidden="true">＋</span></summary><div class="project-detail-body"><div><b>The question</b><p>What happens when a spoken French question is transcribed incorrectly? For example, “six mois” can become “dix mois”. Even one changed word can lead a search system — and then an AI assistant — towards a different answer.</p></div><div><b>What works now</b><p>The README reports audio validation, a Whisper transcription pilot and WER/CER evaluation as working. The interface design is ready, but its overview uses fictional sample data.</p></div><div><b>Planned comparison</b><p>The same question will be tested as typed and spoken input. The planned document-retrieval comparison uses BM25, dense and hybrid search over public French guides, followed by a comparison of retrieved passages and AI answers.</p></div><div><b>Current limits</b><p>Document search, AI answers and the connected interface are still planned. There are no RAG evaluation results yet. This is a team research project.</p></div></div></details>
-            <div class="project-link-row"><a class="project-link" href="https://github.com/MrNague/speech-llm-quality-lab" target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">↗</span></a><a class="project-link" href="https://github.com/MrNague/speech-llm-quality-lab/issues" target="_blank" rel="noopener noreferrer">Open tasks <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </article>
-      </div>
-      <div class="progress-strip"><span class="progress-kicker">A NOTE ON STATUS</span><p>Not every project is finished. The cards describe the current stage as accurately as possible, including work that remains planned or unverified.</p></div>
-    </section>
-
-    <section class="skills section-shell" id="stack" aria-labelledby="stackTitle">
-      <div class="section-topline"><span class="section-index">02 / TECHNOLOGIES</span><span class="section-aside">TOOLS USED IN COURSEWORK AND PROJECTS</span></div>
-      <div class="section-heading-row"><div><p class="eyebrow">THE CURRENT TOOLKIT</p><h2 id="stackTitle">A growing<br><span class="muted-title">set of tools.</span></h2></div><p class="skills-intro">A practical snapshot, not a claim of mastery. These are technologies I have used or explored in the projects shown here.</p></div>
-      <div class="skill-grid">
-        <article class="skill-card skill-feature"><span class="skill-card-index">01 — PROGRAMMING</span><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span><h3>Languages</h3><p>Building blocks for prototypes, coursework and applications.</p><div class="skill-tags"><span>Python</span><span>Java</span><span>JavaScript</span></div></article>
-        <article class="skill-card"><span class="skill-card-index">02 — FRONTEND</span><span class="skill-icon" aria-hidden="true">▧</span><h3>Web</h3><p>Interfaces and responsive web experiences.</p><div class="skill-tags"><span>HTML</span><span>CSS</span><span>React</span><span>Next.js</span></div></article>
-        <article class="skill-card"><span class="skill-card-index">03 — BACKEND</span><span class="skill-icon" aria-hidden="true">⌘</span><h3>Services &amp; APIs</h3><p>Backend services and application logic.</p><div class="skill-tags"><span>Spring Boot</span><span>REST APIs</span></div></article>
-        <article class="skill-card"><span class="skill-card-index">04 — DATA &amp; AI</span><span class="skill-icon" aria-hidden="true">◈</span><h3>AI &amp; Data</h3><p>Exploring models, data processing and speech evaluation.</p><div class="skill-tags"><span>Ollama</span><span>Whisper</span><span>NumPy</span><span>Pandas</span></div></article>
-        <article class="skill-card"><span class="skill-card-index">05 — STORAGE &amp; COLLABORATION</span><span class="skill-icon" aria-hidden="true">⌘</span><h3>Tools</h3><p>Working with databases and version control.</p><div class="skill-tags"><span>PostgreSQL</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>GitLab</span></div></article>
-      </div>
-    </section>
-    <section class="contact section-shell" id="contact"><div class="contact-panel"><div class="contact-decoration" aria-hidden="true">LET'S<br>BUILD<br><span>IT.</span></div><div class="contact-content"><p class="eyebrow"><span class="live-dot"></span> KEEP THE CONVERSATION GOING</p><h2>Have a project<br><span>in mind?</span></h2><p>I’m always glad to talk about software, implementation ideas and things worth experimenting with.</p><div class="contact-actions"><a class="button button-primary" href="mailto:blondelkepguie@yahoo.com">Get in touch <span aria-hidden="true">↗</span></a><a class="social-link" href="https://github.com/Akepson" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="social-link" href="https://www.linkedin.com/in/akepson/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></div><span class="contact-watermark" aria-hidden="true">AK</span></div></section>
-  </main>
-  <footer class="site-footer"><a class="footer-brand" href="index.html">AKEPSON<span>.</span></a><p>Made while learning. Improved one commit at a time.</p><a class="footer-view-link" href="index.html">← Back to profile selection</a><span>© <span id="currentYear">2026</span> Akepson</span></footer>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
