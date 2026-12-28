@@ -38,7 +38,7 @@ const PROJECTS = [
     status: "TEAM",
     statusClass: "type-team",
     summary:
-      "A university team project exploring how demand forecasts could help the canteen plan meals and avoid preparing more food than needed.",
+      "A university team project about using demand forecasts to help a canteen plan meals and reduce food waste.",
     tags: ["Java", "Spring Boot", "REST API"],
     href: "https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa",
     linkLabel: "Explore the team repository",
@@ -92,7 +92,7 @@ const PROJECTS = [
     status: "PROTOTYPE",
     statusClass: "type-lab",
     summary:
-      "A small Python assistant I made to try out local language models. It talks to Ollama and prints the reply as it arrives.",
+      "A small Python command-line assistant I made to try local language models. It sends messages to Ollama and prints the response as it arrives.",
     tags: ["Python", "Ollama", "Llama 3"],
     href: "https://github.com/Akepson/MyAssisstantBot",
     linkLabel: "Explore the source code",
@@ -123,7 +123,7 @@ const PROJECTS = [
     status: "IN PROGRESS",
     statusClass: "type-lab",
     summary:
-      "A team research project exploring how speech-recognition mistakes can affect AI answers — and which search method can best resist those errors.",
+      "A team project looking at what happens when Whisper mishears a spoken French question — and whether that changes what an AI system finds or answers.",
     tags: ["Python 3.11", "Whisper", "WER / CER"],
     href: "https://github.com/MrNague/speech-llm-quality-lab",
     linkLabel: "Explore the research project",
@@ -159,7 +159,7 @@ const SKILLS = [
     index: "01 — FOUNDATIONS",
     icon: "</>",
     title: "Programming",
-    description: "Languages I use to test ideas and solve problems.",
+    description: "Languages I've used in coursework and side projects.",
     tags: ["Python", "Java", "JavaScript"],
     featured: true,
   },
@@ -167,28 +167,28 @@ const SKILLS = [
     index: "02 — THE INTERFACE",
     icon: "▧",
     title: "Web Development",
-    description: "Making web pages that are clear, responsive and easy to use.",
+    description: "Building and styling the web pages used in my projects.",
     tags: ["HTML", "CSS", "React"],
   },
   {
     index: "03 — THE ENGINE",
     icon: "⌘",
     title: "Backend",
-    description: "Writing backend logic and APIs that make an app work.",
+    description: "Working with backend logic, endpoints and application data.",
     tags: ["Java", "Spring Boot", "REST APIs"],
   },
   {
     index: "04 — DATA & INTELLIGENCE",
     icon: "◈",
     title: "AI & Data",
-    description: "Learning how data and models can be used in practical applications.",
+    description: "Trying out data tools and learning how machine-learning systems work.",
     tags: ["NumPy", "Pandas", "Machine Learning"],
   },
   {
     index: "05 — COLLABORATION",
     icon: "⌘",
     title: "Tools & Databases",
-    description: "Tools I use to manage code, data and changes.",
+    description: "Tools I've used to work with code, databases and version control.",
     tags: ["MySQL", "Git", "GitHub", "GitLab"],
   },
 ];
@@ -197,27 +197,27 @@ const JOURNEY = [
   {
     label: "GETTING STARTED",
     title: "Programming Foundations",
-    text: "Getting comfortable with the basics by writing small programs, making mistakes and learning from them.",
+    text: "I started with small programs and learned a lot by making mistakes and fixing them.",
   },
   {
     label: "THINKING IT THROUGH",
     title: "Java, Algorithms & Data Structures",
-    text: "Spending more time with Java, algorithms and data structures, and learning to break problems into smaller steps.",
+    text: "Working through Java, algorithms and data structures, and getting used to breaking bigger problems into smaller ones.",
   },
   {
     label: "PUTTING IT INTO PRACTICE",
     title: "Software Engineering",
-    text: "Using Spring Boot, REST APIs, databases and Git in projects — and getting a better feel for how the pieces fit together.",
+    text: "Using Spring Boot, REST APIs, databases and Git in projects. I'm still learning how to connect all the pieces well.",
   },
   {
     label: "RIGHT NOW",
     title: "Computer Science at RPTU",
-    text: "I’m studying in Kaiserslautern and taking part in university work, including the SmartMensa team project.",
+    text: "I'm studying in Kaiserslautern and working on university projects, including SmartMensa with a team.",
   },
   {
     label: "WHAT I’M CURIOUS ABOUT",
     title: "Artificial Intelligence & Machine Learning",
-    text: "I’d like to explore AI and machine learning in more depth, especially by building practical things I can test and learn from.",
+    text: "I'd like to understand AI and machine learning better by trying small projects and seeing what actually happens.",
     next: true,
   },
 ];
@@ -333,59 +333,25 @@ function SiteHeader({ page }) {
   );
 }
 
-function HeroArtwork({ page, poster }) {
+function HeroNotes({ snapshot }) {
   return (
-    <div className="hero-art" aria-label={poster.ariaLabel}>
-      <div className="art-glow" />
-      <div className="feature-poster">
-        <div className="poster-topline">
-          <span className="poster-kicker">{poster.kicker}</span>
-          <span className="poster-index">{poster.index}</span>
-        </div>
-        <div className="poster-grid" aria-hidden="true" />
-        <div className="poster-monogram" aria-hidden="true">
-          {poster.monogram}
-        </div>
-        <div className="poster-orbit orbit-one" aria-hidden="true" />
-        <div className="poster-orbit orbit-two" aria-hidden="true" />
-        <div className="poster-bottom">
-          <p className="poster-subtitle">{poster.subtitle}</p>
-          <h2>
-            {poster.title}
-            <br />
-            <span>{poster.accent}</span>
-          </h2>
-          <div className="poster-meta">
-            {poster.meta.map((item, index) => (
-              <FragmentDot key={item} item={item} showDot={index > 0} />
-            ))}
+    <aside className="hero-art personal-note" aria-label={snapshot.ariaLabel}>
+      <div className="personal-note__topline">
+        <span>{snapshot.kicker}</span>
+        <span>{snapshot.number}</span>
+      </div>
+      <h2>{snapshot.title}</h2>
+      <p className="personal-note__intro">{snapshot.intro}</p>
+      <dl className="personal-note__list">
+        {snapshot.items.map((item) => (
+          <div key={item.label}>
+            <dt>{item.label}</dt>
+            <dd>{item.value}</dd>
           </div>
-        </div>
-        <span className="poster-side-label">AKEPSON — {page.toUpperCase()} VIEW</span>
-      </div>
-      <div className="floating-note note-top">
-        <span className="note-symbol">{poster.noteSymbol}</span>
-        <span>{poster.noteTop}</span>
-      </div>
-      <div className="floating-note note-bottom">
-        <span className="note-code">{poster.noteCode}</span>
-        <span>{poster.noteBottom}</span>
-      </div>
-      <p className="art-caption">
-        <span className="caption-dot" />
-        {poster.caption}
-        <span> — {poster.captionTail}</span>
-      </p>
-    </div>
-  );
-}
-
-function FragmentDot({ item, showDot }) {
-  return (
-    <>
-      {showDot ? <i /> : null}
-      <span>{item}</span>
-    </>
+        ))}
+      </dl>
+      <p className="personal-note__foot">{snapshot.footnote}</p>
+    </aside>
   );
 }
 
@@ -422,13 +388,8 @@ function Hero({ page, config }) {
             {config.secondary.label} <span aria-hidden="true">↗</span>
           </a>
         </div>
-        <div className="hero-footnote">
-          <span>{config.footnote[0]}</span>
-          <span className="footnote-line" />
-          <span>{config.footnote[1]}</span>
-        </div>
       </div>
-      <HeroArtwork page={page} poster={config.poster} />
+      <HeroNotes snapshot={config.snapshot} />
     </section>
   );
 }
@@ -516,7 +477,7 @@ function StorySection({ variant = "recruiter" }) {
             )}
           </h2>
           <p className="story-lead">
-            I learn best by trying things out, getting stuck, and working out how to make them better.
+            I usually understand something better once I've tried it myself — even when the first attempt doesn't work.
           </p>
           <a className="text-link" href={isCurious ? "developer.html" : "curious.html"}>
             {isCurious ? "See the technical side" : "Explore my journey"}{" "}
@@ -527,13 +488,13 @@ function StorySection({ variant = "recruiter" }) {
           {isCurious ? (
             <>
               <p>
-                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I’m interested in software engineering and curious about how AI and machine learning can be used in practical ways.
+                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I'm still finding out which parts of the subject I enjoy most. So far, that has meant spending time with Java and Spring Boot, writing Python scripts, building web pages and trying a few AI tools.
               </p>
               <p>
-                Most of what I learn comes from making things: trying out Java and Spring Boot, writing Python, building web pages and figuring things out as I go. Some experiments work first time; others take a few attempts. Both teach me something.
+                I often learn by making a small version first. Sometimes it works; sometimes I spend longer fixing it than I expected. Either way, I usually come away understanding the problem a little better.
               </p>
               <p>
-                Not everything here is a solo project. <strong>SmartMensa</strong>, for example, is a university team project exploring how digital tools and demand forecasting could help a canteen plan better and waste less food.
+                Some of the work here is collaborative. <strong>SmartMensa</strong>, for example, is a university team project about using demand forecasts to help a canteen plan meals and reduce food waste.
               </p>
             </>
           ) : (
@@ -542,7 +503,7 @@ function StorySection({ variant = "recruiter" }) {
                 I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I’m interested in software engineering and curious about how AI and machine learning can be used in practical ways.
               </p>
               <p>
-                My project work ranges from Java and Spring Boot backends to Python experiments and web applications. I value understanding how the pieces fit together, being clear about what is complete and what is still in progress, and learning from collaborative work.
+                I've had the chance to work on Java and Spring Boot backends, web applications and small Python experiments. I enjoy seeing how the different parts fit together, and I try to be honest about what is finished and what still needs work.
               </p>
             </>
           )}
@@ -730,7 +691,7 @@ function OverviewProjects() {
     {
       kicker: "03 · PERSONAL PROTOTYPE",
       title: "Personal AI Assistant",
-      description: "A small Python assistant connected to Ollama, created to explore local language models and streamed responses.",
+      description: "A small Python command-line assistant that sends messages to Ollama and prints the response as it is generated.",
       tags: ["Python", "Ollama", "Llama 3"],
       href: "https://github.com/Akepson/MyAssisstantBot",
       linkLabel: "Explore the source code",
@@ -738,7 +699,7 @@ function OverviewProjects() {
     {
       kicker: "04 · TEAM RESEARCH · IN PROGRESS",
       title: "Speech & LLM Quality Lab",
-      description: "A team research project exploring how speech-recognition mistakes can affect AI answers and how retrieval methods may resist those errors.",
+      description: "A team project studying whether speech-to-text mistakes change the information an AI system retrieves or the answer it gives.",
       tags: ["Python", "Whisper", "WER / CER"],
       href: "https://github.com/MrNague/speech-llm-quality-lab",
       linkLabel: "Explore the research project",
@@ -755,11 +716,11 @@ function OverviewProjects() {
 function SkillsSection({ developer = false }) {
   const skills = developer
     ? [
-        { index: "01 — PROGRAMMING", icon: "</>", title: "Languages", description: "Building blocks for prototypes, coursework and applications.", tags: ["Python", "Java", "JavaScript"], featured: true },
-        { index: "02 — FRONTEND", icon: "▧", title: "Web", description: "Interfaces and responsive web experiences.", tags: ["HTML", "CSS", "React", "Next.js"] },
-        { index: "03 — BACKEND", icon: "⌘", title: "Services & APIs", description: "Backend services and application logic.", tags: ["Spring Boot", "REST APIs"] },
-        { index: "04 — DATA & AI", icon: "◈", title: "AI & Data", description: "Exploring models, data processing and speech evaluation.", tags: ["Ollama", "Whisper", "NumPy", "Pandas"] },
-        { index: "05 — STORAGE & COLLABORATION", icon: "⌘", title: "Tools", description: "Working with databases and version control.", tags: ["PostgreSQL", "MySQL", "Git", "GitHub", "GitLab"] },
+        { index: "01 — PROGRAMMING", icon: "</>", title: "Languages", description: "Languages used across coursework, experiments and projects.", tags: ["Python", "Java", "JavaScript"], featured: true },
+        { index: "02 — FRONTEND", icon: "▧", title: "Web", description: "Web interfaces and responsive layouts.", tags: ["HTML", "CSS", "React", "Next.js"] },
+        { index: "03 — BACKEND", icon: "⌘", title: "Services & APIs", description: "Backend services and API development.", tags: ["Spring Boot", "REST APIs"] },
+        { index: "04 — DATA & AI", icon: "◈", title: "AI & Data", description: "Small experiments with local models, data and speech.", tags: ["Ollama", "Whisper", "NumPy", "Pandas"] },
+        { index: "05 — STORAGE & COLLABORATION", icon: "⌘", title: "Tools", description: "Databases and version control in project work.", tags: ["PostgreSQL", "MySQL", "Git", "GitHub", "GitLab"] },
       ]
     : SKILLS;
   return (
@@ -779,8 +740,8 @@ function SkillsSection({ developer = false }) {
         </div>
         <p className="skills-intro">
           {developer
-            ? "A practical snapshot, not a claim of mastery. These are technologies I have used or explored in the projects shown here."
-            : "These are tools I’ve used in coursework and projects. I’m still learning, so this list will keep changing."}
+            ? "This is a record of what I've used or tried in the projects below — not a claim that I know all of it equally well."
+            : "These are tools I've used so far. I know some better than others, and I'm still adding to the list."}
         </p>
       </div>
       <div className="skill-grid">
@@ -795,7 +756,7 @@ function SkillsSection({ developer = false }) {
         ))}
       </div>
       {!developer ? (
-        <p className="skills-footnote"><span className="accent">*</span> My toolkit continues to evolve as I study, experiment and build.</p>
+        <p className="skills-footnote"><span className="accent">*</span> I'm still learning these tools, and there are plenty I haven't tried yet.</p>
       ) : null}
     </section>
   );
@@ -804,16 +765,16 @@ function SkillsSection({ developer = false }) {
 function JourneySection() {
   return (
     <section className="journey section-shell" id="journey" aria-labelledby="journeyTitle">
-      <SectionTopline index="02 / THE LEARNING JOURNEY" aside="NOT A FINISHED ROADMAP" />
+      <SectionTopline index="02 / WHAT I'VE BEEN LEARNING" aside="NOT A FINISHED ROADMAP" />
       <div className="journey-layout">
         <div className="journey-heading">
           <p className="eyebrow">HOW IT'S GOING</p>
           <h2 id="journeyTitle">
-            A few steps
+            Some steps
             <br />
             along the <span className="accent">way.</span>
           </h2>
-          <p>This isn’t a fixed roadmap. It’s a snapshot of what I’ve been learning and what I’m curious to explore next.</p>
+          <p>This isn't a career plan. It's just a few things I've studied, tried and would like to understand better.</p>
         </div>
         <div className="timeline">
           {JOURNEY.map((item, index) => (
@@ -835,14 +796,14 @@ function JourneySection() {
 function CuriositySection() {
   return (
     <section className="section-shell curiosities" id="curiosities" aria-labelledby="curiositiesTitle">
-      <SectionTopline index="03 / THINGS I’M EXPLORING" aside="QUESTIONS THAT TURN INTO PROJECTS" />
+      <SectionTopline index="03 / THINGS I’M EXPLORING" aside="A FEW THINGS I'VE BEEN LOOKING INTO" />
       <div className="section-heading-row">
         <div>
-          <p className="eyebrow">CURIOSITY IN PRACTICE</p>
+          <p className="eyebrow">QUESTIONS I'VE BEEN EXPLORING</p>
           <h2 id="curiositiesTitle">
-            A few questions
+            A couple of questions
             <br />
-            <span className="accent">worth exploring.</span>
+            <span className="accent">I've been exploring.</span>
           </h2>
         </div>
       </div>
@@ -851,27 +812,27 @@ function CuriositySection() {
           <span className="overview-kicker">TEAM RESEARCH · IN PROGRESS</span>
           <h3>Can a small speech-recognition error change an AI answer?</h3>
           <p>
-            Speech &amp; LLM Quality Lab explores how spoken French questions can be transcribed differently from what was said, and how retrieval methods may reduce the impact on the final answer. The project currently has an audio-validation and Whisper pilot with WER/CER evaluation; document search and RAG results are still planned.
+            We're testing the same French question as typed and spoken input, then checking how Whisper transcribes the audio. The current work includes audio validation, a transcription pilot and WER/CER evaluation. Document search and RAG evaluation are still planned, so we don't have those results yet.
           </p>
           <TagList tags={["Whisper", "WER / CER", "BM25 · Dense · Hybrid (planned)"]} />
           <a className="project-link" href="https://github.com/MrNague/speech-llm-quality-lab" target="_blank" rel="noopener noreferrer">
-            Explore the team research <span aria-hidden="true">↗</span>
+            See the team repository <span aria-hidden="true">↗</span>
           </a>
         </article>
         <article className="curiosity-card">
           <span className="overview-kicker">PERSONAL EXPERIMENT</span>
           <h3>What does a local AI assistant need to work?</h3>
           <p>
-            My small Python assistant connects to Ollama and streams a Llama 3 response. Building it helped me look beyond a finished chat interface and think about conversation context, local models and what happens when the program stops.
+            My Python script sends a conversation to Ollama using Llama 3 and prints the response as it arrives. The conversation stays in memory while the script runs; it isn't saved when the program closes.
           </p>
           <TagList tags={["Python", "Ollama", "Llama 3"]} />
           <a className="project-link" href="https://github.com/Akepson/MyAssisstantBot" target="_blank" rel="noopener noreferrer">
-            Explore the experiment <span aria-hidden="true">↗</span>
+            See the code <span aria-hidden="true">↗</span>
           </a>
         </article>
       </div>
       <p className="project-note">
-        <span>✳</span> These are learning projects, not finished research claims. Their current status is described on the project pages.
+        <span>✳</span> Both are works in progress. I've linked the repositories so you can see what is there so far.
       </p>
     </section>
   );
@@ -880,24 +841,21 @@ function CuriositySection() {
 function ContactSection({ variant = "recruiter" }) {
   const text = {
     recruiter: {
-      decoration: <>LET'S<br />MAKE<br /><span>IT.</span></>,
-      eyebrow: "BEFORE YOU GO...",
-      title: <>Let’s talk<br /><span>about tech.</span></>,
-      paragraph: "For opportunities, project conversations or an exchange of ideas, feel free to get in touch.",
-      button: "Get in touch",
+      eyebrow: "GET IN TOUCH",
+      title: <>Thanks for stopping by.</>,
+      paragraph: "If you'd like to talk about an opportunity, a project or my studies, you can reach me by email.",
+      button: "Send me an email",
     },
     developer: {
-      decoration: <>LET'S<br />BUILD<br /><span>IT.</span></>,
-      eyebrow: "KEEP THE CONVERSATION GOING",
-      title: <>Have a project<br /><span>in mind?</span></>,
-      paragraph: "I’m always glad to talk about software, implementation ideas and things worth experimenting with.",
-      button: "Get in touch",
+      eyebrow: "SOMETHING TO DISCUSS?",
+      title: <>Let's talk about<br /><span>a project.</span></>,
+      paragraph: "Found something interesting, have a question about the code, or spotted something I could improve? Feel free to get in touch.",
+      button: "Send me an email",
     },
     curious: {
-      decoration: <>STAY<br />CUR<br /><span>IOUS.</span></>,
-      eyebrow: "THAT'S NOT THE END",
-      title: <>Good ideas<br /><span>start with a chat.</span></>,
-      paragraph: "Have a question, a different perspective or an idea worth exploring? I’d be happy to hear from you.",
+      eyebrow: "BEFORE YOU GO",
+      title: <>Want to compare<br /><span>notes?</span></>,
+      paragraph: "Have a question or want to talk about something you've been learning too? I'd be glad to hear from you.",
       button: "Say hello",
     },
   }[variant];
@@ -905,7 +863,6 @@ function ContactSection({ variant = "recruiter" }) {
   return (
     <section className="contact section-shell" id="contact">
       <div className="contact-panel">
-        <div className="contact-decoration" aria-hidden="true">{text.decoration}</div>
         <div className="contact-content">
           <p className="eyebrow"><span className="live-dot" /> {text.eyebrow}</p>
           <h2>{text.title}</h2>
@@ -922,7 +879,6 @@ function ContactSection({ variant = "recruiter" }) {
             </a>
           </div>
         </div>
-        <span className="contact-watermark" aria-hidden="true">AK</span>
       </div>
     </section>
   );
@@ -932,7 +888,7 @@ function SiteFooter() {
   return (
     <footer className="site-footer">
       <a className="footer-brand" href="index.html">AKEPSON<span>.</span></a>
-      <p>Made while learning. Improved one commit at a time.</p>
+      <p>Computer Science student at RPTU · Kaiserslautern</p>
       <a className="footer-view-link" href="index.html">← Back to profile selection</a>
       <span>© {new Date().getFullYear()} Akepson</span>
     </footer>
@@ -942,104 +898,83 @@ function SiteFooter() {
 const HERO_CONFIG = {
   recruiter: {
     id: "overview",
-    eyebrow: "COMPUTER SCIENCE STUDENT",
+    eyebrow: "A BIT ABOUT ME",
     location: "RPTU KAISERSLAUTERN",
-    titleTop: "Curious by",
-    titleMain: "nature.",
-    titleAccent: "Learning by building.",
+    titleTop: "Computer science",
+    titleMain: "student.",
+    titleAccent: "Learning through projects.",
     identity: "Computer Science Student",
-    focus: "Software, AI & Machine Learning",
-    description: (
-      <>
-        I’m studying Computer Science at <strong>RPTU Kaiserslautern</strong>. I enjoy turning ideas into practical projects, learning through collaboration and understanding how software can solve real problems.
-      </>
-    ),
-    primary: { href: "#work", label: "View selected work" },
-    secondary: { href: "#contact", label: "Get in touch" },
-    footnote: ["SOFTWARE ENGINEERING", "AI & MACHINE LEARNING"],
-    poster: {
-      ariaLabel: "Portfolio artwork about curiosity and learning",
-      kicker: "A LITTLE ABOUT ME",
-      index: "01 / 03",
-      monogram: "AK",
-      subtitle: "WHAT DRIVES ME",
-      title: "Built by",
-      accent: "curiosity.",
-      meta: ["SOFTWARE", "AI & ML", "CREATIVITY"],
-      noteSymbol: "✳",
-      noteTop: <>LEARNING<br />BY DOING</>,
-      noteCode: "</>",
-      noteBottom: <>CODE. LEARN.<br />REPEAT.</>,
-      caption: "A LITTLE ABOUT ME",
-      captionTail: "AND WHAT I’M BUILDING",
+    focus: "RPTU Kaiserslautern",
+    description:
+      "I’m studying Computer Science at RPTU in Kaiserslautern. Most of my learning happens when I try to build something, get stuck, and work out why it isn't behaving the way I expected.",
+    primary: { href: "#work", label: "See what I've worked on" },
+    secondary: { href: "#background", label: "More about me" },
+    snapshot: {
+      ariaLabel: "A few details about my studies and interests",
+      kicker: "A QUICK NOTE",
+      number: "01",
+      title: "What I'm doing at the moment",
+      intro: "I'm studying at RPTU and learning a lot by making things, not just reading about them.",
+      items: [
+        { label: "Studying", value: "Computer Science at RPTU, Kaiserslautern" },
+        { label: "Building", value: "Java and Spring Boot projects, plus smaller Python and web experiments" },
+        { label: "Interested in", value: "Software engineering, AI and machine learning" },
+      ],
+      footnote: "This portfolio is a snapshot of what I've worked on so far — not a finished list.",
     },
   },
   developer: {
     id: "approach",
-    eyebrow: "DEVELOPER VIEW",
-    location: "PROJECTS & IMPLEMENTATION",
-    titleTop: "Under the",
-    titleMain: "surface.",
-    titleAccent: "Ideas, code and trade-offs.",
+    eyebrow: "PROJECTS & CODE",
+    location: "WHAT I'VE BEEN WORKING ON",
+    titleTop: "A look at",
+    titleMain: "my projects.",
+    titleAccent: "What works and what I'm still learning.",
     identity: "Computer Science Student",
-    focus: "Exploring software and AI",
-    description: (
-      <>
-        This view goes deeper into the projects: what each one is trying to do, the technologies documented and what is implemented versus still planned. I’m interested in how the interface, backend, data and models fit together.
-      </>
-    ),
-    primary: { href: "#projects", label: "Go to the projects" },
-    secondary: { href: "#stack", label: "Browse technologies" },
-    footnote: ["HTML · CSS · JAVASCRIPT", "JAVA · PYTHON · AI"],
-    poster: {
-      ariaLabel: "Abstract artwork about software development",
-      kicker: "THE BUILDING BLOCKS",
-      index: "02 / 03",
-      monogram: "{ }",
-      subtitle: "FROM QUESTION TO IMPLEMENTATION",
-      title: "Build.",
-      accent: "Understand.",
-      meta: ["BACKEND", "WEB", "AI"],
-      noteSymbol: "⌘",
-      noteTop: <>BREAK IT<br />INTO PARTS</>,
-      noteCode: "</>",
-      noteBottom: <>TEST. LEARN.<br />IMPROVE.</>,
-      caption: "PROJECT NOTES",
-      captionTail: "NOT JUST A TECH LIST",
+    focus: "Software and AI projects",
+    description:
+      "Here are the projects I've been working on, along with the tools behind them. I try to be clear about what is implemented, what still needs work and what I learned while putting the pieces together.",
+    primary: { href: "#projects", label: "Browse the projects" },
+    secondary: { href: "#stack", label: "Tools I've used" },
+    snapshot: {
+      ariaLabel: "Technologies used in projects",
+      kicker: "TOOLS I'VE USED",
+      number: "02",
+      title: "A mix of coursework and experiments",
+      intro: "These are technologies I've actually used or tried in the projects on this page.",
+      items: [
+        { label: "Backend", value: "Java, Spring Boot, REST APIs and PostgreSQL" },
+        { label: "Frontend", value: "HTML, CSS, JavaScript and React" },
+        { label: "Experiments", value: "Python, Ollama, Whisper and speech evaluation" },
+      ],
+      footnote: "I'm more comfortable with some of these than others. The project notes give a bit more context.",
     },
   },
   curious: {
     id: "top",
-    eyebrow: "CURIOUS MIND VIEW",
-    location: "QUESTIONS, IDEAS & DISCOVERY",
-    titleTop: "Curious by",
-    titleMain: "nature.",
-    titleAccent: "Always learning.",
+    eyebrow: "QUESTIONS & SIDE PROJECTS",
+    location: "THINGS I'M STILL FIGURING OUT",
+    titleTop: "I like asking",
+    titleMain: "why?",
+    titleAccent: "Then trying to find out.",
     identity: "Computer Science Student",
-    focus: "Kaiserslautern, Germany",
-    description: (
-      <>
-        I like understanding why things work, what happens when they fail and what could be tried differently. This part of my portfolio is about the ideas, experiences and questions that keep me moving.
-      </>
-    ),
-    primary: { href: "#story", label: "Get to know me" },
-    secondary: { href: "#journey", label: "Follow the journey" },
-    footnote: ["ASK QUESTIONS", "TRY THINGS OUT"],
-    poster: {
-      ariaLabel: "Portfolio artwork about curiosity and discovery",
-      kicker: "WHAT KEEPS ME CURIOUS",
-      index: "03 / 03",
-      monogram: "?",
-      subtitle: "THE PROCESS",
-      title: "Explore.",
-      accent: "Experiment.",
-      meta: ["LEARN", "BUILD", "REFLECT"],
-      noteSymbol: "✳",
-      noteTop: <>STAY<br />CURIOUS</>,
-      noteCode: "?",
-      noteBottom: <>WHAT IF<br />I TRY THIS?</>,
-      caption: "QUESTIONS FIRST",
-      captionTail: "ANSWERS THROUGH PRACTICE",
+    focus: "Curiosity and small experiments",
+    description:
+      "I get interested in the small questions that come up while coding: why did the transcript change that word? How does a local model produce an answer? What happens if I change one part of the system? Some of those questions turn into projects.",
+    primary: { href: "#story", label: "A bit about me" },
+    secondary: { href: "#journey", label: "My learning path" },
+    snapshot: {
+      ariaLabel: "Questions and topics that interest me",
+      kicker: "THINGS ON MY MIND",
+      number: "03",
+      title: "Questions I keep coming back to",
+      intro: "I like following a question until it turns into something I can test.",
+      items: [
+        { label: "Speech", value: "What changes when a spoken question is transcribed incorrectly?" },
+        { label: "AI", value: "How does a model use context to produce an answer?" },
+        { label: "Building", value: "What can I understand by making a small version myself?" },
+      ],
+      footnote: "A few of these questions have already turned into projects on this site.",
     },
   },
 };
