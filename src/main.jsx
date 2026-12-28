@@ -671,11 +671,11 @@ function SkillsSection({ developer = false }) {
       />
       <div className="section-heading-row">
         <div>
-          <p className="eyebrow">{developer ? "THE CURRENT TOOLKIT" : "MY TOOLKIT"}</p>
+          <p className="eyebrow">{developer ? "TOOLS IN THESE PROJECTS" : "A FEW THINGS I’VE USED"}</p>
           <h2 id="skillsTitle">
-            {developer ? "A growing" : "The tools behind"}
+            {developer ? "Tools in the" : "Tools I’ve"}
             <br />
-            <span className="muted-title">{developer ? "set of tools." : "the ideas."}</span>
+            <span className="muted-title">{developer ? "projects." : "used so far."}</span>
           </h2>
         </div>
         <p className="skills-intro">
@@ -705,10 +705,10 @@ function SkillsSection({ developer = false }) {
 function JourneySection() {
   return (
     <section className="journey section-shell" id="journey" aria-labelledby="journeyTitle">
-      <SectionTopline index="02 / WHAT I'VE BEEN LEARNING" aside="NOT A FINISHED ROADMAP" />
+      <SectionTopline index="02 / WHAT I'VE BEEN LEARNING" aside="JUST A FEW MILESTONES" />
       <div className="journey-layout">
         <div className="journey-heading">
-          <p className="eyebrow">HOW IT'S GOING</p>
+          <p className="eyebrow">A QUICK LOOK BACK</p>
           <h2 id="journeyTitle">
             A few things
             <br />
@@ -930,8 +930,8 @@ function RecruiterPage() {
           <SectionTopline index="02 / SELECTED WORK" aside="INDIVIDUAL AND TEAM PROJECTS" />
           <SectionHeading
             eyebrow="A FEW PROJECTS"
-            title="Work that keeps me"
-            accent="learning."
+            title="Projects I’ve"
+            accent="worked on."
             count={<>04 PROJECTS <span>·</span> IN DIFFERENT STAGES</>}
           />
           <p className="projects-intro">
