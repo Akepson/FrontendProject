@@ -6,7 +6,7 @@ const PROFILE_CHOICES = [
   {
     key: "recruiter",
     label: "Recruiter",
-    hint: "A clear overview of my profile and work",
+    hint: "See my background and the projects I’ve worked on",
     avatar: "R",
     className: "avatar-recruiter",
     href: "recruiter.html",
@@ -14,7 +14,7 @@ const PROFILE_CHOICES = [
   {
     key: "developer",
     label: "Developer",
-    hint: "Projects, technologies and implementation details",
+    hint: "Look at the code, tools and project details",
     avatar: "{ }",
     className: "avatar-developer",
     href: "developer.html",
@@ -22,7 +22,7 @@ const PROFILE_CHOICES = [
   {
     key: "curious",
     label: "Curious mind",
-    hint: "My story, interests and learning journey",
+    hint: "Find out what I’m learning and interested in",
     avatar: "✳",
     className: "avatar-explorer",
     href: "curious.html",
@@ -34,14 +34,14 @@ const PROJECTS = [
     id: "smart-mensa",
     title: "SmartMensa",
     art: "mensa",
-    label: "TEAM PROJECT",
-    status: "TEAM",
+    label: "Team project",
+    status: "Team project",
     statusClass: "type-team",
     summary:
       "A university team project about using demand forecasts to help a canteen plan meals and reduce food waste.",
     tags: ["Java", "Spring Boot", "REST API"],
     href: "https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa",
-    linkLabel: "Explore the team repository",
+    linkLabel: "View team repository",
     details: [
       {
         title: "The idea",
@@ -61,14 +61,14 @@ const PROJECTS = [
     id: "yamoo-drive",
     title: "YAMOO DRIVE",
     art: "yamoo",
-    label: "VEHICLE RENTAL PLATFORM",
-    status: "IN DEVELOPMENT",
+    label: "Vehicle rental platform",
+    status: "In development",
     statusClass: "type-lab",
     summary:
       "A vehicle-rental platform for Cameroon, bringing vehicle listings, bookings and rental operations together for customers and agency staff.",
     tags: ["Java 21", "Spring Boot", "PostgreSQL", "Next.js", "React Native"],
     href: "https://github.com/aroldtsatio/Yamo_Drive",
-    linkLabel: "Explore the repository",
+    linkLabel: "View repository",
     details: [
       {
         title: "Backend",
@@ -88,14 +88,14 @@ const PROJECTS = [
     id: "personal-ai",
     title: "Personal AI Assistant",
     art: "assistant",
-    label: "PERSONAL EXPERIMENT",
-    status: "PROTOTYPE",
+    label: "Personal experiment",
+    status: "Prototype",
     statusClass: "type-lab",
     summary:
       "A small Python command-line assistant I made to try local language models. It sends messages to Ollama and prints the response as it arrives.",
     tags: ["Python", "Ollama", "Llama 3"],
     href: "https://github.com/Akepson/MyAssisstantBot",
-    linkLabel: "Explore the source code",
+    linkLabel: "View source code",
     details: [
       {
         title: "Why I started it",
@@ -119,14 +119,14 @@ const PROJECTS = [
     id: "speech-lab",
     title: "Speech & LLM Quality Lab",
     art: "speech",
-    label: "TEAM RESEARCH PROJECT",
-    status: "IN PROGRESS",
+    label: "Team research project",
+    status: "In progress",
     statusClass: "type-lab",
     summary:
       "A team project looking at what happens when Whisper mishears a spoken French question — and whether that changes what an AI system finds or answers.",
     tags: ["Python 3.11", "Whisper", "WER / CER"],
     href: "https://github.com/MrNague/speech-llm-quality-lab",
-    linkLabel: "Explore the research project",
+    linkLabel: "View research project",
     extraLinks: [
       {
         href: "https://github.com/MrNague/speech-llm-quality-lab/issues",
@@ -314,7 +314,7 @@ function SiteHeader({ page }) {
       </nav>
       <div className="header-actions">
         <a className="header-contact" href="index.html">
-          Change view <span aria-hidden="true">↗</span>
+          Choose another view <span aria-hidden="true">↗</span>
         </a>
         <button
           className="menu-toggle"
@@ -829,7 +829,7 @@ function SiteFooter() {
     <footer className="site-footer">
       <a className="footer-brand" href="index.html">AKEPSON<span>.</span></a>
       <p>Computer Science student at RPTU · Kaiserslautern</p>
-      <a className="footer-view-link" href="index.html">← Back to profile selection</a>
+      <a className="footer-view-link" href="index.html">← Back to the choices</a>
       <span>© {new Date().getFullYear()} Akepson</span>
     </footer>
   );
