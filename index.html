@@ -6,47 +6,15 @@
   <meta name="theme-color" content="#09090d">
   <meta name="description" content="Choose how to explore Akepson's portfolio: Recruiter, Developer or Curious mind.">
   <meta property="og:title" content="Akepson — What brings you here?">
-  <meta property="og:description" content="Three ways to explore my portfolio.">
+  <meta property="og:description" content="Choose how to explore Akepson's portfolio: Recruiter, Developer or Curious mind.">
   <title>Akepson — What brings you here?</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css">
 </head>
-<body class="cover-page">
-  <a class="skip-link" href="#profiles">Skip to content</a>
-  <main class="cover-screen" id="main">
-    <header class="cover-header">
-      <a class="brand" href="index.html" aria-label="Akepson — portfolio home">
-        <span class="brand-mark">AK</span>
-        <span class="brand-name">AKEPSON<span class="brand-dot">.</span></span>
-      </a>
-    </header>
-
-    <div class="cover-main">
-      <section class="profiles entry-screen" id="profiles" aria-labelledby="profilesTitle">
-        <div class="profiles-heading">
-          <h1 id="profilesTitle">What brings you <span class="accent">here?</span></h1>
-        </div>
-        <div class="profile-grid" aria-label="Choose a portfolio experience">
-          <a class="profile-card" href="recruiter.html">
-            <span class="profile-avatar avatar-recruiter" aria-hidden="true"><span>R</span><i></i></span>
-            <span class="profile-label">Recruiter</span>
-            <span class="profile-hint">A clear overview of my profile and work</span>
-          </a>
-          <a class="profile-card" href="developer.html">
-            <span class="profile-avatar avatar-developer" aria-hidden="true"><span>{ }</span><i></i></span>
-            <span class="profile-label">Developer</span>
-            <span class="profile-hint">Projects, technologies and implementation details</span>
-          </a>
-          <a class="profile-card" href="curious.html">
-            <span class="profile-avatar avatar-explorer" aria-hidden="true"><span>✳</span><i></i></span>
-            <span class="profile-label">Curious mind</span>
-            <span class="profile-hint">My story, interests and learning journey</span>
-          </a>
-        </div>
-      </section>
-    </div>
-  </main>
+<body class="cover-page" data-page="cover">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
 </body>
 </html>
