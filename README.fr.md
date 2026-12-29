@@ -13,7 +13,7 @@ J'ai créé ce portfolio pour présenter davantage qu'une simple liste de techno
 
 Mes centres d'intérêt actuels sont le **génie logiciel, l'intelligence artificielle et le machine learning**. J'apprends en construisant, en expérimentant, en posant des questions et en améliorant ce que je réalise. Ce site fait lui-même partie de cette démarche.
 
-L'identité visuelle conserve un fond sombre et des accents rouges plus doux. Le ton reste simple et personnel : ce que j'étudie, ce que j'ai essayé, ce qui fonctionne et ce qui reste à améliorer.
+L'identité visuelle repose sur un fond clair et neutre, un accent bleu, une typographie cohérente et une mise en page qui laisse de la place aux informations importantes. L'objectif est de rendre le parcours, les technologies et l'état des projets faciles à parcourir.
 
 ## Les expériences proposées
 
@@ -22,7 +22,7 @@ L'identité visuelle conserve un fond sombre et des accents rouges plus doux. Le
 - **Developer** — les détails techniques, les choix d'implémentation, les technologies et l'état d'avancement des projets.
 - **Curious mind** — l'histoire personnelle, les centres d'intérêt, les expérimentations et le parcours d'apprentissage.
 
-Chaque expérience est une page distincte. Les composants React partagés permettent de garder une navigation et des éléments d'interface cohérents. L'interface ajoute aussi de légers effets magnétiques sur les boutons, une inclinaison des cartes, un halo sous le curseur sur ordinateur, une navigation sticky, un menu déroulant pour changer de vue, le défilement fluide et l'apparition progressive des sections. Les effets liés au pointeur sont désactivés sur les écrans tactiles et lorsque la réduction des animations est activée.
+Chaque expérience est une page distincte. Les composants React partagés permettent de garder une navigation et des éléments d'interface cohérents. Les animations sont volontairement limitées à de légères apparitions au défilement et à des retours visuels discrets au survol ; la préférence de réduction des animations est respectée.
 
 ## Projets sélectionnés
 
@@ -55,8 +55,8 @@ Un projet de recherche en équipe qui étudie l'effet des erreurs de reconnaissa
 - **React 19** pour construire les pages à partir de composants réutilisables.
 - **Vite 8** pour le serveur de développement et la génération du site multi-pages.
 - **HTML5** pour les points d'entrée et la structure sémantique.
-- **CSS3** pour la mise en page responsive, les effets visuels et les animations.
-- **JavaScript et JSX** pour la logique des composants et les interactions.
+- **CSS3** pour la mise en page responsive et des interactions discrètes.
+- **JavaScript et JSX** pour la logique des composants, la navigation et les interactions.
 
 ## Lancer le projet en local
 
