@@ -249,28 +249,31 @@ function CoverPage() {
           id="profiles"
           aria-labelledby="profilesTitle"
         >
-          <div className="profiles-heading">
+          <div className="cover-intro">
+            <p className="cover-kicker">AKEPSON · COMPUTER SCIENCE</p>
             <h1 id="profilesTitle">
               What brings you <span className="accent">here?</span>
             </h1>
+            <p className="cover-description">
+              Choose a starting point. Each view focuses on a different part of my background and work.
+            </p>
           </div>
           <div className="profile-grid" aria-label="Choose a portfolio experience">
-            {PROFILE_CHOICES.map((profile) => (
-              <a className="profile-card" href={profile.href} key={profile.key} data-tilt>
-                <span
-                  className={`profile-avatar ${profile.className}`}
-                  aria-hidden="true"
-                >
-                  <span>{profile.avatar}</span>
-                  <i />
-                </span>
+            {PROFILE_CHOICES.map((profile, index) => (
+              <a className="profile-card" href={profile.href} key={profile.key}>
+                <span className="profile-number">0{index + 1}</span>
                 <span className="profile-label">{profile.label}</span>
                 <span className="profile-hint">{profile.hint}</span>
+                <span className="profile-open" aria-hidden="true">View this profile <span>↗</span></span>
               </a>
             ))}
           </div>
         </section>
       </div>
+      <footer className="cover-bottom">
+        <span>Computer Science · RPTU Kaiserslautern</span>
+        <span>Germany</span>
+      </footer>
     </main>
   );
 }
@@ -401,10 +404,10 @@ function Hero({ page, config }) {
         </div>
         <p className="hero-description">{config.description}</p>
         <div className="hero-actions">
-          <a className="button button-primary magnetic-button" data-magnetic href={config.primary.href}>
+          <a className="button button-primary" href={config.primary.href}>
             {config.primary.label} <span aria-hidden="true">↘</span>
           </a>
-          <a className="button button-quiet magnetic-button" data-magnetic href={config.secondary.href}>
+          <a className="button button-quiet" href={config.secondary.href}>
             {config.secondary.label} <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -500,7 +503,7 @@ function StorySection({ variant = "recruiter" }) {
             I usually understand something better once I've tried it myself — even when the first attempt doesn't work.
           </p>
           <a className="text-link" href={isCurious ? "developer.html" : "curious.html"}>
-            {isCurious ? "See the technical side" : "Explore my journey"}{" "}
+            {isCurious ? "See the technical side" : "My interests"}{" "}
             <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -508,10 +511,10 @@ function StorySection({ variant = "recruiter" }) {
           {isCurious ? (
             <>
               <p>
-                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I'm still finding out which parts of the subject I enjoy most. So far, that has meant spending time with Java and Spring Boot, writing Python scripts, building web pages and trying a few AI tools.
+                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I have worked with Java and Spring Boot, written Python scripts, built web pages and experimented with local language models.
               </p>
               <p>
-                I often learn by making a small version first. Sometimes it works; sometimes I spend longer fixing it than I expected. Either way, I usually come away understanding the problem a little better.
+                I like practical work because it helps me connect what I learn in class with the decisions involved in building an application.
               </p>
               <p>
                 Some of the work here is collaborative. <strong>SmartMensa</strong>, for example, is a university team project about using demand forecasts to help a canteen plan meals and reduce food waste.
@@ -520,10 +523,10 @@ function StorySection({ variant = "recruiter" }) {
           ) : (
             <>
               <p>
-                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I like seeing an idea move from a rough sketch to a working prototype. My projects have given me a chance to work with Java and Spring Boot, web technologies, Python and a few AI tools.
+                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I am interested in software development and in how AI can be used in practical applications. My project work has included Java and Spring Boot, web technologies and Python.
               </p>
               <p>
-                Some of the projects here are individual experiments; others are team efforts. I try to make that clear, and to say when something is still a work in progress.
+                The projects below include both individual experiments and collaborative work. I have identified the team projects and noted where development is still in progress.
               </p>
             </>
           )}
@@ -536,20 +539,13 @@ function StorySection({ variant = "recruiter" }) {
 
 function ProjectArtwork({ project, index }) {
   return (
-    <a
-      className={`project-art project-art-simple art-${project.art}`}
-      href={project.href}
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label={`Open ${project.title} project repository`}
-    >
+    <div className="project-art project-art-simple">
       <div className="project-art-top">
         <span className="art-label">{project.label}</span>
         <span className="art-number">{String(index + 1).padStart(2, "0")}</span>
       </div>
       <span className="project-art-title">{project.title}</span>
-      <span className="art-open" aria-hidden="true">↗</span>
-    </a>
+    </div>
   );
 }
 
@@ -581,7 +577,7 @@ function ProjectDetails({ details, title = "Behind the project" }) {
 
 function ProjectCard({ project, index }) {
   return (
-    <article className={`project-card${index === 3 ? " project-card-featured" : ""}`} data-tilt>
+    <article className={`project-card${index === 3 ? " project-card-featured" : ""}`}>
       <ProjectArtwork project={project} index={index} />
       <div className="project-info">
         <div className="project-title-line">
@@ -618,7 +614,7 @@ function ProjectShelf() {
 
 function OverviewCard({ kicker, title, description, tags, href, linkLabel, featured }) {
   return (
-    <article className={`overview-card${featured ? " overview-card-featured" : ""}`} data-tilt>
+    <article className={`overview-card${featured ? " overview-card-featured" : ""}`}>
       <span className="overview-kicker">{kicker}</span>
       <h3>{title}</h3>
       <p>{description}</p>
@@ -706,7 +702,7 @@ function SkillsSection({ developer = false }) {
       </div>
       <div className="skill-grid">
         {skills.map((skill) => (
-          <article className={`skill-card${skill.featured ? " skill-feature" : ""}`} key={skill.title} data-tilt>
+          <article className={`skill-card${skill.featured ? " skill-feature" : ""}`} key={skill.title}>
             <span className="skill-card-index">{skill.index}</span>
             <span className="skill-icon" aria-hidden="true">{skill.icon}</span>
             <h3>{skill.title}</h3>
@@ -723,31 +719,54 @@ function SkillsSection({ developer = false }) {
 }
 
 function JourneySection() {
+  const areas = [
+    {
+      title: "Programming and problem solving",
+      text: "Working with Java, algorithms and data structures as part of my Computer Science studies.",
+      tags: ["Java", "Algorithms", "Data structures"],
+    },
+    {
+      title: "Backend development",
+      text: "Using Spring Boot, REST APIs, databases and Git in coursework and project work.",
+      tags: ["Spring Boot", "REST APIs", "PostgreSQL"],
+    },
+    {
+      title: "Web development",
+      text: "Building web interfaces and getting more comfortable with the tools used to connect frontend and backend.",
+      tags: ["HTML", "CSS", "JavaScript", "React"],
+    },
+    {
+      title: "AI and speech",
+      text: "Trying local language models and learning about speech transcription through small experiments and collaborative work.",
+      tags: ["Ollama", "Llama 3", "Whisper"],
+    },
+  ];
+
   return (
     <section className="journey section-shell" id="journey" aria-labelledby="journeyTitle">
-      <SectionTopline index="02 / WHAT I'VE BEEN LEARNING" aside="JUST A FEW MILESTONES" />
-      <div className="journey-layout">
-        <div className="journey-heading">
-          <p className="eyebrow">A QUICK LOOK BACK</p>
+      <SectionTopline index="02 / AREAS OF INTEREST" aside="WHAT I'M LEARNING THROUGH PRACTICE" />
+      <div className="section-heading-row">
+        <div>
+          <p className="eyebrow">CURRENT FOCUS</p>
           <h2 id="journeyTitle">
-            A few things
+            Areas I'm
             <br />
-            I've learned <span className="accent">so far.</span>
+            <span className="muted-title">working on.</span>
           </h2>
-          <p>This isn't a career plan. It's just a few things I've studied, tried and would like to understand better.</p>
         </div>
-        <div className="timeline">
-          {JOURNEY.map((item, index) => (
-            <article className={`timeline-item${item.next ? " timeline-next" : ""}`} key={item.title}>
-              <span className="timeline-marker">{String(index + 1).padStart(2, "0")}</span>
-              <div>
-                <span className="timeline-label">{item.label}</span>
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </div>
-            </article>
-          ))}
-        </div>
+        <p className="skills-intro">
+          These areas overlap in my coursework and projects. Some are familiar; others are still new to me.
+        </p>
+      </div>
+      <div className="learning-grid">
+        {areas.map((area, index) => (
+          <article className="learning-card" key={area.title}>
+            <span className="learning-index">0{index + 1}</span>
+            <h3>{area.title}</h3>
+            <p>{area.text}</p>
+            <TagList tags={area.tags} />
+          </article>
+        ))}
       </div>
     </section>
   );
@@ -768,7 +787,7 @@ function CuriositySection() {
         </div>
       </div>
       <div className="curiosity-grid">
-        <article className="curiosity-card" data-tilt>
+        <article className="curiosity-card">
           <span className="overview-kicker">TEAM RESEARCH · IN PROGRESS</span>
           <h3>Can a small speech-recognition error change an AI answer?</h3>
           <p>
@@ -858,83 +877,83 @@ function SiteFooter() {
 const HERO_CONFIG = {
   recruiter: {
     id: "overview",
-    eyebrow: "A BIT ABOUT ME",
+    eyebrow: "COMPUTER SCIENCE STUDENT",
     location: "RPTU KAISERSLAUTERN",
-    titleTop: "Computer science",
+    titleTop: "Computer Science",
     titleMain: "student.",
-    titleAccent: "Learning through projects.",
+    titleAccent: "Interested in software engineering and AI.",
     identity: "Computer Science Student",
     focus: "RPTU Kaiserslautern",
     description:
-      "I’m studying Computer Science at RPTU in Kaiserslautern. Most of my learning happens when I try to build something, get stuck, and work out why it isn't behaving the way I expected.",
-    primary: { href: "#work", label: "See what I've worked on" },
-    secondary: { href: "#background", label: "More about me" },
+      "I study Computer Science at RPTU Kaiserslautern. My projects have given me experience with Java and Spring Boot, web development, Python and local language models.",
+    primary: { href: "#work", label: "View selected projects" },
+    secondary: { href: "#contact", label: "Contact" },
     snapshot: {
-      ariaLabel: "A few details about my studies and interests",
-      kicker: "A QUICK NOTE",
+      ariaLabel: "Profile summary",
+      kicker: "PROFILE",
       number: "01",
-      title: "What I'm doing at the moment",
-      intro: "I'm studying at RPTU and learning a lot by making things, not just reading about them.",
+      title: "At a glance",
+      intro: "A short overview of what I'm focused on at the moment.",
       items: [
-        { label: "Studying", value: "Computer Science at RPTU, Kaiserslautern" },
-        { label: "Building", value: "Java and Spring Boot projects, plus smaller Python and web experiments" },
-        { label: "Interested in", value: "Software engineering, AI and machine learning" },
+        { label: "Education", value: "Computer Science at RPTU Kaiserslautern" },
+        { label: "Project work", value: "Backend development, web applications and Python experiments" },
+        { label: "Interests", value: "Software engineering, artificial intelligence and machine learning" },
       ],
-      footnote: "This portfolio is a snapshot of what I've worked on so far — not a finished list.",
+      footnote: "Project details and current status are included below.",
     },
   },
   developer: {
     id: "approach",
-    eyebrow: "PROJECTS & CODE",
-    location: "WHAT I'VE BEEN WORKING ON",
-    titleTop: "A look at",
-    titleMain: "my projects.",
-    titleAccent: "What works and what I'm still learning.",
+    eyebrow: "PROJECTS & TECHNICAL WORK",
+    location: "SELECTED PROJECTS",
+    titleTop: "Projects and",
+    titleMain: "implementation.",
+    titleAccent: "A closer look at the code and decisions.",
     identity: "Computer Science Student",
-    focus: "Software and AI projects",
+    focus: "Software development",
     description:
-      "Here are the projects I've been working on, along with the tools behind them. I try to be clear about what is implemented, what still needs work and what I learned while putting the pieces together.",
-    primary: { href: "#projects", label: "Browse the projects" },
-    secondary: { href: "#stack", label: "Tools I've used" },
+      "This section goes into more detail about the projects: what they are for, which technologies are involved, and what is implemented versus still planned.",
+    primary: { href: "#projects", label: "Browse projects" },
+    secondary: { href: "#stack", label: "Technologies" },
     snapshot: {
-      ariaLabel: "Technologies used in projects",
-      kicker: "TOOLS I'VE USED",
+      ariaLabel: "Technologies used across the projects",
+      kicker: "TECHNOLOGY OVERVIEW",
       number: "02",
-      title: "A mix of coursework and experiments",
-      intro: "These are technologies I've actually used or tried in the projects on this page.",
+      title: "Tools used in the projects",
+      intro: "A practical overview of languages and frameworks used in my coursework and project work.",
       items: [
         { label: "Backend", value: "Java, Spring Boot, REST APIs and PostgreSQL" },
         { label: "Frontend", value: "HTML, CSS, JavaScript and React" },
         { label: "Experiments", value: "Python, Ollama, Whisper and speech evaluation" },
       ],
-      footnote: "I'm more comfortable with some of these than others. The project notes give a bit more context.",
+      footnote: "The project notes distinguish hands-on work from planned features.",
     },
   },
   curious: {
     id: "top",
-    eyebrow: "QUESTIONS & SIDE PROJECTS",
-    location: "THINGS I'M STILL FIGURING OUT",
-    titleTop: "I like asking",
-    titleMain: "why?",
-    titleAccent: "Then trying to find out.",
+    eyebrow: "INTERESTS & LEARNING",
+    location: "BEYOND THE CODE",
+    titleTop: "A few things",
+    titleMain: "I'm curious about.",
+    titleAccent: "Questions that lead to small experiments.",
     identity: "Computer Science Student",
-    focus: "Curiosity and small experiments",
+    focus: "Kaiserslautern, Germany",
     description:
-      "I get interested in the small questions that come up while coding: why did the transcript change that word? How does a local model produce an answer? What happens if I change one part of the system? Some of those questions turn into projects.",
-    primary: { href: "#story", label: "A bit about me" },
-    secondary: { href: "#journey", label: "My learning path" },
+      "I enjoy understanding how software behaves, testing ideas and finding out why something works — or doesn't. Some of those questions have become small personal experiments or team projects.",
+    primary: { href: "#story", label: "About me" },
+    secondary: { href: "#journey", label: "What I'm learning" },
     snapshot: {
-      ariaLabel: "Questions and topics that interest me",
-      kicker: "THINGS ON MY MIND",
+      ariaLabel: "Current interests",
+      kicker: "CURRENT INTERESTS",
       number: "03",
-      title: "Questions I keep coming back to",
-      intro: "I like following a question until it turns into something I can test.",
+      title: "Topics I'm exploring",
+      intro: "A few subjects that have come up in my coursework and project work.",
       items: [
-        { label: "Speech", value: "What changes when a spoken question is transcribed incorrectly?" },
-        { label: "AI", value: "How does a model use context to produce an answer?" },
-        { label: "Building", value: "What can I understand by making a small version myself?" },
+        { label: "Speech", value: "How transcription errors affect spoken questions" },
+        { label: "AI", value: "Local language models and their use in small applications" },
+        { label: "Software", value: "How backend services, interfaces and data fit together" },
       ],
-      footnote: "A few of these questions have already turned into projects on this site.",
+      footnote: "The examples on this page show where I've explored these topics so far.",
     },
   },
 };
@@ -950,16 +969,16 @@ function RecruiterPage() {
           <SectionTopline index="02 / SELECTED WORK" aside="INDIVIDUAL AND TEAM PROJECTS" />
           <SectionHeading
             eyebrow="A FEW PROJECTS"
-            title="Projects I’ve"
-            accent="worked on."
+            title="Selected projects"
+            accent=""
             count={<>04 PROJECTS <span>·</span> IN DIFFERENT STAGES</>}
           />
           <p className="projects-intro">
-            A mix of university work, team projects and personal experiments. Each one is at a different stage, and I've marked that where it matters.
+            University, team and personal projects. Each entry includes its current status and a link to the source repository.
           </p>
           <OverviewProjects />
           <p className="project-note">
-            <span>✳</span> The covers are simple illustrations made for this page; they aren't screenshots of the applications.
+            <span>✳</span> Project descriptions reflect the current state of each repository.
           </p>
         </section>
         <SkillsSection />
@@ -982,9 +1001,7 @@ function DeveloperPage() {
             <div>
               <p className="eyebrow">PROJECT DETAILS</p>
               <h2 id="projectsTitle">
-                A closer look
-                <br />
-                <span className="accent">at each project.</span>
+                Project details
               </h2>
             </div>
             <span className="project-count">04 PROJECTS <span>·</span> DIFFERENT STAGES</span>
@@ -1041,6 +1058,7 @@ function useScrollReveals(page) {
       ".timeline-item",
       ".contact-panel",
       ".site-footer",
+      ".learning-card",
     ];
     const elements = document.querySelectorAll(selectors.join(", "));
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1072,90 +1090,9 @@ function useScrollReveals(page) {
   }, [page]);
 }
 
-function useInteractionEffects(page) {
-  useEffect(() => {
-    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const finePointer = window.matchMedia("(pointer: fine)").matches;
-    if (reduceMotion || !finePointer) return undefined;
-
-    const root = document.documentElement;
-    const magneticElements = Array.from(document.querySelectorAll("[data-magnetic]"));
-    const tiltElements = Array.from(document.querySelectorAll("[data-tilt]"));
-    const cleanups = [];
-
-    const handleSpotlight = (event) => {
-      root.style.setProperty("--pointer-x", `${event.clientX}px`);
-      root.style.setProperty("--pointer-y", `${event.clientY}px`);
-      root.classList.add("has-cursor-spotlight");
-    };
-    window.addEventListener("pointermove", handleSpotlight, { passive: true });
-    cleanups.push(() => {
-      window.removeEventListener("pointermove", handleSpotlight);
-      root.classList.remove("has-cursor-spotlight");
-      root.style.removeProperty("--pointer-x");
-      root.style.removeProperty("--pointer-y");
-    });
-
-    magneticElements.forEach((element) => {
-      const handleMove = (event) => {
-        if (event.pointerType !== "mouse") return;
-        const rect = element.getBoundingClientRect();
-        const offsetX = (event.clientX - rect.left - rect.width / 2) / rect.width;
-        const offsetY = (event.clientY - rect.top - rect.height / 2) / rect.height;
-        element.style.setProperty("--mag-x", `${offsetX * 7}px`);
-        element.style.setProperty("--mag-y", `${offsetY * 5}px`);
-      };
-      const reset = () => {
-        element.style.setProperty("--mag-x", "0px");
-        element.style.setProperty("--mag-y", "0px");
-      };
-      element.addEventListener("pointermove", handleMove);
-      element.addEventListener("pointerleave", reset);
-      element.addEventListener("pointerdown", reset);
-      cleanups.push(() => {
-        element.removeEventListener("pointermove", handleMove);
-        element.removeEventListener("pointerleave", reset);
-        element.removeEventListener("pointerdown", reset);
-        element.style.removeProperty("--mag-x");
-        element.style.removeProperty("--mag-y");
-      });
-    });
-
-    tiltElements.forEach((element) => {
-      const handleMove = (event) => {
-        if (event.pointerType !== "mouse") return;
-        const rect = element.getBoundingClientRect();
-        const x = (event.clientX - rect.left) / rect.width - 0.5;
-        const y = (event.clientY - rect.top) / rect.height - 0.5;
-        const rotateY = Math.max(-4, Math.min(4, x * 8));
-        const rotateX = Math.max(-4, Math.min(4, y * -8));
-        element.style.setProperty("--tilt-x", `${rotateX.toFixed(2)}deg`);
-        element.style.setProperty("--tilt-y", `${rotateY.toFixed(2)}deg`);
-      };
-      const reset = () => {
-        element.style.setProperty("--tilt-x", "0deg");
-        element.style.setProperty("--tilt-y", "0deg");
-      };
-      element.addEventListener("pointermove", handleMove);
-      element.addEventListener("pointerleave", reset);
-      element.addEventListener("pointerdown", reset);
-      cleanups.push(() => {
-        element.removeEventListener("pointermove", handleMove);
-        element.removeEventListener("pointerleave", reset);
-        element.removeEventListener("pointerdown", reset);
-        element.style.removeProperty("--tilt-x");
-        element.style.removeProperty("--tilt-y");
-      });
-    });
-
-    return () => cleanups.forEach((cleanup) => cleanup());
-  }, [page]);
-}
-
 function App() {
   const page = document.body.dataset.page || "cover";
   useScrollReveals(page);
-  useInteractionEffects(page);
 
   if (page === "recruiter") return <RecruiterPage />;
   if (page === "developer") return <DeveloperPage />;
