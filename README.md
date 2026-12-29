@@ -13,7 +13,7 @@ I created this portfolio to share more than a list of technologies. It brings to
 
 My current interests are **Software Engineering, Artificial Intelligence and Machine Learning**. I learn by building, experimenting, asking questions and improving what I've made. This website is one part of that process.
 
-The visual direction keeps the dark background and warm red accents, but the writing stays deliberately straightforward: what I study, what I've tried, what worked and what still needs work. The small note panels on the experience pages give a little context without trying to turn every project into a sales pitch.
+The visual direction is intentionally restrained: a light neutral background, a clear blue accent, consistent typography and a layout that gives the project information room to breathe. The aim is to make the background, technologies and project status easy to scan.
 
 ## The experience
 
@@ -62,8 +62,8 @@ The cover illustrations in the portfolio are editorial artwork built for the pag
 - **React 19** for reusable, component-based pages and interface elements.
 - **Vite 8** for the development server and optimized multi-page production build.
 - **HTML5** for semantic entry pages.
-- **CSS3** for layout, responsive styling, visual effects and animation.
-- **JavaScript and JSX** for component logic and interactions.
+- **CSS3** for layout, responsive styling and restrained interaction feedback.
+- **JavaScript and JSX** for component logic, navigation and progressive enhancement.
 - **Google Fonts** for the Space Grotesk and DM Sans typefaces.
 
 The project is a static multi-page React site. Each visitor experience has its own HTML entry point, while shared components keep the navigation, project cards, skill cards and footer consistent.
@@ -126,7 +126,7 @@ The goal is to show progress with clarity and humility, while making it easy for
 
 ## Accessibility and maintenance
 
-The pages use semantic landmarks, skip links, native links for navigation, disclosure widgets for project details and ARIA attributes for the mobile menu. Reduced-motion preferences are respected in the stylesheet and reveal logic.
+The pages use semantic landmarks, skip links, native links for navigation, disclosure widgets for project details and ARIA attributes for the mobile menu. Motion is limited to subtle section reveals and hover feedback, with reduced-motion preferences respected.
 
 Before publishing a change, check all four pages at desktop and mobile widths, navigate using a keyboard, test each project/contact link and confirm that the mobile menus and links back to the cover page work.
 
