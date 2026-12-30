@@ -7,23 +7,32 @@
 
 ## A little about this project
 
-Hi, I'm **Akepson**, a Computer Science student at **RPTU Kaiserslautern, Germany**.
+People know me as **Akepson** — the codename I use. I'm a Computer Science student at **RPTU Kaiserslautern, Germany**. My curiosity about computing began with my first experience using a computer and has stayed with me ever since.
 
-I created this portfolio to share more than a list of technologies. It brings together the projects I work on, the skills I'm developing, the people I collaborate with and the questions that keep me curious.
+My strongest interest is **Artificial Intelligence and Machine Learning**, and my goal is to grow into an **AI Engineer**. Software development is an important supporting skill that helps me turn ideas and experiments into usable applications. I'm also an active member of **JustCode** and try to improve every day, even if it's only by 1%.
 
-My current interests are **Software Engineering, Artificial Intelligence and Machine Learning**. I learn by building, experimenting, asking questions and improving what I've made. This website is one part of that process.
-
-The visual direction is intentionally restrained: a light neutral background, a clear blue accent, consistent typography and a layout that gives the project information room to breathe. The aim is to make the background, technologies and project status easy to scan.
+The refreshed visual direction uses a deep navy background, restrained blue accents, clear typography and a content-first layout. The aim is to make my direction, projects, contributions and availability easy to understand.
 
 ## The experience
 
 - **A cover page with three separate experiences** — the root page shows only the “What brings you here?” question and the Recruiter, Developer and Curious mind choices. Each choice opens its own page, with content tailored to that visitor.
 - **Recruiter** — background, selected projects, skills and contact information.
 - **Developer** — implementation notes, technical context, technologies and project status.
-- **Curious mind** — personal story, interests, experiments and the learning journey.
-- **Selected work** — individual and team projects with links to their source repositories.
+- **Curious mind** — personal story, AI interests, the JustCode community and learning mindset.
+- **GitHub in Numbers** — a live snapshot of public repositories, followers, stars and forks fetched from the GitHub public profile API.
+- **Selected work** — individual and team projects with clear status and repository links.
 
 ## Selected work
+
+### [LauternReach — 42 Hackathon team project](https://github.com/MrNague/lauternreach)
+
+A geospatial data-analysis platform developed for the 42 Hackathon in Kaiserslautern. It combines VRN GTFS schedules, 2022 census population cells at 100-metre resolution and OpenStreetMap walking paths to estimate how access to scheduled bus departures changes throughout the day.
+
+The model estimates that 97.35% of the analysed population could reach a suitable departure within 25 minutes on Friday, 27 November 2026 at 12:00, compared with 79.19% at 23:00. This corresponds to 18,195 residents losing that modelled access between the two snapshots. These are model-based results, not real-time service measurements.
+
+**My contributions:** I contributed to the Streamlit dashboard. My merged pull requests cover dashboard implementation, source-driven jury-facing results and local context, and performance improvements to map rendering with PyDeck/WebGL and caching. This was team work; I do not claim sole authorship of the data-engineering or analysis work.
+
+**Technologies and methods:** Python, Pandas, GeoPandas, NetworkX, Dijkstra, Streamlit, Folium, Plotly, PyDeck and pytest. This is geospatial analysis and algorithmic optimisation, not a machine-learning model.
 
 ### [SmartMensa — team project](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa)
 
