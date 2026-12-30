@@ -6,7 +6,7 @@ const PROFILE_CHOICES = [
   {
     key: "recruiter",
     label: "Recruiter",
-    hint: "See my background and the projects I’ve worked on",
+    hint: "Explore my background, AI interests and selected work",
     avatar: "R",
     className: "avatar-recruiter",
     href: "recruiter.html",
@@ -14,7 +14,7 @@ const PROFILE_CHOICES = [
   {
     key: "developer",
     label: "Developer",
-    hint: "Look at the code, tools and project details",
+    hint: "Explore the implementation, data workflows and technical decisions",
     avatar: "{ }",
     className: "avatar-developer",
     href: "developer.html",
@@ -22,7 +22,7 @@ const PROFILE_CHOICES = [
   {
     key: "curious",
     label: "Curious mind",
-    hint: "Find out what I’m learning and interested in",
+    hint: "Follow my curiosity, learning mindset and interests",
     avatar: "✳",
     className: "avatar-explorer",
     href: "curious.html",
@@ -30,6 +30,41 @@ const PROFILE_CHOICES = [
 ];
 
 const PROJECTS = [
+  {
+    id: "lautern-reach",
+    title: "LauternReach",
+    art: "lautern",
+    label: "42 Hackathon · team project",
+    status: "Team project",
+    statusClass: "type-team",
+    summary:
+      "A geospatial data-analysis platform that reveals how access to scheduled buses in Kaiserslautern changes throughout the day.",
+    tags: ["Python", "GeoPandas", "NetworkX", "Streamlit", "PyDeck", "Plotly"],
+    href: "https://github.com/MrNague/lauternreach",
+    linkLabel: "View team repository",
+    details: [
+      {
+        title: "The question",
+        text: "A nearby bus stop does not automatically mean good mobility. LauternReach studies whether residents can reach a suitable scheduled bus departure within 25 minutes, at different times of day.",
+      },
+      {
+        title: "The approach",
+        text: "The team combines VRN GTFS schedules, 2022 census population cells at 100-metre resolution and OpenStreetMap walking paths. Dijkstra's algorithm estimates walking distances; schedule lookup identifies the earliest reachable departure; results are weighted by population.",
+      },
+      {
+        title: "A key finding",
+        text: "For Friday, 27 November 2026, the model estimates that 97.35% of the analysed population can reach a suitable departure within 25 minutes at 12:00, compared with 79.19% at 23:00. That is 18,195 residents who lose that modeled access between those two snapshots.",
+      },
+      {
+        title: "My contributions",
+        text: "I contributed to the team's Streamlit dashboard. My merged pull requests cover the dashboard implementation, making jury-facing results source-driven and more locally specific, and improving map rendering and dashboard performance with PyDeck/WebGL and caching.",
+      },
+      {
+        title: "Scope and limits",
+        text: "This is geospatial data analysis and algorithmic optimisation, not a machine-learning model. The analysis estimates access to a scheduled bus departure, not a complete journey to a destination or real-time service conditions. The additional bus journeys in Mobility Lab are hypothetical scenarios, not operational recommendations.",
+      },
+    ],
+  },
   {
     id: "smart-mensa",
     title: "SmartMensa",
@@ -156,40 +191,40 @@ const PROJECTS = [
 
 const SKILLS = [
   {
-    index: "01 — FOUNDATIONS",
-    icon: "</>",
-    title: "Programming",
-    description: "Languages I've used in coursework and side projects.",
-    tags: ["Python", "Java", "JavaScript"],
+    index: "01 — PRIMARY INTEREST",
+    icon: "◈",
+    title: "AI & Machine Learning",
+    description: "Building foundations through local-model experiments, speech-related research and data work.",
+    tags: ["Python", "Ollama", "Llama 3", "Whisper", "NumPy", "Pandas"],
     featured: true,
   },
   {
-    index: "02 — THE INTERFACE",
+    index: "02 — PROGRAMMING",
+    icon: "</>",
+    title: "Programming",
+    description: "Languages used across coursework, collaborative work and personal experiments.",
+    tags: ["Python", "Java", "JavaScript"],
+  },
+  {
+    index: "03 — SOFTWARE AS A TOOL",
     icon: "▧",
     title: "Web Development",
-    description: "Building and styling the web pages used in my projects.",
+    description: "Building interfaces and applications that make ideas accessible and usable.",
     tags: ["HTML", "CSS", "React"],
   },
   {
-    index: "03 — THE ENGINE",
+    index: "04 — APPLICATION ENGINEERING",
     icon: "⌘",
-    title: "Backend",
-    description: "Working with backend logic, endpoints and application data.",
+    title: "Backend & APIs",
+    description: "Working with backend logic, services, endpoints and application data.",
     tags: ["Java", "Spring Boot", "REST APIs"],
   },
   {
-    index: "04 — DATA & INTELLIGENCE",
-    icon: "◈",
-    title: "AI & Data",
-    description: "Trying out data tools and learning how machine-learning systems work.",
-    tags: ["NumPy", "Pandas", "Machine Learning"],
-  },
-  {
-    index: "05 — COLLABORATION",
+    index: "05 — DATA & COLLABORATION",
     icon: "⌘",
     title: "Tools & Databases",
-    description: "Tools I've used to work with code, databases and version control.",
-    tags: ["MySQL", "Git", "GitHub", "GitLab"],
+    description: "Tools used to work with datasets, databases, version control and teams.",
+    tags: ["GeoPandas", "NetworkX", "PostgreSQL", "MySQL", "Git", "GitHub"],
   },
 ];
 
@@ -284,16 +319,19 @@ const NAVIGATION = {
     ["Background", "#background"],
     ["Selected work", "#work"],
     ["Skills", "#skills"],
+    ["GitHub", "#github"],
   ],
   developer: [
     ["Approach", "#approach"],
     ["Projects", "#projects"],
     ["Technologies", "#stack"],
+    ["GitHub", "#github"],
   ],
   curious: [
     ["My story", "#story"],
     ["The journey", "#journey"],
     ["Things I explore", "#curiosities"],
+    ["GitHub", "#github"],
   ],
 };
 
@@ -463,15 +501,13 @@ function StorySection({ variant = "recruiter" }) {
     { symbol: "⌖", label: "BASED IN", value: "Kaiserslautern, Germany" },
     {
       symbol: "◎",
-      label: isCurious ? "INTERESTS" : "CURRENT FOCUS",
-      value: isCurious
-        ? "Software · AI · Machine Learning"
-        : "Software Engineering · AI · ML",
+      label: "DIRECTION",
+      value: "Aspiring AI Engineer · AI & Machine Learning",
     },
     {
-      symbol: "文",
-      label: "LANGUAGES",
-      value: "French · English · German · Spanish (learning)",
+      symbol: "↗",
+      label: "COMMUNITY & MINDSET",
+      value: "Active JustCode member · 1% better every day",
     },
   ];
 
@@ -487,49 +523,36 @@ function StorySection({ variant = "recruiter" }) {
           <h2 id="storyTitle">
             {isCurious ? (
               <>
-                I’m curious about
+                Curious by nature.
                 <br />
-                <span className="muted-title">how things work.</span>
+                <span className="muted-title">Learning by building.</span>
               </>
             ) : (
               <>
-                Most of my learning
+                A little progress,
                 <br />
-                <span className="muted-title">happens by doing.</span>
+                <span className="muted-title">every single day.</span>
               </>
             )}
           </h2>
           <p className="story-lead">
-            I usually understand something better once I've tried it myself — even when the first attempt doesn't work.
+            I believe consistent small steps compound. Even a 1% improvement matters when you keep showing up.
           </p>
           <a className="text-link" href={isCurious ? "developer.html" : "curious.html"}>
-            {isCurious ? "See the technical side" : "My interests"}{" "}
+            {isCurious ? "See the technical side" : "Explore what drives me"}{" "}
             <span aria-hidden="true">↗</span>
           </a>
         </div>
         <div className="story-content">
-          {isCurious ? (
-            <>
-              <p>
-                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I have worked with Java and Spring Boot, written Python scripts, built web pages and experimented with local language models.
-              </p>
-              <p>
-                I like practical work because it helps me connect what I learn in class with the decisions involved in building an application.
-              </p>
-              <p>
-                Some of the work here is collaborative. <strong>SmartMensa</strong>, for example, is a university team project about using demand forecasts to help a canteen plan meals and reduce food waste.
-              </p>
-            </>
-          ) : (
-            <>
-              <p>
-                I’m studying <strong>Computer Science at RPTU in Kaiserslautern</strong>. I am interested in software development and in how AI can be used in practical applications. My project work has included Java and Spring Boot, web technologies and Python.
-              </p>
-              <p>
-                The projects below include both individual experiments and collaborative work. I have identified the team projects and noted where development is still in progress.
-              </p>
-            </>
-          )}
+          <p>
+            People know me as <strong>Akepson</strong> — the codename I use. I’m a Computer Science student at <strong>RPTU in Kaiserslautern</strong>. My fascination with computing started with my very first experience using a computer, and that curiosity has stayed with me ever since.
+          </p>
+          <p>
+            Today, my strongest interest is <strong>Artificial Intelligence and Machine Learning</strong>. I’m working towards becoming an AI Engineer, learning through experiments, research-oriented projects and collaboration. Software development is an important supporting skill: it helps me turn ideas into tools people can use.
+          </p>
+          <p>
+            I’m an active member of <strong>JustCode</strong>, and I try to get a little better every day — even if it is only by 1%. I value curiosity, consistency, sharing knowledge and learning from the people around me.
+          </p>
           <FactList facts={facts} />
         </div>
       </div>
@@ -629,23 +652,24 @@ function OverviewCard({ kicker, title, description, tags, href, linkLabel, featu
 function OverviewProjects() {
   const items = [
     {
-      kicker: "01 · TEAM PROJECT",
-      title: "SmartMensa",
-      description: "A university project exploring how demand forecasts could help a canteen plan meals and avoid preparing more food than needed.",
-      tags: ["Java", "Spring Boot", "REST API"],
-      href: "https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa",
-      linkLabel: "Explore the team project",
+      kicker: "01 · 42 HACKATHON · TEAM PROJECT",
+      title: "LauternReach",
+      description: "A geospatial analysis of how access to scheduled buses in Kaiserslautern changes by time of day, using population, timetable and walking-network data.",
+      tags: ["Python", "GeoPandas", "NetworkX", "Streamlit", "PyDeck"],
+      href: "https://github.com/MrNague/lauternreach",
+      linkLabel: "Explore the hackathon project",
+      featured: true,
     },
     {
-      kicker: "02 · IN DEVELOPMENT",
-      title: "YAMOO DRIVE",
-      description: "A vehicle-rental platform for Cameroon, bringing vehicle listings, bookings and rental operations together for customers and agency staff.",
-      tags: ["Java 21", "Spring Boot", "PostgreSQL", "Next.js"],
-      href: "https://github.com/aroldtsatio/Yamo_Drive",
-      linkLabel: "Explore the project",
+      kicker: "02 · TEAM RESEARCH · IN PROGRESS",
+      title: "Speech & LLM Quality Lab",
+      description: "A team project studying whether speech-to-text mistakes change the information an AI system retrieves or the answer it gives.",
+      tags: ["Python", "Whisper", "WER / CER"],
+      href: "https://github.com/MrNague/speech-llm-quality-lab",
+      linkLabel: "Explore the research project",
     },
     {
-      kicker: "03 · PERSONAL PROTOTYPE",
+      kicker: "03 · PERSONAL AI PROTOTYPE",
       title: "Personal AI Assistant",
       description: "A small Python command-line assistant that sends messages to Ollama and prints the response as it is generated.",
       tags: ["Python", "Ollama", "Llama 3"],
@@ -653,13 +677,20 @@ function OverviewProjects() {
       linkLabel: "Explore the source code",
     },
     {
-      kicker: "04 · TEAM RESEARCH · IN PROGRESS",
-      title: "Speech & LLM Quality Lab",
-      description: "A team project studying whether speech-to-text mistakes change the information an AI system retrieves or the answer it gives.",
-      tags: ["Python", "Whisper", "WER / CER"],
-      href: "https://github.com/MrNague/speech-llm-quality-lab",
-      linkLabel: "Explore the research project",
-      featured: true,
+      kicker: "04 · TEAM PROJECT",
+      title: "SmartMensa",
+      description: "A university project exploring how demand forecasts could help a canteen plan meals and avoid preparing more food than needed.",
+      tags: ["Java", "Spring Boot", "REST API"],
+      href: "https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa",
+      linkLabel: "Explore the team project",
+    },
+    {
+      kicker: "05 · SOFTWARE PROJECT · IN DEVELOPMENT",
+      title: "YAMOO DRIVE",
+      description: "A vehicle-rental platform for Cameroon, bringing vehicle listings, bookings and rental operations together for customers and agency staff.",
+      tags: ["Java 21", "Spring Boot", "PostgreSQL", "Next.js"],
+      href: "https://github.com/aroldtsatio/Yamo_Drive",
+      linkLabel: "Explore the project",
     },
   ];
   return (
@@ -668,6 +699,7 @@ function OverviewProjects() {
     </div>
   );
 }
+
 
 function SkillsSection({ developer = false }) {
   const skills = developer
@@ -721,24 +753,24 @@ function SkillsSection({ developer = false }) {
 function JourneySection() {
   const areas = [
     {
-      title: "Programming and problem solving",
-      text: "Working with Java, algorithms and data structures as part of my Computer Science studies.",
-      tags: ["Java", "Algorithms", "Data structures"],
+      title: "Artificial Intelligence & Machine Learning",
+      text: "Building a stronger foundation in AI and ML through practical experiments, reading and project work.",
+      tags: ["Machine Learning", "LLMs", "AI engineering"],
     },
     {
-      title: "Backend development",
-      text: "Using Spring Boot, REST APIs, databases and Git in coursework and project work.",
-      tags: ["Spring Boot", "REST APIs", "PostgreSQL"],
+      title: "Language models & speech",
+      text: "Exploring local language models and studying how speech transcription quality can influence downstream AI systems.",
+      tags: ["Ollama", "Llama 3", "Whisper", "WER / CER"],
     },
     {
-      title: "Web development",
-      text: "Building web interfaces and getting more comfortable with the tools used to connect frontend and backend.",
-      tags: ["HTML", "CSS", "JavaScript", "React"],
+      title: "Data, algorithms & optimisation",
+      text: "Working with structured and geospatial data, graph algorithms and population-weighted optimisation.",
+      tags: ["Python", "Pandas", "NetworkX", "Dijkstra"],
     },
     {
-      title: "AI and speech",
-      text: "Trying local language models and learning about speech transcription through small experiments and collaborative work.",
-      tags: ["Ollama", "Llama 3", "Whisper"],
+      title: "Software as an enabler",
+      text: "Using web and backend development to turn ideas and experiments into interfaces and useful applications.",
+      tags: ["JavaScript", "React", "HTML", "CSS"],
     },
   ];
 
@@ -775,23 +807,23 @@ function JourneySection() {
 function CuriositySection() {
   return (
     <section className="section-shell curiosities" id="curiosities" aria-labelledby="curiositiesTitle">
-      <SectionTopline index="03 / THINGS I’M EXPLORING" aside="A FEW THINGS I'VE BEEN LOOKING INTO" />
+      <SectionTopline index="03 / THINGS I’M EXPLORING" aside="QUESTIONS THAT KEEP ME LEARNING" />
       <div className="section-heading-row">
         <div>
-          <p className="eyebrow">QUESTIONS I'VE BEEN EXPLORING</p>
+          <p className="eyebrow">FOLLOWING MY CURIOSITY</p>
           <h2 id="curiositiesTitle">
-            A couple of things
+            Questions worth
             <br />
-            I've wanted to <span className="accent">test.</span>
+            <span className="accent">exploring.</span>
           </h2>
         </div>
       </div>
       <div className="curiosity-grid">
         <article className="curiosity-card">
           <span className="overview-kicker">TEAM RESEARCH · IN PROGRESS</span>
-          <h3>Can a small speech-recognition error change an AI answer?</h3>
+          <h3>Can a speech-recognition error change an AI answer?</h3>
           <p>
-            We're testing the same French question as typed and spoken input, then checking how Whisper transcribes the audio. The current work includes audio validation, a transcription pilot and WER/CER evaluation. Document search and RAG evaluation are still planned, so we don't have those results yet.
+            We are testing the same French question as typed and spoken input, then checking how Whisper transcribes the audio. The current work includes audio validation, a transcription pilot and WER/CER evaluation. Document search and RAG evaluation are still planned.
           </p>
           <TagList tags={["Whisper", "WER / CER", "BM25 · Dense · Hybrid (planned)"]} />
           <a className="project-link" href="https://github.com/MrNague/speech-llm-quality-lab" target="_blank" rel="noopener noreferrer">
@@ -800,9 +832,9 @@ function CuriositySection() {
         </article>
         <article className="curiosity-card">
           <span className="overview-kicker">PERSONAL EXPERIMENT</span>
-          <h3>What does a local AI assistant need to work?</h3>
+          <h3>What does a local AI assistant need?</h3>
           <p>
-            My Python script sends a conversation to Ollama using Llama 3 and prints the response as it arrives. The conversation stays in memory while the script runs; it isn't saved when the program closes.
+            My Python prototype sends a conversation to Ollama using Llama 3 and prints the response as it arrives. Conversation context stays in memory while the script runs; it is not saved when the program closes.
           </p>
           <TagList tags={["Python", "Ollama", "Llama 3"]} />
           <a className="project-link" href="https://github.com/Akepson/MyAssisstantBot" target="_blank" rel="noopener noreferrer">
@@ -811,8 +843,105 @@ function CuriositySection() {
         </article>
       </div>
       <p className="project-note">
-        <span>✳</span> Both are works in progress. I've linked the repositories so you can see what is there so far.
+        <span>✳</span> I share both individual experiments and team research, with their current stage made clear.
       </p>
+    </section>
+  );
+}
+
+
+function GitHubNumbers() {
+  const [stats, setStats] = useState(null);
+  const [hasError, setHasError] = useState(false);
+
+  useEffect(() => {
+    let active = true;
+
+    async function loadStats() {
+      try {
+        const headers = { Accept: "application/vnd.github+json" };
+        const [profileResponse, repositoriesResponse] = await Promise.all([
+          fetch("https://api.github.com/users/Akepson", { headers }),
+          fetch("https://api.github.com/users/Akepson/repos?type=owner&per_page=100", { headers }),
+        ]);
+
+        if (!profileResponse.ok || !repositoriesResponse.ok) {
+          throw new Error("GitHub public API request failed");
+        }
+
+        const profile = await profileResponse.json();
+        const repositories = await repositoriesResponse.json();
+
+        if (!Array.isArray(repositories)) {
+          throw new Error("Unexpected GitHub repository response");
+        }
+
+        const totalStars = repositories.reduce(
+          (sum, repository) => sum + (Number(repository.stargazers_count) || 0),
+          0,
+        );
+        const totalForks = repositories.reduce(
+          (sum, repository) => sum + (Number(repository.forks_count) || 0),
+          0,
+        );
+
+        if (active) {
+          setStats({
+            repositories: Number(profile.public_repos) || repositories.length,
+            followers: Number(profile.followers) || 0,
+            stars: totalStars,
+            forks: totalForks,
+          });
+        }
+      } catch {
+        if (active) setHasError(true);
+      }
+    }
+
+    loadStats();
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const metrics = [
+    { label: "Public repositories", value: stats ? stats.repositories : "—" },
+    { label: "GitHub followers", value: stats ? stats.followers : "—" },
+    { label: "Stars across public repos", value: stats ? stats.stars : "—" },
+    { label: "Forks across public repos", value: stats ? stats.forks : "—" },
+  ];
+
+  return (
+    <section className="github-numbers section-shell" id="github" aria-labelledby="githubNumbersTitle">
+      <SectionTopline index="04 / OPEN SOURCE ACTIVITY" aside="PUBLIC PROFILE SNAPSHOT" />
+      <div className="section-heading-row">
+        <div>
+          <p className="eyebrow">GITHUB IN NUMBERS</p>
+          <h2 id="githubNumbersTitle">
+            A work in
+            <br />
+            <span className="muted-title">progress.</span>
+          </h2>
+        </div>
+        <p className="skills-intro">
+          A live snapshot of my public GitHub profile. The numbers update from GitHub rather than being manually typed into this page.
+        </p>
+      </div>
+      <div className="github-metrics" aria-live="polite">
+        {metrics.map((metric, index) => (
+          <article className="github-metric" key={metric.label}>
+            <span className="github-metric-index">0{index + 1}</span>
+            <strong>{typeof metric.value === "number" ? metric.value.toLocaleString("en") : metric.value}</strong>
+            <span>{metric.label}</span>
+          </article>
+        ))}
+      </div>
+      <div className="github-footer">
+        <span>{hasError ? "Live stats are temporarily unavailable." : stats ? "Live data · GitHub public profile API" : "Loading public profile data…"}</span>
+        <a className="text-link" href="https://github.com/Akepson" target="_blank" rel="noopener noreferrer">
+          Explore my GitHub <span aria-hidden="true">↗</span>
+        </a>
+      </div>
     </section>
   );
 }
@@ -820,9 +949,9 @@ function CuriositySection() {
 function ContactSection({ variant = "recruiter" }) {
   const text = {
     recruiter: {
-      eyebrow: "GET IN TOUCH",
+      eyebrow: "OPEN TO STUDENT OPPORTUNITIES",
       title: <>Thanks for stopping by.</>,
-      paragraph: "If you'd like to talk about an opportunity, a project or my studies, you can reach me by email.",
+      paragraph: "I’m open to internships, working-student roles (Werkstudent), student positions and opportunities to contribute to AI/ML or software projects. If you think there could be a fit, I’d be glad to hear from you.",
       button: "Send me an email",
     },
     developer: {
@@ -867,7 +996,7 @@ function SiteFooter() {
   return (
     <footer className="site-footer">
       <a className="footer-brand" href="index.html">AKEPSON<span>.</span></a>
-      <p>Computer Science student at RPTU · Kaiserslautern</p>
+      <p>Aspiring AI Engineer · Computer Science at RPTU · Kaiserslautern</p>
       <a className="footer-view-link" href="index.html">← Back to the choices</a>
       <span>© {new Date().getFullYear()} Akepson</span>
     </footer>
@@ -877,83 +1006,83 @@ function SiteFooter() {
 const HERO_CONFIG = {
   recruiter: {
     id: "overview",
-    eyebrow: "COMPUTER SCIENCE STUDENT",
+    eyebrow: "ASPIRING AI ENGINEER",
     location: "RPTU KAISERSLAUTERN",
-    titleTop: "Computer Science",
-    titleMain: "student.",
-    titleAccent: "Interested in software engineering and AI.",
+    titleTop: "Building towards",
+    titleMain: "AI engineering.",
+    titleAccent: "Computer Science student focused on AI & Machine Learning.",
     identity: "Computer Science Student",
-    focus: "RPTU Kaiserslautern",
+    focus: "Artificial Intelligence · Machine Learning",
     description:
-      "I study Computer Science at RPTU Kaiserslautern. My projects have given me experience with Java and Spring Boot, web development, Python and local language models.",
-    primary: { href: "#work", label: "View selected projects" },
-    secondary: { href: "#contact", label: "Contact" },
+      "I’m Akepson, a Computer Science student driven by a long-standing curiosity about computing. I’m focused on growing into an AI Engineer through hands-on experiments, team projects and continuous learning.",
+    primary: { href: "#work", label: "Explore selected work" },
+    secondary: { href: "#contact", label: "Discuss an opportunity" },
     snapshot: {
       ariaLabel: "Profile summary",
-      kicker: "PROFILE",
+      kicker: "AT A GLANCE",
       number: "01",
-      title: "At a glance",
-      intro: "A short overview of what I'm focused on at the moment.",
+      title: "What drives me",
+      intro: "My current direction, community and learning mindset.",
       items: [
-        { label: "Education", value: "Computer Science at RPTU Kaiserslautern" },
-        { label: "Project work", value: "Backend development, web applications and Python experiments" },
-        { label: "Interests", value: "Software engineering, artificial intelligence and machine learning" },
+        { label: "Education", value: "Computer Science · RPTU Kaiserslautern" },
+        { label: "Career direction", value: "AI Engineering · Machine Learning" },
+        { label: "Community", value: "Active member of JustCode" },
       ],
-      footnote: "Project details and current status are included below.",
+      footnote: "Open to internships, student positions and working-student opportunities.",
     },
   },
   developer: {
     id: "approach",
-    eyebrow: "PROJECTS & TECHNICAL WORK",
-    location: "SELECTED PROJECTS",
-    titleTop: "Projects and",
-    titleMain: "implementation.",
-    titleAccent: "A closer look at the code and decisions.",
-    identity: "Computer Science Student",
-    focus: "Software development",
+    eyebrow: "TECHNICAL WORK & EXPERIMENTS",
+    location: "AI · DATA · SOFTWARE",
+    titleTop: "Learning by",
+    titleMain: "building things.",
+    titleAccent: "A closer look at the experiments, systems and implementation.",
+    identity: "Aspiring AI Engineer",
+    focus: "Python · Data · Software",
     description:
-      "This section goes into more detail about the projects: what they are for, which technologies are involved, and what is implemented versus still planned.",
-    primary: { href: "#projects", label: "Browse projects" },
-    secondary: { href: "#stack", label: "Technologies" },
+      "I’m most interested in AI and Machine Learning. This view explores the experiments and team projects where I work with models, speech, data, algorithms and the software that connects them.",
+    primary: { href: "#projects", label: "Explore project details" },
+    secondary: { href: "#stack", label: "Explore technologies" },
     snapshot: {
       ariaLabel: "Technologies used across the projects",
-      kicker: "TECHNOLOGY OVERVIEW",
+      kicker: "TECHNICAL OVERVIEW",
       number: "02",
-      title: "Tools used in the projects",
-      intro: "A practical overview of languages and frameworks used in my coursework and project work.",
+      title: "Tools in practice",
+      intro: "A practical snapshot of technologies used across my projects.",
       items: [
-        { label: "Backend", value: "Java, Spring Boot, REST APIs and PostgreSQL" },
-        { label: "Frontend", value: "HTML, CSS, JavaScript and React" },
-        { label: "Experiments", value: "Python, Ollama, Whisper and speech evaluation" },
+        { label: "AI experiments", value: "Python, Ollama, Llama 3, Whisper" },
+        { label: "Data & algorithms", value: "Pandas, GeoPandas, NetworkX, Dijkstra" },
+        { label: "Software", value: "JavaScript, React, HTML, CSS, Java, Spring Boot" },
       ],
       footnote: "The project notes distinguish hands-on work from planned features.",
     },
   },
   curious: {
     id: "top",
-    eyebrow: "INTERESTS & LEARNING",
+    eyebrow: "CURIOSITY · CONSISTENCY · COMMUNITY",
     location: "BEYOND THE CODE",
-    titleTop: "A few things",
-    titleMain: "I'm curious about.",
-    titleAccent: "Questions that lead to small experiments.",
+    titleTop: "Always curious.",
+    titleMain: "Always learning.",
+    titleAccent: "A little better every day — even if it’s just 1%.",
     identity: "Computer Science Student",
-    focus: "Kaiserslautern, Germany",
+    focus: "AI & Machine Learning",
     description:
-      "I enjoy understanding how software behaves, testing ideas and finding out why something works — or doesn't. Some of those questions have become small personal experiments or team projects.",
-    primary: { href: "#story", label: "About me" },
-    secondary: { href: "#journey", label: "What I'm learning" },
+      "My interest in computing began with my first experience using a computer. Since then, I’ve kept exploring how technology works, what AI can do and what I might learn next.",
+    primary: { href: "#story", label: "My story" },
+    secondary: { href: "#journey", label: "What I’m exploring" },
     snapshot: {
       ariaLabel: "Current interests",
-      kicker: "CURRENT INTERESTS",
+      kicker: "CURRENT CURIOSITY",
       number: "03",
-      title: "Topics I'm exploring",
-      intro: "A few subjects that have come up in my coursework and project work.",
+      title: "Questions I follow",
+      intro: "A few directions that keep me experimenting and learning.",
       items: [
-        { label: "Speech", value: "How transcription errors affect spoken questions" },
-        { label: "AI", value: "Local language models and their use in small applications" },
-        { label: "Software", value: "How backend services, interfaces and data fit together" },
+        { label: "AI", value: "How intelligent systems learn and respond" },
+        { label: "Machine Learning", value: "Building the foundations step by step" },
+        { label: "Community", value: "Learning with others at JustCode" },
       ],
-      footnote: "The examples on this page show where I've explored these topics so far.",
+      footnote: "Small steps, steady practice and a willingness to ask questions.",
     },
   },
 };
@@ -971,7 +1100,7 @@ function RecruiterPage() {
             eyebrow="A FEW PROJECTS"
             title="Selected projects"
             accent=""
-            count={<>04 PROJECTS <span>·</span> IN DIFFERENT STAGES</>}
+            count={<>05 PROJECTS <span>·</span> IN DIFFERENT STAGES</>}
           />
           <p className="projects-intro">
             University, team and personal projects. Each entry includes its current status and a link to the source repository.
@@ -982,6 +1111,7 @@ function RecruiterPage() {
           </p>
         </section>
         <SkillsSection />
+        <GitHubNumbers />
         <ContactSection variant="recruiter" />
       </main>
       <SiteFooter />
@@ -1004,7 +1134,7 @@ function DeveloperPage() {
                 Project details
               </h2>
             </div>
-            <span className="project-count">04 PROJECTS <span>·</span> DIFFERENT STAGES</span>
+            <span className="project-count">05 PROJECTS <span>·</span> DIFFERENT STAGES</span>
           </div>
           <p className="projects-intro">
             Open a project to see what it is for, which technologies it uses and what is already working versus still planned.
@@ -1018,6 +1148,7 @@ function DeveloperPage() {
           </div>
         </section>
         <SkillsSection developer />
+        <GitHubNumbers />
         <ContactSection variant="developer" />
       </main>
       <SiteFooter />
@@ -1034,6 +1165,7 @@ function CuriousPage() {
         <StorySection variant="curious" />
         <JourneySection />
         <CuriositySection />
+        <GitHubNumbers />
         <ContactSection variant="curious" />
       </main>
       <SiteFooter />
