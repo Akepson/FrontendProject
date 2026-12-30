@@ -812,11 +812,12 @@ function OverviewProjects() {
 function SkillsSection({ developer = false }) {
   const skills = developer
     ? [
-        { index: "01 — PRIMARY INTEREST", icon: "◈", title: "AI & Language Models", description: "Practical exploration of local LLMs, speech recognition and AI-related workflows.", tags: ["Python", "Ollama", "Llama 3", "Whisper"], featured: true },
-        { index: "02 — DATA & ALGORITHMS", icon: "⌁", title: "Data & Geospatial Analysis", description: "Working with structured and spatial datasets, graph algorithms and optimisation.", tags: ["Pandas", "GeoPandas", "NetworkX", "Dijkstra"] },
-        { index: "03 — PROGRAMMING", icon: "</>", title: "Programming", description: "Languages used in coursework, personal experiments and team projects.", tags: ["Python", "Java", "JavaScript"] },
-        { index: "04 — SOFTWARE ENGINEERING", icon: "▧", title: "Web & Backend", description: "Building the application layer around data and experiments.", tags: ["React", "HTML", "CSS", "Spring Boot", "REST APIs"] },
-        { index: "05 — TOOLS & COLLABORATION", icon: "⌘", title: "Tools", description: "Data storage, version control and collaborative workflows.", tags: ["PostgreSQL", "MySQL", "Git", "GitHub", "GitLab"] },
+        { index: "01 — AI & MACHINE LEARNING", icon: "◈", title: "AI & Model Workflows", description: "Hands-on exploration of local language models, speech recognition and ML foundations.", tags: ["Python", "PyTorch", "Ollama", "Llama 3", "Whisper", "NumPy"], featured: true },
+        { index: "02 — DATA ENGINEERING", icon: "⌁", title: "Data & Geospatial Analysis", description: "Processing structured and geospatial data, graph algorithms and visual analysis.", tags: ["Pandas", "GeoPandas", "SciPy", "NetworkX", "Dijkstra"] },
+        { index: "03 — PROGRAMMING", icon: "</>", title: "Programming", description: "Languages used in coursework, collaborative work and personal experiments.", tags: ["Python", "Java", "JavaScript", "TypeScript", "Shell", "PL/pgSQL"] },
+        { index: "04 — SOFTWARE ENGINEERING", icon: "▧", title: "Web & APIs", description: "Building application interfaces, APIs and secure data-backed workflows.", tags: ["HTML", "CSS", "React", "Next.js", "Spring Boot", "FastAPI"] },
+        { index: "05 — DATA PLATFORMS", icon: "◫", title: "Databases", description: "Relational databases and managed backend services.", tags: ["PostgreSQL", "MySQL", "Supabase"] },
+        { index: "06 — TOOLS & COLLABORATION", icon: "⌘", title: "Engineering Practice", description: "Version control, testing, IDEs and teamwork practices.", tags: ["Git", "GitHub", "GitLab", "Pytest", "Jira", "Scrum"] },
       ]
     : SKILLS;
   return (
