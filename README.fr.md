@@ -59,6 +59,19 @@ Un projet de recherche en équipe qui étudie l'effet des erreurs de reconnaissa
 
 **État actuel :** la validation audio, un pilote de transcription avec Whisper et l'évaluation WER/CER sont indiqués comme fonctionnels. Le design de l'interface est prêt, mais il utilise des données fictives. La recherche documentaire, les réponses de l'IA et l'interface connectée restent planifiées ; aucun résultat RAG n'est encore disponible.
 
+### [AKECARD — MVP full-stack personnel](https://gitlab.rhrk.uni-kl.de/gil12xih)
+
+Un MVP personnel de cartes de fidélité numériques. Le CV indique une interface Next.js et TypeScript, PostgreSQL et Supabase, avec authentification par code à usage unique envoyé par e-mail (OTP) et Row Level Security (RLS) pour protéger les données et la logique métier.
+
+**Technologies :** Next.js, TypeScript, PostgreSQL, Supabase, email OTP et RLS.
+
+## Expérience et formation
+
+- **JustCode Kaiserslautern** — membre actif depuis juin 2025, participation au développement et aux tests de composants Java et Python, au debugging, aux code reviews et à la documentation technique en équipe.
+- **RPTU University Kaiserslautern-Landau** — Bachelor en informatique, depuis septembre 2025.
+
+Le portfolio propose également le téléchargement du CV en allemand. La copie publique ne contient pas l'adresse postale personnelle.
+
 ## Stack technique
 
 - **React 19** pour construire les pages à partir de composants réutilisables.
@@ -131,7 +144,7 @@ Le site est construit avec Vite et déployé sur GitHub Pages via GitHub Actions
 
 - **GitHub :** [github.com/Akepson](https://github.com/Akepson)
 - **LinkedIn :** [linkedin.com/in/akepson](https://www.linkedin.com/in/akepson/)
-- **E-mail :** [blondelkepguie@yahoo.com](mailto:blondelkepguie@yahoo.com)
+- **E-mail :** [blondelkepguie@yahoo.com](mailto:loicblondelkepguie@gmail.com)
 
 Les retours constructifs, les idées de collaboration et les échanges autour du logiciel, de l'IA et de l'apprentissage sont les bienvenus.
 
