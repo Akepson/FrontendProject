@@ -70,7 +70,7 @@ Un MVP personnel de cartes de fidélité numériques. Le CV indique une interfac
 - **JustCode Kaiserslautern** — membre actif depuis juin 2025, participation au développement et aux tests de composants Java et Python, au debugging, aux code reviews et à la documentation technique en équipe.
 - **RPTU University Kaiserslautern-Landau** — Bachelor en informatique, depuis septembre 2025.
 
-Le portfolio propose également le téléchargement du CV en allemand. La copie publique ne contient pas l'adresse postale personnelle.
+Le CV original sera ajouté au portfolio comme téléchargement, sans aucune modification, dès que le fichier source sera placé dans le dépôt.
 
 ## Stack technique
 
