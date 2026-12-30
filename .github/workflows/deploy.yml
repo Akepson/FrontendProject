@@ -1,4 +1,4 @@
-name: Deploy React portfolio to GitHub Pages
+name: Deploy portfolio and preview to GitHub Pages
 
 on:
   push:
@@ -21,27 +21,47 @@ jobs:
       pages: write
       id-token: write
     steps:
-      - name: Check out repository
+      - name: Check out the current public site
         uses: actions/checkout@v4
+        with:
+          ref: main
+          path: source-main
+
+      - name: Check out the redesign branch for preview
+        uses: actions/checkout@v4
+        with:
+          ref: redesign/ai-engineer-portfolio
+          path: source-preview
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "22.12"
 
-      - name: Install dependencies
-        run: npm install
+      - name: Build current public site
+        working-directory: source-main
+        run: |
+          npm install
+          npm run build
 
-      - name: Build the static site
-        run: npm run build
+      - name: Build redesign under /preview/
+        working-directory: source-preview
+        run: |
+          npm install
+          npm run build -- --base=/FrontendProject/preview/
+
+      - name: Add redesign to the public site as a separate preview path
+        run: |
+          mkdir -p source-main/dist/preview
+          cp -R source-preview/dist/. source-main/dist/preview/
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Upload the built site
+      - name: Upload the current site and preview
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: ./source-main/dist
 
   deploy:
     environment:
