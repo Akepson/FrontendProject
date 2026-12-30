@@ -290,7 +290,7 @@ function CoverPage() {
               What brings you <span className="accent">here?</span>
             </h1>
             <p className="cover-description">
-              Choose a starting point. Each view focuses on a different part of my background and work.
+              Choose your path: explore my AI journey, technical projects or the ideas and questions that keep me learning.
             </p>
           </div>
           <div className="profile-grid" aria-label="Choose a portfolio experience">
@@ -704,11 +704,11 @@ function OverviewProjects() {
 function SkillsSection({ developer = false }) {
   const skills = developer
     ? [
-        { index: "01 — PROGRAMMING", icon: "</>", title: "Languages", description: "Languages used across coursework, experiments and projects.", tags: ["Python", "Java", "JavaScript"], featured: true },
-        { index: "02 — FRONTEND", icon: "▧", title: "Web", description: "Web interfaces and responsive layouts.", tags: ["HTML", "CSS", "React", "Next.js"] },
-        { index: "03 — BACKEND", icon: "⌘", title: "Services & APIs", description: "Backend services and API development.", tags: ["Spring Boot", "REST APIs"] },
-        { index: "04 — DATA & AI", icon: "◈", title: "AI & Data", description: "Small experiments with local models, data and speech.", tags: ["Ollama", "Whisper", "NumPy", "Pandas"] },
-        { index: "05 — STORAGE & COLLABORATION", icon: "⌘", title: "Tools", description: "Databases and version control in project work.", tags: ["PostgreSQL", "MySQL", "Git", "GitHub", "GitLab"] },
+        { index: "01 — PRIMARY INTEREST", icon: "◈", title: "AI & Language Models", description: "Practical exploration of local LLMs, speech recognition and AI-related workflows.", tags: ["Python", "Ollama", "Llama 3", "Whisper"], featured: true },
+        { index: "02 — DATA & ALGORITHMS", icon: "⌁", title: "Data & Geospatial Analysis", description: "Working with structured and spatial datasets, graph algorithms and optimisation.", tags: ["Pandas", "GeoPandas", "NetworkX", "Dijkstra"] },
+        { index: "03 — PROGRAMMING", icon: "</>", title: "Programming", description: "Languages used in coursework, personal experiments and team projects.", tags: ["Python", "Java", "JavaScript"] },
+        { index: "04 — SOFTWARE ENGINEERING", icon: "▧", title: "Web & Backend", description: "Building the application layer around data and experiments.", tags: ["React", "HTML", "CSS", "Spring Boot", "REST APIs"] },
+        { index: "05 — TOOLS & COLLABORATION", icon: "⌘", title: "Tools", description: "Data storage, version control and collaborative workflows.", tags: ["PostgreSQL", "MySQL", "Git", "GitHub", "GitLab"] },
       ]
     : SKILLS;
   return (
