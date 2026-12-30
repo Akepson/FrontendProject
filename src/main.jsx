@@ -353,28 +353,33 @@ function CoverPage() {
 
 const NAVIGATION = {
   recruiter: [
-    ["Overview", "#overview"],
     ["About", "#background"],
-    ["Experience", "#experience"],
-    ["Education", "#education"],
-    ["Selected work", "#work"],
+    ["CV", "#cv"],
+    ["Projects", "#work"],
+    ["Hackathon", "#hackathon"],
+    ["Stats", "#github"],
     ["Skills", "#skills"],
-    ["GitHub", "#github"],
+    ["Contact", "#contact"],
   ],
   developer: [
-    ["Approach", "#approach"],
+    ["About", "#approach"],
+    ["CV", "#cv"],
     ["Projects", "#projects"],
-    ["Technologies", "#stack"],
-    ["GitHub", "#github"],
+    ["Hackathon", "#hackathon"],
+    ["Stats", "#github"],
+    ["Skills", "#stack"],
+    ["Contact", "#contact"],
   ],
   curious: [
-    ["My story", "#story"],
-    ["The journey", "#journey"],
-    ["Things I explore", "#curiosities"],
-    ["GitHub", "#github"],
+    ["About", "#story"],
+    ["CV", "#cv"],
+    ["Projects", "#curiosities"],
+    ["Hackathon", "#hackathon"],
+    ["Stats", "#github"],
+    ["Skills", "#skills"],
+    ["Contact", "#contact"],
   ],
 };
-
 function SiteHeader({ page }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const items = NAVIGATION[page] ?? [];
@@ -401,7 +406,7 @@ function SiteHeader({ page }) {
       <div className="header-actions">
         <details className="view-switcher">
           <summary className="view-switcher__trigger">
-            Change view <span aria-hidden="true">⌄</span>
+            Explore view <span aria-hidden="true">⌄</span>
           </summary>
           <div className="view-switcher__panel">
             <a href="index.html">Profile selection</a>
@@ -657,6 +662,125 @@ function ExperienceEducationSection() {
   );
 }
 
+
+function CVSection() {
+  return (
+    <section className="cv-section section-shell" id="cv" aria-labelledby="cvTitle">
+      <div className="cv-rail">
+        <span className="cv-kind">CURRICULUM VITAE</span>
+        <p>Studies, experience and selected work.</p>
+        <span className="cv-format">Original document · PDF</span>
+      </div>
+      <div className="cv-main">
+        <div className="cv-copy">
+          <p className="eyebrow">A QUICK OVERVIEW</p>
+          <h2 id="cvTitle">My CV</h2>
+          <p>
+            My Computer Science studies, collaborative experience, personal projects
+            and technical background — gathered in one document.
+          </p>
+          <div className="cv-facts">
+            <span>RPTU Kaiserslautern</span>
+            <span>JustCode</span>
+            <span>AI &amp; Machine Learning</span>
+          </div>
+          <a className="button button-dark" href="mailto:loicblondelkepguie@gmail.com?subject=CV%20request">
+            Request the original CV <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div className="cv-preview" aria-label="CV summary preview">
+          <div className="cv-preview-head">
+            <span>AKEPSON</span>
+            <span>COMPUTER SCIENCE</span>
+          </div>
+          <div className="cv-preview-name">Akepson</div>
+          <div className="cv-preview-role">Aspiring AI Engineer</div>
+          <div className="cv-preview-rule" />
+          <div className="cv-preview-columns">
+            <div>
+              <b>EDUCATION</b>
+              <span>BSc Computer Science</span>
+              <span>RPTU Kaiserslautern</span>
+              <b>COMMUNITY</b>
+              <span>JustCode member</span>
+            </div>
+            <div>
+              <b>FOCUS</b>
+              <span>Artificial Intelligence</span>
+              <span>Machine Learning</span>
+              <b>SELECTED WORK</b>
+              <span>LauternReach</span>
+              <span>Personal AI Assistant</span>
+            </div>
+          </div>
+          <span className="cv-preview-foot">A concise snapshot · Full details by request</span>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function HackathonSection() {
+  return (
+    <section className="hackathon-section section-shell" id="hackathon" aria-labelledby="hackathonTitle">
+      <div className="hackathon-rail">
+        <span>42 HACKATHON</span>
+        <strong>Kaiserslautern</strong>
+        <span>Track 1 · Data</span>
+        <span>November 2026</span>
+      </div>
+      <div className="hackathon-main">
+        <div className="hackathon-story">
+          <p className="eyebrow">TEAM PROJECT · GEOSPATIAL DATA</p>
+          <h2 id="hackathonTitle">LauternReach</h2>
+          <p className="hackathon-lead">
+            How easy is it for people in Kaiserslautern to reach a suitable scheduled
+            bus departure — and how does that change over the course of a day?
+          </p>
+          <p>
+            Our team combined VRN timetable data, 2022 population cells and the
+            OpenStreetMap walking network. The analysis estimates whether a resident
+            can reach a suitable departure within 25 minutes.
+          </p>
+          <a className="button button-light" href="https://github.com/MrNague/lauternreach" target="_blank" rel="noopener noreferrer">
+            View the team repository <span aria-hidden="true">↗</span>
+          </a>
+          <div className="hackathon-tools">
+            <b>Built with</b>
+            <span>Python · GeoPandas · NetworkX · Streamlit · PyDeck</span>
+          </div>
+        </div>
+        <div className="hackathon-contribution">
+          <h3>My contribution</h3>
+          <ul>
+            <li>Contributed to the Streamlit dashboard and its visual structure.</li>
+            <li>Made jury-facing results more source-driven and locally specific.</li>
+            <li>Improved map rendering and performance using PyDeck/WebGL and caching.</li>
+          </ul>
+          <div className="hackathon-note">
+            Shared team work. I do not claim sole authorship of the data engineering
+            or the full geospatial analysis.
+          </div>
+        </div>
+        <div className="hackathon-results">
+          <div className="hackathon-result">
+            <strong>97.35%</strong>
+            <span>Modelled access · Friday 27 Nov 2026 · 12:00</span>
+          </div>
+          <div className="hackathon-result">
+            <strong>79.19%</strong>
+            <span>Modelled access · Friday 27 Nov 2026 · 23:00</span>
+          </div>
+          <p>
+            Model estimates for reaching a suitable scheduled departure within
+            25 minutes — not real-time measurements or complete door-to-door journeys.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function ProjectArtwork({ project, index }) {
   return (
     <div className="project-art project-art-simple">
@@ -697,7 +821,7 @@ function ProjectDetails({ details, title = "Behind the project" }) {
 
 function ProjectCard({ project, index }) {
   return (
-    <article className={`project-card${index === 3 ? " project-card-featured" : ""}`}>
+    <article id={project.id === "lautern-reach" ? "hackathon-project" : undefined} className={`project-card${index === 0 ? " project-card-featured" : ""}`}>
       <ProjectArtwork project={project} index={index} />
       <div className="project-info">
         <div className="project-title-line">
@@ -1204,6 +1328,7 @@ function RecruiterPage() {
         <Hero page="recruiter" config={HERO_CONFIG.recruiter} />
         <StorySection variant="recruiter" />
         <ExperienceEducationSection />
+        <CVSection />
         <section className="projects section-shell" id="work" aria-labelledby="workTitle">
           <SectionTopline index="02 / SELECTED WORK" aside="INDIVIDUAL AND TEAM PROJECTS" />
           <SectionHeading
@@ -1220,8 +1345,9 @@ function RecruiterPage() {
             <span>✳</span> Project descriptions reflect the current state of each repository.
           </p>
         </section>
-        <SkillsSection />
+        <HackathonSection />
         <GitHubNumbers />
+        <SkillsSection />
         <ContactSection variant="recruiter" />
       </main>
       <SiteFooter />
@@ -1235,6 +1361,7 @@ function DeveloperPage() {
       <SiteHeader page="developer" />
       <main id="main">
         <Hero page="developer" config={HERO_CONFIG.developer} />
+        <CVSection />
         <section className="projects section-shell" id="projects" aria-labelledby="projectsTitle">
           <SectionTopline index="01 / PROJECT BREAKDOWN" aside="WHAT IT DOES, WHAT I USED, WHAT IS LEFT" />
           <div className="section-heading-row">
@@ -1257,8 +1384,9 @@ function DeveloperPage() {
             </p>
           </div>
         </section>
-        <SkillsSection developer />
+        <HackathonSection />
         <GitHubNumbers />
+        <SkillsSection developer />
         <ContactSection variant="developer" />
       </main>
       <SiteFooter />
@@ -1273,9 +1401,12 @@ function CuriousPage() {
       <main id="main">
         <Hero page="curious" config={HERO_CONFIG.curious} />
         <StorySection variant="curious" />
+        <CVSection />
         <JourneySection />
         <CuriositySection />
+        <HackathonSection />
         <GitHubNumbers />
+        <SkillsSection />
         <ContactSection variant="curious" />
       </main>
       <SiteFooter />
