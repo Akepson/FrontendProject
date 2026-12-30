@@ -383,6 +383,27 @@ const NAVIGATION = {
 function SiteHeader({ page }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const items = NAVIGATION[page] ?? [];
+  const [activeHref, setActiveHref] = useState(items[0]?.[1] ?? "");
+
+  useEffect(() => {
+    const targets = items
+      .map(([, href]) => document.querySelector(href))
+      .filter(Boolean);
+    if (!("IntersectionObserver" in window) || targets.length === 0) return undefined;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const current = entries
+          .filter((entry) => entry.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+        if (current) setActiveHref(`#${current.target.id}`);
+      },
+      { rootMargin: "-18% 0px -70% 0px", threshold: 0 },
+    );
+    targets.forEach((target) => observer.observe(target));
+    return () => observer.disconnect();
+  }, [page]);
+
   const views = [
     { label: "Recruiter", href: "recruiter.html", key: "recruiter" },
     { label: "Developer", href: "developer.html", key: "developer" },
@@ -398,7 +419,7 @@ function SiteHeader({ page }) {
         aria-label={`${page} navigation`}
       >
         {items.map(([label, href]) => (
-          <a href={href} key={href} onClick={() => setMenuOpen(false)}>
+          <a href={href} key={href} aria-current={activeHref === href ? "location" : undefined} onClick={() => setMenuOpen(false)}>
             {label}
           </a>
         ))}
