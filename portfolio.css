@@ -4194,3 +4194,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+
+/* Current section indicator in the fixed editorial navigation. */
+.main-nav a[aria-current="location"] { color: var(--cream); }
+.main-nav a[aria-current="location"]::after { transform: scaleX(1); }
+@media (max-width: 800px) {
+  .main-nav a[aria-current="location"] { color: var(--cream); }
+}
