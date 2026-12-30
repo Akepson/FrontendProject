@@ -399,9 +399,6 @@ function SiteHeader({ page }) {
         ))}
       </nav>
       <div className="header-actions">
-        <a className="header-contact header-cv" href="/FrontendProject/Akepson_CV_Public.pdf" target="_blank" rel="noopener noreferrer">
-          Download CV <span aria-hidden="true">↗</span>
-        </a>
         <details className="view-switcher">
           <summary className="view-switcher__trigger">
             Change view <span aria-hidden="true">⌄</span>
@@ -1128,7 +1125,7 @@ const HERO_CONFIG = {
     description:
       "I’m Akepson, a Computer Science student driven by a long-standing curiosity about computing. I’m focused on growing into an AI Engineer through hands-on experiments, team projects and continuous learning.",
     primary: { href: "#work", label: "Explore selected work" },
-    secondary: { href: "/FrontendProject/Akepson_CV_Public.pdf", label: "Download CV (DE)" },
+    secondary: { href: "#contact", label: "Discuss an opportunity" },
     snapshot: {
       ariaLabel: "Profile summary",
       kicker: "AT A GLANCE",
