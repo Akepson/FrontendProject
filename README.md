@@ -77,7 +77,7 @@ The cover illustrations in the portfolio are editorial artwork built for the pag
 - **JustCode Kaiserslautern** — active member since June 2025, contributing to Java and Python component development and testing, debugging, code reviews and technical documentation in team projects.
 - **RPTU University Kaiserslautern-Landau** — Bachelor's studies in Computer Science, since September 2025.
 
-A German-language CV is available from the portfolio. The public copy omits the residential street address.
+The original CV PDF will be linked from the portfolio once it is added to the repository unchanged.
 
 ## Built with
 
