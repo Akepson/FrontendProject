@@ -11,7 +11,7 @@ People know me as **Akepson** — the codename I use. I'm a Computer Science stu
 
 My strongest interest is **Artificial Intelligence and Machine Learning**, and my goal is to grow into an **AI Engineer**. Software development is an important supporting skill that helps me turn ideas and experiments into usable applications. I'm also an active member of **JustCode** and try to improve every day, even if it's only by 1%.
 
-The refreshed visual direction uses a deep navy background, restrained blue accents, clear typography and a content-first layout. The aim is to make my direction, projects, contributions and availability easy to understand.
+The refreshed visual direction uses a black canvas, cream serif typography, and restrained paper, blue, burgundy and warm-brown panels. The page structure follows an editorial portfolio rhythm while keeping the content and visitor-specific paths easy to explore. The aim is to make my direction, projects, contributions and availability easy to understand.
 
 ## The experience
 
