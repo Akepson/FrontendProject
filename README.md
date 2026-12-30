@@ -64,7 +64,20 @@ A team research project exploring how speech-recognition mistakes can affect ans
 
 **Technologies and methods:** Python 3.11, Whisper, WER/CER; BM25, dense and hybrid retrieval are planned for comparison. **Status:** research prototype.
 
+### [AKECARD — personal full-stack MVP](https://gitlab.rhrk.uni-kl.de/gil12xih)
+
+A personal MVP for digital customer loyalty cards. The CV lists Next.js, TypeScript, PostgreSQL and Supabase, with email OTP authentication and Row Level Security (RLS) to protect business logic and data.
+
+**Technologies:** Next.js, TypeScript, PostgreSQL, Supabase, email OTP and RLS.
+
 The cover illustrations in the portfolio are editorial artwork built for the page, not screenshots of the applications. Real interface captures can be added when verified screenshots become available.
+
+## Experience and education
+
+- **JustCode Kaiserslautern** — active member since June 2025, contributing to Java and Python component development and testing, debugging, code reviews and technical documentation in team projects.
+- **RPTU University Kaiserslautern-Landau** — Bachelor's studies in Computer Science, since September 2025.
+
+A German-language CV is available from the portfolio. The public copy omits the residential street address.
 
 ## Built with
 
@@ -147,7 +160,7 @@ The site is built with Vite and deployed to GitHub Pages using GitHub Actions. I
 
 - **GitHub:** [github.com/Akepson](https://github.com/Akepson)
 - **LinkedIn:** [linkedin.com/in/akepson](https://www.linkedin.com/in/akepson/)
-- **Email:** [blondelkepguie@yahoo.com](mailto:blondelkepguie@yahoo.com)
+- **Email:** [blondelkepguie@yahoo.com](mailto:loicblondelkepguie@gmail.com)
 
 Thoughtful feedback, collaboration ideas and conversations about software, AI or learning are welcome.
 
