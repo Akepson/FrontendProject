@@ -66,6 +66,33 @@ const PROJECTS = [
     ],
   },
   {
+    id: "akecard",
+    title: "AKECARD",
+    art: "akecard",
+    label: "Personal full-stack MVP",
+    status: "MVP",
+    statusClass: "type-lab",
+    summary:
+      "A personal full-stack MVP for digital customer loyalty cards, combining a Next.js interface with Supabase-backed data and protected business logic.",
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Supabase", "Email OTP", "RLS"],
+    href: "https://gitlab.rhrk.uni-kl.de/gil12xih",
+    linkLabel: "View GitLab project",
+    details: [
+      {
+        title: "The idea",
+        text: "A digital customer-card MVP designed to make loyalty-card access and management more convenient.",
+      },
+      {
+        title: "Implementation",
+        text: "The CV lists Next.js, TypeScript, PostgreSQL and Supabase, with email one-time-password authentication and Row Level Security (RLS) to protect business data.",
+      },
+      {
+        title: "Project context",
+        text: "This is a personal full-stack MVP. The public GitLab project link provides the implementation context.",
+      },
+    ],
+  },
+  {
     id: "smart-mensa",
     title: "SmartMensa",
     art: "mensa",
@@ -78,6 +105,10 @@ const PROJECTS = [
     href: "https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa",
     linkLabel: "View team repository",
     details: [
+      {
+        title: "Project period",
+        text: "Listed in my CV as an ongoing team project since April 2025.",
+      },
       {
         title: "The idea",
         text: "Meal demand changes, and planning how much to prepare is not always straightforward. The project looks at whether forecasting can give the canteen a better basis for those decisions.",
@@ -194,37 +225,44 @@ const SKILLS = [
     index: "01 — PRIMARY INTEREST",
     icon: "◈",
     title: "AI & Machine Learning",
-    description: "Building foundations through local-model experiments, speech-related research and data work.",
-    tags: ["Python", "Ollama", "Llama 3", "Whisper", "NumPy", "Pandas"],
+    description: "Developing practical foundations in AI, machine learning and language-model workflows.",
+    tags: ["Python", "PyTorch", "Ollama", "Llama 3", "Whisper", "NumPy"],
     featured: true,
   },
   {
-    index: "02 — PROGRAMMING",
+    index: "02 — DATA ENGINEERING",
+    icon: "⌁",
+    title: "Data & Analytics",
+    description: "Working with structured and geospatial data, data processing and visualisation.",
+    tags: ["Pandas", "GeoPandas", "SciPy", "NetworkX", "Streamlit", "Plotly"],
+  },
+  {
+    index: "03 — PROGRAMMING",
     icon: "</>",
     title: "Programming",
-    description: "Languages used across coursework, collaborative work and personal experiments.",
-    tags: ["Python", "Java", "JavaScript"],
+    description: "Languages used across coursework, personal experiments and collaborative projects.",
+    tags: ["Python", "Java", "JavaScript", "TypeScript", "Shell", "PL/pgSQL"],
   },
   {
-    index: "03 — SOFTWARE AS A TOOL",
+    index: "04 — SOFTWARE AS AN ENABLER",
     icon: "▧",
-    title: "Web Development",
-    description: "Building interfaces and applications that make ideas accessible and usable.",
-    tags: ["HTML", "CSS", "React"],
+    title: "Web & Backend",
+    description: "Building application interfaces, APIs and secure data-backed workflows.",
+    tags: ["HTML", "CSS", "React", "Next.js", "Spring Boot", "FastAPI"],
   },
   {
-    index: "04 — APPLICATION ENGINEERING",
-    icon: "⌘",
-    title: "Backend & APIs",
-    description: "Working with backend logic, services, endpoints and application data.",
-    tags: ["Java", "Spring Boot", "REST APIs"],
+    index: "05 — DATA PLATFORMS",
+    icon: "◫",
+    title: "Databases",
+    description: "Working with relational databases and managed backend services.",
+    tags: ["PostgreSQL", "MySQL", "Supabase"],
   },
   {
-    index: "05 — DATA & COLLABORATION",
+    index: "06 — ENGINEERING PRACTICE",
     icon: "⌘",
-    title: "Tools & Databases",
-    description: "Tools used to work with datasets, databases, version control and teams.",
-    tags: ["GeoPandas", "NetworkX", "PostgreSQL", "MySQL", "Git", "GitHub"],
+    title: "Tools & Collaboration",
+    description: "Version control, testing, IDEs and teamwork practices used in projects.",
+    tags: ["Git", "GitHub", "GitLab", "Pytest", "Jira", "Scrum"],
   },
 ];
 
@@ -316,7 +354,9 @@ function CoverPage() {
 const NAVIGATION = {
   recruiter: [
     ["Overview", "#overview"],
-    ["Background", "#background"],
+    ["About", "#background"],
+    ["Experience", "#experience"],
+    ["Education", "#education"],
     ["Selected work", "#work"],
     ["Skills", "#skills"],
     ["GitHub", "#github"],
@@ -359,6 +399,9 @@ function SiteHeader({ page }) {
         ))}
       </nav>
       <div className="header-actions">
+        <a className="header-contact header-cv" href="/FrontendProject/Akepson_CV_Public.pdf" target="_blank" rel="noopener noreferrer">
+          Download CV <span aria-hidden="true">↗</span>
+        </a>
         <details className="view-switcher">
           <summary className="view-switcher__trigger">
             Change view <span aria-hidden="true">⌄</span>
@@ -560,6 +603,63 @@ function StorySection({ variant = "recruiter" }) {
   );
 }
 
+function ExperienceEducationSection() {
+  return (
+    <>
+      <section className="experience section-shell" id="experience" aria-labelledby="experienceTitle">
+        <SectionTopline index="02 / EXPERIENCE" aside="TEAMWORK · SOFTWARE ENGINEERING · COMMUNITY" />
+        <div className="section-heading-row">
+          <div>
+            <p className="eyebrow">CURRENT EXPERIENCE</p>
+            <h2 id="experienceTitle">Learning through <span className="accent">collaboration.</span></h2>
+          </div>
+          <span className="project-count">JUNE 2025 — PRESENT</span>
+        </div>
+        <article className="experience-card">
+          <div className="experience-card-head">
+            <div>
+              <span className="overview-kicker">ACTIVE MEMBER</span>
+              <h3>JustCode Kaiserslautern</h3>
+            </div>
+            <span className="experience-date">06/2025 — Present</span>
+          </div>
+          <p>
+            I take part in team-based software work and keep learning through implementation, testing and shared problem-solving.
+          </p>
+          <ul>
+            <li>Developing and testing software components in Java and Python.</li>
+            <li>Contributing to implementation, debugging, code reviews and technical documentation.</li>
+            <li>Applying core software-engineering practices in collaborative project settings.</li>
+          </ul>
+        </article>
+      </section>
+      <section className="education section-shell" id="education" aria-labelledby="educationTitle">
+        <SectionTopline index="03 / EDUCATION" aside="ACADEMIC FOUNDATIONS" />
+        <div className="section-heading-row">
+          <div>
+            <p className="eyebrow">EDUCATION</p>
+            <h2 id="educationTitle">Building the <span className="muted-title">foundations.</span></h2>
+          </div>
+        </div>
+        <div className="education-grid">
+          <article className="education-card">
+            <span className="overview-kicker">09/2025 — PRESENT</span>
+            <h3>Bachelor’s in Computer Science</h3>
+            <p>RPTU University Kaiserslautern-Landau · Kaiserslautern, Germany</p>
+            <span className="education-note">Programming fundamentals · Project work · Digital and computer architecture</span>
+          </article>
+          <article className="education-card">
+            <span className="overview-kicker">2023</span>
+            <h3>General Certificate of Education</h3>
+            <p>Cameroon</p>
+            <span className="education-note">Mathematics · Physics · Chemistry</span>
+          </article>
+        </div>
+      </section>
+    </>
+  );
+}
+
 function ProjectArtwork({ project, index }) {
   return (
     <div className="project-art project-art-simple">
@@ -663,7 +763,7 @@ function OverviewProjects() {
     {
       kicker: "02 · TEAM RESEARCH · IN PROGRESS",
       title: "Speech & LLM Quality Lab",
-      description: "A team project studying whether speech-to-text mistakes change the information an AI system retrieves or the answer it gives.",
+      description: "A team project evaluating French speech-to-text output with Whisper and WER/CER, with RAG search and LLM answer comparison planned.",
       tags: ["Python", "Whisper", "WER / CER"],
       href: "https://github.com/MrNague/speech-llm-quality-lab",
       linkLabel: "Explore the research project",
@@ -677,15 +777,23 @@ function OverviewProjects() {
       linkLabel: "Explore the source code",
     },
     {
-      kicker: "04 · TEAM PROJECT",
+      kicker: "04 · PERSONAL FULL-STACK MVP",
+      title: "AKECARD",
+      description: "A digital customer loyalty-card MVP built with Next.js, TypeScript and Supabase, with email OTP and protected business logic.",
+      tags: ["Next.js", "TypeScript", "PostgreSQL", "Supabase", "RLS"],
+      href: "https://gitlab.rhrk.uni-kl.de/gil12xih",
+      linkLabel: "Explore the GitLab project",
+    },
+    {
+      kicker: "05 · TEAM PROJECT",
       title: "SmartMensa",
-      description: "A university project exploring how demand forecasts could help a canteen plan meals and avoid preparing more food than needed.",
+      description: "A university project exploring how demand forecasts could help a canteen plan meals and reduce food waste.",
       tags: ["Java", "Spring Boot", "REST API"],
       href: "https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa",
       linkLabel: "Explore the team project",
     },
     {
-      kicker: "05 · SOFTWARE PROJECT · IN DEVELOPMENT",
+      kicker: "06 · SOFTWARE PROJECT · IN DEVELOPMENT",
       title: "YAMOO DRIVE",
       description: "A vehicle-rental platform for Cameroon, bringing vehicle listings, bookings and rental operations together for customers and agency staff.",
       tags: ["Java 21", "Spring Boot", "PostgreSQL", "Next.js"],
@@ -976,8 +1084,11 @@ function ContactSection({ variant = "recruiter" }) {
           <h2>{text.title}</h2>
           <p>{text.paragraph}</p>
           <div className="contact-actions">
-            <a className="button button-primary" href="mailto:blondelkepguie@yahoo.com">
+            <a className="button button-primary" href="mailto:loicblondelkepguie@gmail.com">
               {text.button} <span aria-hidden="true">↗</span>
+            </a>
+            <a className="social-link" href="tel:+4915565150260">
+              Phone <span aria-hidden="true">↗</span>
             </a>
             <a className="social-link" href="https://www.linkedin.com/in/akepson/" target="_blank" rel="noopener noreferrer">
               LinkedIn <span aria-hidden="true">↗</span>
@@ -1016,7 +1127,7 @@ const HERO_CONFIG = {
     description:
       "I’m Akepson, a Computer Science student driven by a long-standing curiosity about computing. I’m focused on growing into an AI Engineer through hands-on experiments, team projects and continuous learning.",
     primary: { href: "#work", label: "Explore selected work" },
-    secondary: { href: "#contact", label: "Discuss an opportunity" },
+    secondary: { href: "/FrontendProject/Akepson_CV_Public.pdf", label: "Download CV (DE)" },
     snapshot: {
       ariaLabel: "Profile summary",
       kicker: "AT A GLANCE",
@@ -1094,13 +1205,14 @@ function RecruiterPage() {
       <main id="main">
         <Hero page="recruiter" config={HERO_CONFIG.recruiter} />
         <StorySection variant="recruiter" />
+        <ExperienceEducationSection />
         <section className="projects section-shell" id="work" aria-labelledby="workTitle">
           <SectionTopline index="02 / SELECTED WORK" aside="INDIVIDUAL AND TEAM PROJECTS" />
           <SectionHeading
             eyebrow="A FEW PROJECTS"
             title="Selected projects"
             accent=""
-            count={<>05 PROJECTS <span>·</span> IN DIFFERENT STAGES</>}
+            count={<>06 PROJECTS <span>·</span> IN DIFFERENT STAGES</>}
           />
           <p className="projects-intro">
             University, team and personal projects. Each entry includes its current status and a link to the source repository.
@@ -1134,7 +1246,7 @@ function DeveloperPage() {
                 Project details
               </h2>
             </div>
-            <span className="project-count">05 PROJECTS <span>·</span> DIFFERENT STAGES</span>
+            <span className="project-count">06 PROJECTS <span>·</span> DIFFERENT STAGES</span>
           </div>
           <p className="projects-intro">
             Open a project to see what it is for, which technologies it uses and what is already working versus still planned.
