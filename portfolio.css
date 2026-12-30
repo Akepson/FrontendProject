@@ -2940,3 +2940,84 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .github-metric > span:last-child { font-size: .68rem; }
   .github-footer { align-items: flex-start; flex-direction: column; }
 }
+
+
+/* CV integration: experience, education and the resume link */
+.header-cv {
+  white-space: nowrap;
+  border-color: rgba(105, 173, 255, .36);
+  background: rgba(105, 173, 255, .07);
+}
+.header-cv span { color: #8bc4ff; }
+
+.experience-card,
+.education-card {
+  min-width: 0;
+  padding: 25px 27px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: linear-gradient(155deg, rgba(16, 37, 61, .97), rgba(10, 27, 46, .98));
+}
+.experience-card { margin-top: 24px; }
+.experience-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.experience-card h3,
+.education-card h3 {
+  margin: 8px 0 0;
+  color: #eff6ff;
+  font: 700 1.15rem/1.3 var(--font-display);
+  letter-spacing: -.025em;
+}
+.experience-date {
+  padding: 6px 9px;
+  border: 1px solid rgba(105, 173, 255, .22);
+  border-radius: 6px;
+  color: #9dc9f4;
+  background: rgba(105, 173, 255, .06);
+  font-size: .68rem;
+  font-weight: 650;
+}
+.experience-card > p,
+.experience-card li,
+.education-card p {
+  color: #a4b8ce;
+  font-size: .82rem;
+  line-height: 1.75;
+}
+.experience-card > p { margin: 17px 0 10px; }
+.experience-card ul {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding-left: 20px;
+}
+.experience-card li::marker { color: #79baff; }
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.education-card p { margin: 10px 0 14px; }
+.education-note {
+  display: block;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  color: #86a1bd;
+  font-size: .72rem;
+  line-height: 1.65;
+}
+@media (max-width: 760px) {
+  .header-cv {
+    min-height: 37px;
+    padding: 0 10px;
+    font-size: .65rem;
+  }
+  .experience-card, .education-card { padding: 20px; }
+  .education-grid { grid-template-columns: 1fr; }
+}
