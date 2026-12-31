@@ -11,7 +11,7 @@ On me connaît sous le nom d'**Akepson** — c'est mon nom de code. Je suis étu
 
 Mon intérêt principal se porte sur l'**intelligence artificielle et le machine learning**, avec l'objectif de devenir **AI Engineer**. Le développement logiciel est une compétence complémentaire qui me permet de transformer des idées et des expérimentations en applications utiles. Je suis également membre actif de **JustCode** et j'essaie de progresser chaque jour, même si ce n'est que de 1 %.
 
-La nouvelle identité visuelle adopte un fond bleu nuit, des accents bleus sobres, une typographie claire et une mise en page centrée sur le contenu. L'objectif est de rendre mon orientation, mes projets, mes contributions et ma disponibilité faciles à comprendre.
+La nouvelle identité visuelle adopte un fond noir, de grands titres serif couleur crème et des panneaux éditoriaux crème, bleu pâle, bordeaux et brun. La page d'entrée utilise trois photos pour distinguer les parcours Recruiter, Developer et Curious mind.
 
 ## Les expériences proposées
 
@@ -64,6 +64,11 @@ Un projet de recherche en équipe qui étudie l'effet des erreurs de reconnaissa
 Un MVP personnel de cartes de fidélité numériques. Le CV indique une interface Next.js et TypeScript, PostgreSQL et Supabase, avec authentification par code à usage unique envoyé par e-mail (OTP) et Row Level Security (RLS) pour protéger les données et la logique métier.
 
 **Technologies :** Next.js, TypeScript, PostgreSQL, Supabase, email OTP et RLS.
+
+
+## Visuels
+
+Les cartes des projets LauternReach et YAMOO DRIVE utilisent les deux photos fournies pour donner un contexte visuel aux projets. Ce sont des images d'illustration, pas des captures des applications. Sur la carte YAMOO DRIVE, le texte anglais « FOR RENT » recouvre le panneau français de la photo dans l'interface du portfolio ; le fichier photo source reste inchangé.
 
 ## Expérience et formation
 
