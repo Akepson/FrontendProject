@@ -70,7 +70,7 @@ A personal MVP for digital customer loyalty cards. The CV lists Next.js, TypeScr
 
 **Technologies:** Next.js, TypeScript, PostgreSQL, Supabase, email OTP and RLS.
 
-The cover illustrations in the portfolio are editorial artwork built for the page, not screenshots of the applications. Real interface captures can be added when verified screenshots become available.
+The visitor selector uses photography to distinguish the Recruiter, Developer and Curious mind paths. The LauternReach and YAMOO DRIVE project cards also use contextual photos; these are illustrative visuals, not screenshots of the applications. On the YAMOO DRIVE card, an English “FOR RENT” label overlays the original French windshield sign in the page UI. The source photograph itself remains unchanged.
 
 ## Experience and education
 
