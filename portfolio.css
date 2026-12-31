@@ -4459,3 +4459,112 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .profile-card:hover { transform: none; }
   .profile-card:hover .profile-image { transform: none; }
 }
+
+
+/* Project photographs supplied for YAMOO DRIVE and LauternReach. */
+.project-art.project-art-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border: 0;
+  background: #111;
+}
+.project-art-photo--yamoo { aspect-ratio: 2048 / 1433; }
+.project-art-photo--lautern { aspect-ratio: 3 / 2; }
+.project-art-photo::before { display: none; }
+.project-art-photo::after {
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(0,0,0,.34) 0%, transparent 34%, transparent 70%, rgba(0,0,0,.18) 100%);
+}
+.project-art-photo > img,
+.overview-art > img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.project-art-photo > img { z-index: 0; }
+.project-art-photo .project-art-top {
+  position: absolute;
+  z-index: 2;
+  inset: 14px 14px auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.project-art-photo .project-art-top > span {
+  position: static;
+  display: inline-block;
+  max-width: 75%;
+  padding: 5px 7px;
+  color: #fff;
+  background: rgba(0,0,0,.42);
+  font-size: .5rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  line-height: 1.4;
+}
+.project-art-photo .project-art-top .art-number { max-width: none; }
+
+/* Recruiter overview cards use the same photography, edge-to-edge above the copy. */
+.overview-art {
+  position: relative;
+  display: block;
+  width: calc(100% + 62px);
+  margin: -30px -31px 23px;
+  overflow: hidden;
+  background: #171412;
+  border-bottom: 1px solid rgba(26,17,16,.22);
+}
+.overview-art--yamoo { aspect-ratio: 2048 / 1433; }
+.overview-art--lautern { aspect-ratio: 3 / 2; }
+.overview-art > img { z-index: 0; }
+
+/* On the Beetle photo, cover the original French windshield sign with its
+   English equivalent. This is a card-level overlay; the uploaded photo stays
+   untouched in the repository. */
+.rent-sign-overlay {
+  position: absolute;
+  z-index: 4;
+  left: 32.35%;
+  top: 16.65%;
+  width: 6.9%;
+  aspect-ratio: 1.28;
+  padding: 2px 3px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  overflow: hidden;
+  transform: rotate(4.5deg);
+  transform-origin: center;
+  background: #f3f1e9;
+  border: 1px solid #252525;
+  box-shadow: 0 1px 3px rgba(0,0,0,.35);
+  color: #171717;
+  font-family: Arial, sans-serif;
+  font-size: clamp(.25rem, .65vw, .56rem);
+  font-weight: 900;
+  line-height: 1.02;
+  letter-spacing: .025em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.rent-sign-overlay span { display: block; }
+
+/* Keep project photography legible on narrow layouts too. */
+@media (max-width: 600px) {
+  .project-art-photo .project-art-top { inset: 10px 10px auto; }
+  .project-art-photo .project-art-top > span { font-size: .46rem; padding: 4px 5px; }
+  .overview-art { width: calc(100% + 44px); margin: -22px -22px 18px; }
+  .rent-sign-overlay {
+    width: 7.2%;
+    font-size: .3rem;
+    padding: 1px 2px;
+  }
+}
