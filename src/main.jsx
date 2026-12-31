@@ -858,7 +858,7 @@ function RentSignOverlay() {
       <defs>
         <mask id={maskId} maskUnits="userSpaceOnUse" x="0" y="0" width="2048" height="1433">
           <rect x="0" y="0" width="2048" height="1433" fill="black" />
-          <polygon points="926,350 1087,346 1072,466 918,471" fill="white" />
+          <polygon points="908,342 1097,338 1083,479 904,481" fill="white" />
           <path
             d="M 895 414 L 1110 505"
             fill="none"
@@ -872,6 +872,7 @@ function RentSignOverlay() {
       <polygon
         points="908,342 1097,338 1083,479 904,481"
         fill="#252525"
+        mask={`url(#${maskId})`}
       />
       <polygon
         points="926,350 1087,346 1072,466 918,471"
@@ -894,8 +895,8 @@ function RentSignOverlay() {
         transform="rotate(-1.5 1000 410)"
         mask={`url(#${maskId})`}
       >
-        <text x="1000" y="398" fontSize="33" letterSpacing="1">FOR</text>
-        <text x="1000" y="439" fontSize="36" letterSpacing="1">RENT</text>
+        <text x="1000" y="410" fontSize="33" letterSpacing="1">FOR</text>
+        <text x="1000" y="451" fontSize="36" letterSpacing="1">RENT</text>
       </g>
     </svg>
   );
