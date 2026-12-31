@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useId, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./app.css";
 import recruiterImage from "./assets/recruiter.webp";
@@ -843,16 +843,71 @@ function HackathonSection() {
   );
 }
 
+function RentSignOverlay() {
+  const maskId = useId();
+
+  return (
+    <svg
+      className="rent-sign-overlay"
+      viewBox="0 0 2048 1433"
+      preserveAspectRatio="none"
+      role="img"
+      aria-label="For rent sign in English"
+      focusable="false"
+    >
+      <defs>
+        <mask id={maskId} maskUnits="userSpaceOnUse" x="0" y="0" width="2048" height="1433">
+          <rect x="0" y="0" width="2048" height="1433" fill="black" />
+          <polygon points="926,350 1087,346 1072,466 918,471" fill="white" />
+          <path
+            d="M 895 414 L 1110 505"
+            fill="none"
+            stroke="black"
+            strokeWidth="11"
+            strokeLinecap="round"
+          />
+        </mask>
+      </defs>
+
+      <polygon
+        points="908,342 1097,338 1083,479 904,481"
+        fill="#252525"
+      />
+      <polygon
+        points="926,350 1087,346 1072,466 918,471"
+        fill="#f1efe6"
+        mask={`url(#${maskId})`}
+      />
+      <path
+        d="M 940 360 L 1076 356 L 1064 456 L 927 461 Z"
+        fill="none"
+        stroke="#686761"
+        strokeWidth="2"
+        mask={`url(#${maskId})`}
+      />
+
+      <g
+        textAnchor="middle"
+        fontFamily="Arial, Helvetica, sans-serif"
+        fontWeight="900"
+        fill="#171717"
+        transform="rotate(-1.5 1000 410)"
+        mask={`url(#${maskId})`}
+      >
+        <text x="1000" y="398" fontSize="33" letterSpacing="1">FOR</text>
+        <text x="1000" y="439" fontSize="36" letterSpacing="1">RENT</text>
+      </g>
+    </svg>
+  );
+}
+
 function ProjectArtwork({ project, index }) {
   if (project.image) {
     return (
       <div className={`project-art project-art-photo project-art-photo--${project.imageKind}`}>
         <img src={project.image} alt={project.imageAlt} loading="lazy" decoding="async" />
         {project.rentSign ? (
-          <span className="rent-sign-overlay" aria-label="For rent">
-            <span>FOR</span>
-            <span>RENT</span>
-          </span>
+          <RentSignOverlay />
         ) : null}
         <div className="project-art-top">
           <span className="art-label">{project.label}</span>
@@ -955,10 +1010,7 @@ function OverviewCard({
         <div className={`overview-art overview-art--${imageKind}`}>
           <img src={image} alt={imageAlt} loading="lazy" decoding="async" />
           {rentSign ? (
-            <span className="rent-sign-overlay" aria-label="For rent">
-              <span>FOR</span>
-              <span>RENT</span>
-            </span>
+            <RentSignOverlay />
           ) : null}
         </div>
       ) : null}
