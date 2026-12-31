@@ -4524,47 +4524,20 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .overview-art--lautern { aspect-ratio: 3 / 2; }
 .overview-art > img { z-index: 0; }
 
-/* On the Beetle photo, cover the original French windshield sign with its
-   English equivalent. This is a card-level overlay; the uploaded photo stays
-   untouched in the repository. */
+/* SVG overlay is aligned in the original 2048 × 1433 photo coordinate system. */
 .rent-sign-overlay {
   position: absolute;
   z-index: 4;
-  left: 32.35%;
-  top: 16.65%;
-  width: 6.9%;
-  aspect-ratio: 1.28;
-  padding: 2px 3px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0;
-  overflow: hidden;
-  transform: rotate(4.5deg);
-  transform-origin: center;
-  background: #f3f1e9;
-  border: 1px solid #252525;
-  box-shadow: 0 1px 3px rgba(0,0,0,.35);
-  color: #171717;
-  font-family: Arial, sans-serif;
-  font-size: clamp(.25rem, .65vw, .56rem);
-  font-weight: 900;
-  line-height: 1.02;
-  letter-spacing: .025em;
-  text-align: center;
-  text-transform: uppercase;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
 }
-.rent-sign-overlay span { display: block; }
 
 /* Keep project photography legible on narrow layouts too. */
 @media (max-width: 600px) {
   .project-art-photo .project-art-top { inset: 10px 10px auto; }
   .project-art-photo .project-art-top > span { font-size: .46rem; padding: 4px 5px; }
   .overview-art { width: calc(100% + 44px); margin: -22px -22px 18px; }
-  .rent-sign-overlay {
-    width: 7.2%;
-    font-size: .3rem;
-    padding: 1px 2px;
-  }
 }
