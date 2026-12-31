@@ -4,8 +4,11 @@ import "./app.css";
 import recruiterImage from "./assets/recruiter.webp";
 import developerImage from "./assets/developer.webp";
 import curiousImage from "./assets/curious.webp";
-import lauternReachImage from "./assets/lauternreach.webp";
-import yamooDriveImage from "./assets/yamoo-drive.webp";
+// The project photographs are served from their original Pexels CDN assets.
+const lauternReachImage =
+  "https://images.pexels.com/photos/41390907/pexels-photo-41390907.jpeg?auto=compress&cs=tinysrgb&w=1260";
+const yamooDriveImage =
+  "https://images.pexels.com/photos/32775579/pexels-photo-32775579.jpeg?auto=compress&cs=tinysrgb&w=1260";
 
 const PROFILE_CHOICES = [
   {
