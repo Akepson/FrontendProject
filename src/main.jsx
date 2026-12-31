@@ -4,6 +4,8 @@ import "./app.css";
 import recruiterImage from "./assets/recruiter.webp";
 import developerImage from "./assets/developer.webp";
 import curiousImage from "./assets/curious.webp";
+import lauternReachImage from "./assets/lauternreach.webp";
+import yamooDriveImage from "./assets/yamoo-drive.webp";
 
 const PROFILE_CHOICES = [
   {
@@ -40,6 +42,9 @@ const PROJECTS = [
     id: "lautern-reach",
     title: "LauternReach",
     art: "lautern",
+    image: lauternReachImage,
+    imageKind: "lautern",
+    imageAlt: "A blue city bus on an urban street",
     label: "42 Hackathon · team project",
     status: "Team project",
     statusClass: "type-team",
@@ -133,6 +138,10 @@ const PROJECTS = [
     id: "yamoo-drive",
     title: "YAMOO DRIVE",
     art: "yamoo",
+    image: yamooDriveImage,
+    imageKind: "yamoo",
+    imageAlt: "A white classic car displayed for rental",
+    rentSign: true,
     label: "Vehicle rental platform",
     status: "In development",
     statusClass: "type-lab",
@@ -832,6 +841,24 @@ function HackathonSection() {
 }
 
 function ProjectArtwork({ project, index }) {
+  if (project.image) {
+    return (
+      <div className={`project-art project-art-photo project-art-photo--${project.imageKind}`}>
+        <img src={project.image} alt={project.imageAlt} loading="lazy" decoding="async" />
+        {project.rentSign ? (
+          <span className="rent-sign-overlay" aria-label="For rent">
+            <span>FOR</span>
+            <span>RENT</span>
+          </span>
+        ) : null}
+        <div className="project-art-top">
+          <span className="art-label">{project.label}</span>
+          <span className="art-number">{String(index + 1).padStart(2, "0")}</span>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="project-art project-art-simple">
       <div className="project-art-top">
@@ -906,9 +933,32 @@ function ProjectShelf() {
   );
 }
 
-function OverviewCard({ kicker, title, description, tags, href, linkLabel, featured }) {
+function OverviewCard({
+  kicker,
+  title,
+  description,
+  tags,
+  href,
+  linkLabel,
+  featured,
+  image,
+  imageKind,
+  imageAlt,
+  rentSign,
+}) {
   return (
     <article className={`overview-card${featured ? " overview-card-featured" : ""}`}>
+      {image ? (
+        <div className={`overview-art overview-art--${imageKind}`}>
+          <img src={image} alt={imageAlt} loading="lazy" decoding="async" />
+          {rentSign ? (
+            <span className="rent-sign-overlay" aria-label="For rent">
+              <span>FOR</span>
+              <span>RENT</span>
+            </span>
+          ) : null}
+        </div>
+      ) : null}
       <span className="overview-kicker">{kicker}</span>
       <h3>{title}</h3>
       <p>{description}</p>
@@ -929,6 +979,9 @@ function OverviewProjects() {
       tags: ["Python", "GeoPandas", "NetworkX", "Streamlit", "PyDeck"],
       href: "https://github.com/MrNague/lauternreach",
       linkLabel: "Explore the hackathon project",
+      image: lauternReachImage,
+      imageKind: "lautern",
+      imageAlt: "A blue city bus on an urban street",
       featured: true,
     },
     {
@@ -970,6 +1023,10 @@ function OverviewProjects() {
       tags: ["Java 21", "Spring Boot", "PostgreSQL", "Next.js"],
       href: "https://github.com/aroldtsatio/Yamo_Drive",
       linkLabel: "Explore the project",
+      image: yamooDriveImage,
+      imageKind: "yamoo",
+      imageAlt: "A white classic car displayed for rental",
+      rentSign: true,
     },
   ];
   return (
