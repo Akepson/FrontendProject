@@ -1,30 +1,36 @@
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./app.css";
+import recruiterImage from "./assets/recruiter.webp";
+import developerImage from "./assets/developer.webp";
+import curiousImage from "./assets/curious.webp";
 
 const PROFILE_CHOICES = [
   {
     key: "recruiter",
     label: "Recruiter",
-    hint: "Explore my background, AI interests and selected work",
-    avatar: "R",
-    className: "avatar-recruiter",
+    category: "CAREER & OPPORTUNITIES",
+    kicker: "LET'S TALK ABOUT WHAT'S NEXT",
+    hint: "My background, AI focus and the opportunities I'm looking for.",
+    image: recruiterImage,
     href: "recruiter.html",
   },
   {
     key: "developer",
     label: "Developer",
-    hint: "Explore the implementation, data workflows and technical decisions",
-    avatar: "{ }",
-    className: "avatar-developer",
+    category: "CODE & SYSTEMS",
+    kicker: "LOOK UNDER THE HOOD",
+    hint: "The projects, tools and technical decisions behind my work.",
+    image: developerImage,
     href: "developer.html",
   },
   {
     key: "curious",
     label: "Curious mind",
-    hint: "Follow my curiosity, learning mindset and interests",
-    avatar: "✳",
-    className: "avatar-explorer",
+    category: "IDEAS & QUESTIONS",
+    kicker: "FOLLOW THE THREAD",
+    hint: "The questions, experiments and ideas that keep me learning.",
+    image: curiousImage,
     href: "curious.html",
   },
 ];
@@ -315,6 +321,7 @@ function CoverPage() {
     <main className="cover-screen" id="main">
       <header className="cover-header">
         <Brand home />
+        <span className="cover-header-note">COMPUTER SCIENCE · RPTU KAISERSLAUTERN</span>
       </header>
       <div className="cover-main">
         <section
@@ -323,34 +330,56 @@ function CoverPage() {
           aria-labelledby="profilesTitle"
         >
           <div className="cover-intro">
-            <p className="cover-kicker">AKEPSON · COMPUTER SCIENCE</p>
+            <div className="cover-intro-meta">
+              <p className="cover-kicker">AKEPSON · A PERSONAL PORTFOLIO</p>
+              <p className="cover-intro-side">THREE PERSPECTIVES. ONE JOURNEY.</p>
+            </div>
             <h1 id="profilesTitle">
               What brings you <span className="accent">here?</span>
             </h1>
-            <p className="cover-description">
-              Choose your path: explore my AI journey, technical projects or the ideas and questions that keep me learning.
-            </p>
+            <div className="cover-intro-bottom">
+              <p className="cover-description">
+                Every visitor comes with a different question. Choose the perspective that fits you, and explore the parts of my journey that matter most.
+              </p>
+              <span className="cover-select-note">CHOOSE YOUR EXPERIENCE <span aria-hidden="true">↓</span></span>
+            </div>
           </div>
           <div className="profile-grid" aria-label="Choose a portfolio experience">
             {PROFILE_CHOICES.map((profile, index) => (
-              <a className="profile-card" href={profile.href} key={profile.key}>
-                <span className="profile-number">0{index + 1}</span>
-                <span className="profile-label">{profile.label}</span>
-                <span className="profile-hint">{profile.hint}</span>
-                <span className="profile-open" aria-hidden="true">View this profile <span>↗</span></span>
+              <a className={`profile-card profile-card--${profile.key}`} href={profile.href} key={profile.key}>
+                <img
+                  className="profile-image"
+                  src={profile.image}
+                  alt=""
+                  aria-hidden="true"
+                  loading="eager"
+                  decoding="async"
+                />
+                <span className="profile-image-shade" aria-hidden="true" />
+                <span className="profile-card-top">
+                  <span>0{index + 1}</span>
+                  <span>{profile.category}</span>
+                </span>
+                <span className="profile-card-content">
+                  <span className="profile-card-kicker">{profile.kicker}</span>
+                  <span className="profile-label">{profile.label}</span>
+                  <span className="profile-hint">{profile.hint}</span>
+                </span>
+                <span className="profile-open">
+                  Enter this experience <span aria-hidden="true">↗</span>
+                </span>
               </a>
             ))}
           </div>
         </section>
       </div>
       <footer className="cover-bottom">
-        <span>Computer Science · RPTU Kaiserslautern</span>
-        <span>Germany</span>
+        <span>Artificial Intelligence · Machine Learning · Software</span>
+        <span>Keep learning. Keep building. © {new Date().getFullYear()} Akepson</span>
       </footer>
     </main>
   );
 }
-
 const NAVIGATION = {
   recruiter: [
     ["About", "#background"],
