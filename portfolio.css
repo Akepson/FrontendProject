@@ -4558,3 +4558,17 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .overview-art--mensa > img { object-position: 50% 45%; }
 .overview-art--akecard > img { object-position: 50% 48%; }
 .overview-art--assistant > img { object-position: 48% 45%; }
+
+/* Equal project-art surfaces across Recruiter and Developer views. */
+.project-card .project-art,
+.overview-card .overview-art {
+  aspect-ratio: 2048 / 1433;
+}
+
+.project-card .project-art > img,
+.overview-card .overview-art > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
