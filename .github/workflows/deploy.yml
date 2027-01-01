@@ -1,4 +1,5 @@
 name: Deploy portfolio and preview to GitHub Pages
+# Keep the existing root site and the redesign preview in separate Pages paths.
 
 on:
   push:
