@@ -4559,14 +4559,23 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .overview-art--akecard > img { object-position: 50% 48%; }
 .overview-art--assistant > img { object-position: 48% 45%; }
 
-/* Uniform landscape frames for project photographs only. */
+/* Fixed photo frames: never let the project grid stretch one image taller than another. */
 .project-card .project-art-photo,
 .overview-card .overview-art {
-  aspect-ratio: 3 / 2;
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 3 / 2 !important;
+  flex: 0 0 auto;
+  overflow: hidden;
 }
 
 .project-card .project-art-photo > img,
 .overview-card .overview-art > img {
+  position: absolute;
+  inset: 0;
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
