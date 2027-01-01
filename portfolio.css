@@ -4541,3 +4541,20 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   .project-art-photo .project-art-top > span { font-size: .46rem; padding: 4px 5px; }
   .overview-art { width: calc(100% + 44px); margin: -22px -22px 18px; }
 }
+
+
+/* Additional project photography supplied for SmartMensa, AKECARD and the AI assistant.
+   Speech & LLM deliberately keeps its own separate, text-led artwork. */
+.project-art-photo--mensa { aspect-ratio: 4 / 5; }
+.project-art-photo--akecard { aspect-ratio: 4 / 5; }
+.project-art-photo--assistant { aspect-ratio: 3 / 2; }
+.overview-art--mensa { aspect-ratio: 4 / 5; }
+.overview-art--akecard { aspect-ratio: 4 / 5; }
+.overview-art--assistant { aspect-ratio: 3 / 2; }
+
+.project-art-photo--mensa > img { object-position: 50% 45%; }
+.project-art-photo--akecard > img { object-position: 50% 48%; }
+.project-art-photo--assistant > img { object-position: 48% 45%; }
+.overview-art--mensa > img { object-position: 50% 45%; }
+.overview-art--akecard > img { object-position: 50% 48%; }
+.overview-art--assistant > img { object-position: 48% 45%; }
