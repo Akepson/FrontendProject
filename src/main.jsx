@@ -9,6 +9,12 @@ const lauternReachImage =
   "https://images.pexels.com/photos/41390907/pexels-photo-41390907.jpeg?auto=compress&cs=tinysrgb&w=1260";
 const yamooDriveImage =
   "https://images.pexels.com/photos/32775579/pexels-photo-32775579.jpeg?auto=compress&cs=tinysrgb&w=1260";
+const smartMensaImage =
+  "https://images.pexels.com/photos/33898006/pexels-photo-33898006.jpeg?auto=compress&cs=tinysrgb&w=1260";
+const akecardImage =
+  "https://images.pexels.com/photos/8937449/pexels-photo-8937449.jpeg?auto=compress&cs=tinysrgb&w=1260";
+const personalAssistantImage =
+  "https://images.pexels.com/photos/2599244/pexels-photo-2599244.jpeg?auto=compress&cs=tinysrgb&w=1260";
 
 const PROFILE_CHOICES = [
   {
@@ -83,6 +89,9 @@ const PROJECTS = [
     id: "akecard",
     title: "AKECARD",
     art: "akecard",
+    image: akecardImage,
+    imageKind: "akecard",
+    imageAlt: "A payment card and eyeglasses resting on a laptop",
     label: "Personal full-stack MVP",
     status: "MVP",
     statusClass: "type-lab",
@@ -110,6 +119,9 @@ const PROJECTS = [
     id: "smart-mensa",
     title: "SmartMensa",
     art: "mensa",
+    image: smartMensaImage,
+    imageKind: "mensa",
+    imageAlt: "A bright modern university cafeteria with a large dining area",
     label: "Team project",
     status: "Team project",
     statusClass: "type-team",
@@ -172,6 +184,9 @@ const PROJECTS = [
     id: "personal-ai",
     title: "Personal AI Assistant",
     art: "assistant",
+    image: personalAssistantImage,
+    imageKind: "assistant",
+    imageAlt: "A white interactive service robot",
     label: "Personal experiment",
     status: "Prototype",
     statusClass: "type-lab",
@@ -1055,6 +1070,9 @@ function OverviewProjects() {
       tags: ["Python", "Ollama", "Llama 3"],
       href: "https://github.com/Akepson/MyAssisstantBot",
       linkLabel: "Explore the source code",
+      image: personalAssistantImage,
+      imageKind: "assistant",
+      imageAlt: "A white interactive service robot",
     },
     {
       kicker: "04 · PERSONAL FULL-STACK MVP",
@@ -1063,6 +1081,9 @@ function OverviewProjects() {
       tags: ["Next.js", "TypeScript", "PostgreSQL", "Supabase", "RLS"],
       href: "https://gitlab.rhrk.uni-kl.de/gil12xih",
       linkLabel: "Explore the GitLab project",
+      image: akecardImage,
+      imageKind: "akecard",
+      imageAlt: "A payment card and eyeglasses resting on a laptop",
     },
     {
       kicker: "05 · TEAM PROJECT",
@@ -1071,6 +1092,9 @@ function OverviewProjects() {
       tags: ["Java", "Spring Boot", "REST API"],
       href: "https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa",
       linkLabel: "Explore the team project",
+      image: smartMensaImage,
+      imageKind: "mensa",
+      imageAlt: "A bright modern university cafeteria with a large dining area",
     },
     {
       kicker: "06 · SOFTWARE PROJECT · IN DEVELOPMENT",
