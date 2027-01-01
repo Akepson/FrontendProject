@@ -4563,7 +4563,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .project-card .project-art-photo,
 .overview-card .overview-art {
   display: block;
-  width: 100%;
   height: auto;
   min-height: 0;
   aspect-ratio: 3 / 2 !important;
