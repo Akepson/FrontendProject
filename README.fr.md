@@ -7,24 +7,33 @@
 
 ## À propos du projet
 
-Bonjour, je suis **Akepson**, étudiant en informatique à la **RPTU de Kaiserslautern, en Allemagne**.
+On me connaît sous le nom d'**Akepson** — c'est mon nom de code. Je suis étudiant en informatique à la **RPTU de Kaiserslautern, en Allemagne**. Ma curiosité pour l'informatique est née lors de ma toute première expérience avec un ordinateur et ne m'a jamais quitté.
 
-J'ai créé ce portfolio pour présenter davantage qu'une simple liste de technologies. Il rassemble les projets auxquels je contribue, les compétences que je développe, les collaborations auxquelles je prends part et les sujets qui nourrissent ma curiosité.
+Mon intérêt principal se porte sur l'**intelligence artificielle et le machine learning**, avec l'objectif de devenir **AI Engineer**. Le développement logiciel est une compétence complémentaire qui me permet de transformer des idées et des expérimentations en applications utiles. Je suis également membre actif de **JustCode** et j'essaie de progresser chaque jour, même si ce n'est que de 1 %.
 
-Mes centres d'intérêt actuels sont le **génie logiciel, l'intelligence artificielle et le machine learning**. J'apprends en construisant, en expérimentant, en posant des questions et en améliorant ce que je réalise. Ce site fait lui-même partie de cette démarche.
-
-L'identité visuelle repose sur un fond clair et neutre, un accent bleu, une typographie cohérente et une mise en page qui laisse de la place aux informations importantes. L'objectif est de rendre le parcours, les technologies et l'état des projets faciles à parcourir.
+La nouvelle identité visuelle adopte un fond noir, de grands titres serif couleur crème et des panneaux éditoriaux crème, bleu pâle, bordeaux et brun. La page d'entrée utilise trois photos pour distinguer les parcours Recruiter, Developer et Curious mind.
 
 ## Les expériences proposées
 
 - **Une page de couverture** — elle affiche uniquement la question « What brings you here? » et les trois choix Recruiter, Developer et Curious mind.
 - **Recruiter** — une vue d'ensemble du profil, des projets sélectionnés, des compétences et des moyens de contact.
 - **Developer** — les détails techniques, les choix d'implémentation, les technologies et l'état d'avancement des projets.
-- **Curious mind** — l'histoire personnelle, les centres d'intérêt, les expérimentations et le parcours d'apprentissage.
+- **Curious mind** — mon histoire, mes intérêts pour l'IA, la communauté JustCode et mon état d'esprit d'apprentissage.
+- **GitHub in Numbers** — un aperçu en direct des dépôts publics, abonnés, étoiles et forks, récupéré depuis l'API publique GitHub.
 
 Chaque expérience est une page distincte. Les composants React partagés permettent de garder une navigation et des éléments d'interface cohérents. Les animations sont volontairement limitées à de légères apparitions au défilement et à des retours visuels discrets au survol ; la préférence de réduction des animations est respectée.
 
 ## Projets sélectionnés
+
+### [LauternReach — projet d'équipe du 42 Hackathon](https://github.com/MrNague/lauternreach)
+
+Une plateforme d'analyse géospatiale développée dans le cadre du 42 Hackathon à Kaiserslautern. Elle combine les horaires VRN au format GTFS, les données de population du recensement 2022 (grille de 100 mètres) et les chemins piétonniers d'OpenStreetMap afin d'estimer comment l'accès aux départs de bus évolue au fil de la journée.
+
+Le modèle estime que 97,35 % de la population analysée pouvait atteindre un départ de bus adapté en 25 minutes le vendredi 27 novembre 2026 à 12 h, contre 79,19 % à 23 h. Cela correspond à 18 195 habitants qui perdent cet accès modélisé entre les deux instantanés. Il s'agit de résultats issus d'un modèle, et non de mesures du service en temps réel.
+
+**Mes contributions :** j'ai contribué au dashboard Streamlit. Mes pull requests fusionnées portent sur la mise en place du dashboard, la présentation de résultats issus des données et du contexte local, ainsi que l'amélioration des performances cartographiques avec PyDeck/WebGL et du cache. C'était un travail d'équipe ; je ne revendique pas seul la partie data engineering ni l'ensemble de l'analyse.
+
+**Technologies et méthodes :** Python, Pandas, GeoPandas, NetworkX, Dijkstra, Streamlit, Folium, Plotly, PyDeck et pytest. Il s'agit d'analyse géospatiale et d'optimisation algorithmique, pas d'un modèle de machine learning.
 
 ### [SmartMensa — projet d'équipe](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa)
 
@@ -49,6 +58,24 @@ Un petit assistant Python en ligne de commande qui se connecte à Ollama, utilis
 Un projet de recherche en équipe qui étudie l'effet des erreurs de reconnaissance vocale sur les réponses produites par une IA. Une même question en français est testée à l'écrit et à l'oral ; la version parlée passe par Whisper, puis l'évaluation prévue compare les méthodes BM25, dense et hybride sur des guides publics en français.
 
 **État actuel :** la validation audio, un pilote de transcription avec Whisper et l'évaluation WER/CER sont indiqués comme fonctionnels. Le design de l'interface est prêt, mais il utilise des données fictives. La recherche documentaire, les réponses de l'IA et l'interface connectée restent planifiées ; aucun résultat RAG n'est encore disponible.
+
+### [AKECARD — MVP full-stack personnel](https://gitlab.rhrk.uni-kl.de/gil12xih)
+
+Un MVP personnel de cartes de fidélité numériques. Le CV indique une interface Next.js et TypeScript, PostgreSQL et Supabase, avec authentification par code à usage unique envoyé par e-mail (OTP) et Row Level Security (RLS) pour protéger les données et la logique métier.
+
+**Technologies :** Next.js, TypeScript, PostgreSQL, Supabase, email OTP et RLS.
+
+
+## Visuels
+
+Les cartes des projets LauternReach et YAMOO DRIVE utilisent les deux photos fournies pour donner un contexte visuel aux projets. Ce sont des images d'illustration, pas des captures des applications. Sur la carte YAMOO DRIVE, le texte anglais « FOR RENT » recouvre le panneau français de la photo dans l'interface du portfolio ; le fichier photo source reste inchangé.
+
+## Expérience et formation
+
+- **JustCode Kaiserslautern** — membre actif depuis juin 2025, participation au développement et aux tests de composants Java et Python, au debugging, aux code reviews et à la documentation technique en équipe.
+- **RPTU University Kaiserslautern-Landau** — Bachelor en informatique, depuis septembre 2025.
+
+Le CV original sera ajouté au portfolio comme téléchargement, sans aucune modification, dès que le fichier source sera placé dans le dépôt.
 
 ## Stack technique
 
@@ -122,7 +149,7 @@ Le site est construit avec Vite et déployé sur GitHub Pages via GitHub Actions
 
 - **GitHub :** [github.com/Akepson](https://github.com/Akepson)
 - **LinkedIn :** [linkedin.com/in/akepson](https://www.linkedin.com/in/akepson/)
-- **E-mail :** [blondelkepguie@yahoo.com](mailto:blondelkepguie@yahoo.com)
+- **E-mail :** [blondelkepguie@yahoo.com](mailto:loicblondelkepguie@gmail.com)
 
 Les retours constructifs, les idées de collaboration et les échanges autour du logiciel, de l'IA et de l'apprentissage sont les bienvenus.
 

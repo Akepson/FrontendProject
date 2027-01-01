@@ -7,23 +7,32 @@
 
 ## A little about this project
 
-Hi, I'm **Akepson**, a Computer Science student at **RPTU Kaiserslautern, Germany**.
+People know me as **Akepson** — the codename I use. I'm a Computer Science student at **RPTU Kaiserslautern, Germany**. My curiosity about computing began with my first experience using a computer and has stayed with me ever since.
 
-I created this portfolio to share more than a list of technologies. It brings together the projects I work on, the skills I'm developing, the people I collaborate with and the questions that keep me curious.
+My strongest interest is **Artificial Intelligence and Machine Learning**, and my goal is to grow into an **AI Engineer**. Software development is an important supporting skill that helps me turn ideas and experiments into usable applications. I'm also an active member of **JustCode** and try to improve every day, even if it's only by 1%.
 
-My current interests are **Software Engineering, Artificial Intelligence and Machine Learning**. I learn by building, experimenting, asking questions and improving what I've made. This website is one part of that process.
-
-The visual direction is intentionally restrained: a light neutral background, a clear blue accent, consistent typography and a layout that gives the project information room to breathe. The aim is to make the background, technologies and project status easy to scan.
+The refreshed visual direction uses a black canvas, cream serif typography, and restrained paper, blue, burgundy and warm-brown panels. The page structure follows an editorial portfolio rhythm while keeping the content and visitor-specific paths easy to explore. The aim is to make my direction, projects, contributions and availability easy to understand.
 
 ## The experience
 
 - **A cover page with three separate experiences** — the root page shows only the “What brings you here?” question and the Recruiter, Developer and Curious mind choices. Each choice opens its own page, with content tailored to that visitor.
 - **Recruiter** — background, selected projects, skills and contact information.
 - **Developer** — implementation notes, technical context, technologies and project status.
-- **Curious mind** — personal story, interests, experiments and the learning journey.
-- **Selected work** — individual and team projects with links to their source repositories.
+- **Curious mind** — personal story, AI interests, the JustCode community and learning mindset.
+- **GitHub in Numbers** — a live snapshot of public repositories, followers, stars and forks fetched from the GitHub public profile API.
+- **Selected work** — individual and team projects with clear status and repository links.
 
 ## Selected work
+
+### [LauternReach — 42 Hackathon team project](https://github.com/MrNague/lauternreach)
+
+A geospatial data-analysis platform developed for the 42 Hackathon in Kaiserslautern. It combines VRN GTFS schedules, 2022 census population cells at 100-metre resolution and OpenStreetMap walking paths to estimate how access to scheduled bus departures changes throughout the day.
+
+The model estimates that 97.35% of the analysed population could reach a suitable departure within 25 minutes on Friday, 27 November 2026 at 12:00, compared with 79.19% at 23:00. This corresponds to 18,195 residents losing that modelled access between the two snapshots. These are model-based results, not real-time service measurements.
+
+**My contributions:** I contributed to the Streamlit dashboard. My merged pull requests cover dashboard implementation, source-driven jury-facing results and local context, and performance improvements to map rendering with PyDeck/WebGL and caching. This was team work; I do not claim sole authorship of the data-engineering or analysis work.
+
+**Technologies and methods:** Python, Pandas, GeoPandas, NetworkX, Dijkstra, Streamlit, Folium, Plotly, PyDeck and pytest. This is geospatial analysis and algorithmic optimisation, not a machine-learning model.
 
 ### [SmartMensa — team project](https://gitlab.rhrk.uni-kl.de/ruw43piz/smart-mensa)
 
@@ -55,7 +64,20 @@ A team research project exploring how speech-recognition mistakes can affect ans
 
 **Technologies and methods:** Python 3.11, Whisper, WER/CER; BM25, dense and hybrid retrieval are planned for comparison. **Status:** research prototype.
 
-The cover illustrations in the portfolio are editorial artwork built for the page, not screenshots of the applications. Real interface captures can be added when verified screenshots become available.
+### [AKECARD — personal full-stack MVP](https://gitlab.rhrk.uni-kl.de/gil12xih)
+
+A personal MVP for digital customer loyalty cards. The CV lists Next.js, TypeScript, PostgreSQL and Supabase, with email OTP authentication and Row Level Security (RLS) to protect business logic and data.
+
+**Technologies:** Next.js, TypeScript, PostgreSQL, Supabase, email OTP and RLS.
+
+The visitor selector uses photography to distinguish the Recruiter, Developer and Curious mind paths. The LauternReach and YAMOO DRIVE project cards also use contextual photos; these are illustrative visuals, not screenshots of the applications. On the YAMOO DRIVE card, an English “FOR RENT” label overlays the original French windshield sign in the page UI. The source photograph itself remains unchanged.
+
+## Experience and education
+
+- **JustCode Kaiserslautern** — active member since June 2025, contributing to Java and Python component development and testing, debugging, code reviews and technical documentation in team projects.
+- **RPTU University Kaiserslautern-Landau** — Bachelor's studies in Computer Science, since September 2025.
+
+The original CV PDF will be linked from the portfolio once it is added to the repository unchanged.
 
 ## Built with
 
@@ -138,7 +160,7 @@ The site is built with Vite and deployed to GitHub Pages using GitHub Actions. I
 
 - **GitHub:** [github.com/Akepson](https://github.com/Akepson)
 - **LinkedIn:** [linkedin.com/in/akepson](https://www.linkedin.com/in/akepson/)
-- **Email:** [blondelkepguie@yahoo.com](mailto:blondelkepguie@yahoo.com)
+- **Email:** [blondelkepguie@yahoo.com](mailto:loicblondelkepguie@gmail.com)
 
 Thoughtful feedback, collaboration ideas and conversations about software, AI or learning are welcome.
 
